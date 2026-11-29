@@ -1,6 +1,6 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { ArrowDown, ArrowUpRight, ShieldCheck, Activity, Target, Zap } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, ShieldCheck, Activity, Target, Zap, FileText, Download } from 'lucide-react';
 
 export const Hero: React.FC = () => {
   const { lang, t, isRtl } = useLanguage();
@@ -14,17 +14,33 @@ export const Hero: React.FC = () => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
-        {/* Top Operational Pill / Signal */}
-        <div className="inline-flex flex-col sm:flex-row items-start sm:items-center gap-1 sm:gap-2 px-3 sm:px-3.5 py-1.5 rounded-xl sm:rounded-full bg-surface border border-border-hairline text-[11px] sm:text-xs font-mono text-ink-secondary mb-8 shadow-xs max-w-full">
-          <div className="flex items-center gap-2">
-            <span className="flex h-2 w-2 relative shrink-0">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-live opacity-75"></span>
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-live"></span>
-            </span>
-            <span className="font-semibold">{t.hero.badgeText}</span>
+        {/* Top Operational Pill / Signal & Social Badges */}
+        <div className="flex flex-wrap items-center gap-2 mb-8">
+          <div className="inline-flex flex-col sm:flex-row items-start sm:items-center gap-1 sm:gap-2 px-3 sm:px-3.5 py-1.5 rounded-xl sm:rounded-full bg-surface border border-border-hairline text-[11px] sm:text-xs font-mono text-ink-secondary shadow-xs max-w-full">
+            <div className="flex items-center gap-2">
+              <span className="flex h-2 w-2 relative shrink-0">
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-live opacity-75"></span>
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-live"></span>
+              </span>
+              <span className="font-semibold">{t.hero.badgeText}</span>
+            </div>
+            <span className="text-border-hairline hidden sm:inline">•</span>
+            <span className="text-ink-muted text-[10px] sm:text-xs">{t.meta.location}</span>
           </div>
-          <span className="text-border-hairline hidden sm:inline">•</span>
-          <span className="text-ink-muted text-[10px] sm:text-xs">{t.meta.location}</span>
+
+          <a
+            href={t.meta.linkedinUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface hover:bg-surface/80 border border-border-hairline text-[11px] sm:text-xs font-mono text-ink-secondary hover:text-accent transition-colors"
+            title="LinkedIn Profile"
+          >
+            <svg className="w-3.5 h-3.5 fill-current text-[#0077b5]" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+            <span>LinkedIn</span>
+            <ArrowUpRight className={`w-3 h-3 text-ink-muted ${isRtl ? 'rotate-[-90deg]' : ''}`} />
+          </a>
         </div>
 
         {/* Main Editorial Headline Spread */}
@@ -59,6 +75,18 @@ export const Hero: React.FC = () => {
               >
                 <span>{t.meta.ctaSecondary}</span>
                 <ArrowDown className="w-4 h-4 text-ink-muted" />
+              </a>
+
+              <a
+                href={t.meta.cvUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                download="Ali_Abdelazim_Resume.pdf"
+                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-surface hover:bg-surface/80 border border-border-hairline text-ink text-sm sm:text-base font-semibold tracking-wide transition-all duration-200 hover:border-accent hover:text-accent shadow-xs"
+              >
+                <FileText className="w-4 h-4 text-accent" />
+                <span>{t.meta.ctaResume}</span>
+                <Download className="w-3.5 h-3.5 text-ink-muted" />
               </a>
             </div>
           </div>

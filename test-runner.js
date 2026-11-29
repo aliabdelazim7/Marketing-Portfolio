@@ -50,7 +50,9 @@ const requiredFiles = [
   'public/results/google-ads-q4.png',
   'public/testimonials/whatsapp-feedback-1.jpg',
   'public/testimonials/whatsapp-feedback-2.png',
-  'public/testimonials/whatsapp-feedback-3.png'
+  'public/testimonials/whatsapp-feedback-3.png',
+  'public/Ali_Abdelazim_Resume.pdf',
+  'public/cv.pdf'
 ];
 
 requiredFiles.forEach(file => {
@@ -82,6 +84,8 @@ const contentFile = fs.readFileSync('src/data/content.ts', 'utf8');
 assertTest('Email credential check', contentFile.includes('ali.performance.ads@gmail.com'));
 assertTest('Phone number check', contentFile.includes('+20 155 322 4824'));
 assertTest('WhatsApp link check', contentFile.includes('201553224824'));
+assertTest('LinkedIn link check', contentFile.includes('https://www.linkedin.com/in/ali-abdelazim/'));
+assertTest('CV file reference check', contentFile.includes('/Ali_Abdelazim_Resume.pdf'));
 
 // 4. HTTP Live Server Health & Status 200
 console.log('\n🌐 4. Testing Live HTTP Server Response:');

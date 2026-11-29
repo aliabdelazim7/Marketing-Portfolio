@@ -128,6 +128,9 @@ export const contentData = {
       statConversionLiftLabel: "Buyer Chats & Orders",
       statCampaigns: "740%",
       statCampaignsLabel: "Peak ROAS Achieved",
+      linkedinUrl: "https://www.linkedin.com/in/ali-abdelazim/",
+      cvUrl: "/Ali_Abdelazim_Resume.pdf",
+      ctaResume: "Download CV",
     },
     nav: {
       work: "Work",
@@ -136,6 +139,7 @@ export const contentData = {
       journey: "Timeline",
       contact: "Contact",
       reviews: "Reviews",
+      cv: "CV",
       auditButton: "Audit",
     },
     hero: {
@@ -233,6 +237,8 @@ export const contentData = {
       chapter: "04 // PROFESSIONAL JOURNEY",
       title: "Focused, rigorous hands-on execution.",
       subtitle: "Two years of continuous ad spend management, testing, and conversion optimization.",
+      downloadResume: "Download Full CV (PDF)",
+      resumeSubtext: "Official 2-Page Verified Resume • Experience, Track Record & Education",
     },
     contactSection: {
       chapter: "06 // DIRECT CONTACT & AUDIT",
@@ -270,6 +276,14 @@ export const contentData = {
       copyEmail: "Copy Email",
       copied: "Copied to Clipboard!",
       verifiedNote: "Verified Channels • Direct Response Within 24 Hours",
+      linkedinLabel: "LinkedIn Profile",
+      linkedinValue: "linkedin.com/in/ali-abdelazim",
+      linkedinUrl: "https://www.linkedin.com/in/ali-abdelazim/",
+      cvLabel: "Official CV (PDF)",
+      cvValue: "Ali_Abdelazim_Resume.pdf",
+      cvUrl: "/Ali_Abdelazim_Resume.pdf",
+      cvAction: "Download PDF",
+      connectAction: "Connect",
     },
     footer: {
       colophon: "Designed & engineered as an art-directed performance marketing showcase.",
@@ -298,6 +312,9 @@ export const contentData = {
       statConversionLiftLabel: "محادثة شراء وطلب مكتمل",
       statCampaigns: "740%",
       statCampaignsLabel: "أعلى عائد إعلاني محقق (ROAS)",
+      linkedinUrl: "https://www.linkedin.com/in/ali-abdelazim/",
+      cvUrl: "/Ali_Abdelazim_Resume.pdf",
+      ctaResume: "تحميل السيرة الذاتية (CV)",
     },
     nav: {
       work: "النتائج",
@@ -306,6 +323,7 @@ export const contentData = {
       journey: "المسار",
       contact: "تواصل",
       reviews: "آراء العملاء",
+      cv: "الـ CV",
       auditButton: "طلب تدقيق",
     },
     hero: {
@@ -403,6 +421,8 @@ export const contentData = {
       chapter: "04 // الخبرة والمسار المهني",
       title: "عامان من الخبرة الميدانية المركزة في إدارة وتوسيع الحملات الإعلانية.",
       subtitle: "إدارة تشغيلية يومية لميزانيات إعلانية على منصات Meta وGoogle، تشمل اختبار مئات الأصول الإعلانية وتحسين معدلات التحويل التجاري.",
+      downloadResume: "تحميل السيرة الذاتية الكاملة (PDF)",
+      resumeSubtext: "سيرة ذاتية رسمية موثقة من صفحتين • الخبرات، سابقة الأعمال والتعليم",
     },
     contactSection: {
       chapter: "06 // قنوات الاتصال وطلب التدقيق",
@@ -440,6 +460,14 @@ export const contentData = {
       copyEmail: "نسخ البريد الإلكتروني",
       copied: "تم النسخ بنجاح!",
       verifiedNote: "قنوات اتصال رسمية ومباشرة • استجابة مهنية خلال 24 ساعة",
+      linkedinLabel: "الملف المهني على LinkedIn",
+      linkedinValue: "linkedin.com/in/ali-abdelazim",
+      linkedinUrl: "https://www.linkedin.com/in/ali-abdelazim/",
+      cvLabel: "السيرة الذاتية الرسمية (PDF)",
+      cvValue: "Ali_Abdelazim_Resume.pdf",
+      cvUrl: "/Ali_Abdelazim_Resume.pdf",
+      cvAction: "تحميل PDF",
+      connectAction: "تواصل",
     },
     footer: {
       colophon: "تم تصميم وتطوير هذا الموقع كمعرض أعمال مهني يبرز نتائج ومنهجية تسويق الأداء وإدارة الحملات الإعلانية.",

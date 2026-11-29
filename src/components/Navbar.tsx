@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { Menu, X, ArrowUpRight, Globe, Clock, Sparkles } from 'lucide-react';
+import { Menu, X, ArrowUpRight, Globe, Clock, Sparkles, FileText } from 'lucide-react';
 
 export const Navbar: React.FC = () => {
   const { lang, toggleLang, t, isRtl } = useLanguage();
@@ -109,6 +109,33 @@ export const Navbar: React.FC = () => {
                 <span>LIVE {cairoTime || 'UTC+2'}</span>
               </div>
 
+              {/* LinkedIn Link */}
+              <a
+                href={t.meta.linkedinUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 min-w-[40px] min-h-[40px] flex items-center justify-center rounded-full bg-surface hover:bg-surface/80 border border-border-hairline text-ink hover:text-accent transition-colors"
+                title="LinkedIn Profile"
+                aria-label="LinkedIn Profile"
+              >
+                <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                </svg>
+              </a>
+
+              {/* CV Download Button */}
+              <a
+                href={t.meta.cvUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                download="Ali_Abdelazim_Resume.pdf"
+                className="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] rounded-full bg-surface hover:bg-surface/80 border border-border-hairline text-xs font-semibold text-ink hover:text-accent transition-colors"
+                title={t.meta.ctaResume}
+              >
+                <FileText className="w-3.5 h-3.5 text-accent" />
+                <span>{t.nav.cv}</span>
+              </a>
+
               {/* Language Switcher */}
               <button
                 onClick={toggleLang}
@@ -174,6 +201,31 @@ export const Navbar: React.FC = () => {
 
           {/* Bottom Actions */}
           <div className="mt-auto pt-6 flex flex-col gap-3">
+            <a
+              href={t.meta.cvUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              download="Ali_Abdelazim_Resume.pdf"
+              onClick={() => setMobileMenuOpen(false)}
+              className="w-full flex items-center justify-center gap-2 py-3 rounded-lg bg-surface text-ink font-semibold text-sm border border-border-hairline hover:border-accent transition-colors"
+            >
+              <FileText className="w-4 h-4 text-accent" />
+              <span>{t.meta.ctaResume}</span>
+            </a>
+
+            <a
+              href={t.meta.linkedinUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => setMobileMenuOpen(false)}
+              className="w-full flex items-center justify-center gap-2 py-3 rounded-lg bg-surface text-ink font-semibold text-sm border border-border-hairline hover:border-accent transition-colors"
+            >
+              <svg className="w-4 h-4 fill-current text-accent" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
             <a
               href="#contact"
               onClick={() => setMobileMenuOpen(false)}
