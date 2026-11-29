@@ -130,7 +130,7 @@ export const contentData = {
       statCampaignsLabel: "Peak ROAS Achieved",
       linkedinUrl: "https://www.linkedin.com/in/ali-abdelazim/",
       cvUrl: "/Ali_Abdelazim_Resume.pdf",
-      ctaResume: "Download CV",
+      ctaResume: "View CV (PDF)",
     },
     nav: {
       work: "Work",
@@ -237,7 +237,7 @@ export const contentData = {
       chapter: "04 // PROFESSIONAL JOURNEY",
       title: "Focused, rigorous hands-on execution.",
       subtitle: "Two years of continuous ad spend management, testing, and conversion optimization.",
-      downloadResume: "Download Full CV (PDF)",
+      downloadResume: "View Full CV (PDF)",
       resumeSubtext: "Official 2-Page Verified Resume • Experience, Track Record & Education",
     },
     contactSection: {
@@ -282,7 +282,7 @@ export const contentData = {
       cvLabel: "Official CV (PDF)",
       cvValue: "Ali_Abdelazim_Resume.pdf",
       cvUrl: "/Ali_Abdelazim_Resume.pdf",
-      cvAction: "Download PDF",
+      cvAction: "View PDF",
       connectAction: "Connect",
     },
     footer: {
@@ -314,7 +314,7 @@ export const contentData = {
       statCampaignsLabel: "أعلى عائد إعلاني محقق (ROAS)",
       linkedinUrl: "https://www.linkedin.com/in/ali-abdelazim/",
       cvUrl: "/Ali_Abdelazim_Resume.pdf",
-      ctaResume: "تحميل السيرة الذاتية (CV)",
+      ctaResume: "عرض السيرة الذاتية (CV)",
     },
     nav: {
       work: "النتائج",
@@ -421,7 +421,7 @@ export const contentData = {
       chapter: "04 // الخبرة والمسار المهني",
       title: "عامان من الخبرة الميدانية المركزة في إدارة وتوسيع الحملات الإعلانية.",
       subtitle: "إدارة تشغيلية يومية لميزانيات إعلانية على منصات Meta وGoogle، تشمل اختبار مئات الأصول الإعلانية وتحسين معدلات التحويل التجاري.",
-      downloadResume: "تحميل السيرة الذاتية الكاملة (PDF)",
+      downloadResume: "استعراض السيرة الذاتية الكاملة (PDF)",
       resumeSubtext: "سيرة ذاتية رسمية موثقة من صفحتين • الخبرات، سابقة الأعمال والتعليم",
     },
     contactSection: {
@@ -466,7 +466,7 @@ export const contentData = {
       cvLabel: "السيرة الذاتية الرسمية (PDF)",
       cvValue: "Ali_Abdelazim_Resume.pdf",
       cvUrl: "/Ali_Abdelazim_Resume.pdf",
-      cvAction: "تحميل PDF",
+      cvAction: "عرض PDF",
       connectAction: "تواصل",
     },
     footer: {

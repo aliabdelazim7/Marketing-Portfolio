@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { Mail, MessageSquare, Copy, Check, Send, Sparkles, Clock, FileText, Download, ArrowUpRight } from 'lucide-react';
+import { Mail, MessageSquare, Copy, Check, Send, Sparkles, Clock, FileText, ArrowUpRight } from 'lucide-react';
 
 export const ContactSection: React.FC = () => {
   const { lang, t, isRtl } = useLanguage();
@@ -176,11 +176,11 @@ export const ContactSection: React.FC = () => {
                   href={t.contactSection.cvUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  download="Ali_Abdelazim_Resume.pdf"
                   className="min-h-[44px] px-4 rounded-lg bg-accent/20 hover:bg-accent text-accent hover:text-white text-xs font-bold font-mono transition-colors flex items-center justify-center gap-1.5 shrink-0"
                 >
-                  <Download className="w-3.5 h-3.5" />
+                  <FileText className="w-3.5 h-3.5" />
                   <span>{t.contactSection.cvAction}</span>
+                  <ArrowUpRight className={`w-3.5 h-3.5 ${isRtl ? 'rotate-[-90deg]' : ''}`} />
                 </a>
               </div>
 

@@ -1,7 +1,7 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
 import { experienceTimeline } from '../data/content';
-import { Award, Briefcase, Calendar, CheckCircle2, FileText, Download, ArrowUpRight } from 'lucide-react';
+import { Award, Briefcase, Calendar, CheckCircle2, FileText, ArrowUpRight } from 'lucide-react';
 
 export const ExperienceTimeline: React.FC = () => {
   const { lang, t } = useLanguage();
@@ -122,11 +122,11 @@ export const ExperienceTimeline: React.FC = () => {
                 href={t.meta.cvUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                download="Ali_Abdelazim_Resume.pdf"
                 className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-ink text-canvas hover:bg-accent text-xs sm:text-sm font-bold tracking-wide transition-all shadow-sm cursor-pointer"
               >
-                <Download className="w-4 h-4" />
+                <FileText className="w-4 h-4 text-accent" />
                 <span>{t.meta.ctaResume}</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
               </a>
 
               <a

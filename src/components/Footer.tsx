@@ -50,7 +50,6 @@ export const Footer: React.FC = () => {
               href={t.meta.cvUrl}
               target="_blank"
               rel="noopener noreferrer"
-              download="Ali_Abdelazim_Resume.pdf"
               className="inline-flex items-center gap-1.5 text-white hover:text-accent transition-colors"
             >
               <FileText className="w-3.5 h-3.5 text-accent" />

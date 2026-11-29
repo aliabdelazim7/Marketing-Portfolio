@@ -1,6 +1,6 @@
 import React from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { ArrowDown, ArrowUpRight, ShieldCheck, Activity, Target, Zap, FileText, Download } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, ShieldCheck, Activity, Target, Zap, FileText } from 'lucide-react';
 
 export const Hero: React.FC = () => {
   const { lang, t, isRtl } = useLanguage();
@@ -81,12 +81,11 @@ export const Hero: React.FC = () => {
                 href={t.meta.cvUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                download="Ali_Abdelazim_Resume.pdf"
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-surface hover:bg-surface/80 border border-border-hairline text-ink text-sm sm:text-base font-semibold tracking-wide transition-all duration-200 hover:border-accent hover:text-accent shadow-xs"
               >
                 <FileText className="w-4 h-4 text-accent" />
                 <span>{t.meta.ctaResume}</span>
-                <Download className="w-3.5 h-3.5 text-ink-muted" />
+                <ArrowUpRight className={`w-3.5 h-3.5 text-ink-muted ${isRtl ? 'rotate-[-90deg]' : ''}`} />
               </a>
             </div>
           </div>

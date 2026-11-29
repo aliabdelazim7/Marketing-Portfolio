@@ -123,12 +123,11 @@ export const Navbar: React.FC = () => {
                 </svg>
               </a>
 
-              {/* CV Download Button */}
+              {/* CV Button */}
               <a
                 href={t.meta.cvUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                download="Ali_Abdelazim_Resume.pdf"
                 className="hidden md:inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] rounded-full bg-surface hover:bg-surface/80 border border-border-hairline text-xs font-semibold text-ink hover:text-accent transition-colors"
                 title={t.meta.ctaResume}
               >
@@ -205,7 +204,6 @@ export const Navbar: React.FC = () => {
               href={t.meta.cvUrl}
               target="_blank"
               rel="noopener noreferrer"
-              download="Ali_Abdelazim_Resume.pdf"
               onClick={() => setMobileMenuOpen(false)}
               className="w-full flex items-center justify-center gap-2 py-3 rounded-lg bg-surface text-ink font-semibold text-sm border border-border-hairline hover:border-accent transition-colors"
             >
