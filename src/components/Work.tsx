@@ -18,7 +18,7 @@ export const Work: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => 
 
   return (
     <section id="work" className="wrap py-16 sm:py-24">
-      <h2 className="h2">{t.work.title}</h2>
+      <h2 className="h2 max-w-[22ch] rtl:max-w-none">{t.work.title}</h2>
       <p className="mt-3 max-w-[38rem] text-ink-soft">{t.work.sub}</p>
 
       <div className="mt-10 grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
@@ -47,7 +47,7 @@ export const Work: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => 
                               {w.period && (lang === 'ar' ? `، ${w.period.ar}` : `, ${w.period.en}`)}
                             </span>
                           </span>
-                          <span className="min-w-0 text-end sm:shrink-0">
+                          <span className="shrink-0 text-end max-[340px]:shrink">
                             <span className="num block text-lg font-bold">
                               {w.result[lang]} <span className="text-sm font-normal">{w.resultLabel[lang]}</span>
                             </span>
@@ -71,12 +71,12 @@ export const Work: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => 
               aria-label={t.work.full}
               className="flex aspect-[16/8] w-full items-center justify-center bg-mist p-4"
             >
-              <img src={study.proofImage} alt={`${t.work.shot}: ${item.sector[lang]}`} className="max-h-full w-full object-contain" />
+              <img src={study.image} alt={`${t.work.shot}: ${item.sector[lang]}`} className="max-h-full w-full object-contain" />
             </button>
             <h3 className="mt-6 text-2xl font-bold leading-tight rtl:text-xl rtl:leading-relaxed">
-              {lang === 'ar' ? study.titleAr : study.title}
+              {study.title[lang]}
             </h3>
-            <p className="mt-3 text-ink-soft">{lang === 'ar' ? study.strategyAr : study.strategy}</p>
+            <p className="mt-3 text-ink-soft">{study.did[lang]}</p>
             <button onClick={() => onOpen(selected)} className="link mt-5 min-h-[2.75rem]">
               {t.work.full}
             </button>

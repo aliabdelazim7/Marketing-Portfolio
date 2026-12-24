@@ -18,9 +18,10 @@ export const Header: React.FC = () => {
         {t.skip}
       </a>
       <div className="wrap flex h-16 items-center gap-4 lg:gap-6">
-        <a href="#main" className="me-auto whitespace-nowrap leading-tight">
+        <a href="#main" className="me-auto flex items-center gap-2.5 whitespace-nowrap leading-tight">
+          <img src="/ali-abdelazim-small.webp" alt="" width="40" height="40" className="rounded-full" />
           <span className="font-bold">{t.name}</span>
-          <span className="ms-2 hidden text-mint min-[400px]:inline">{t.role}</span>
+          <span className="hidden text-mint min-[400px]:inline">{t.role}</span>
         </a>
         <nav className="hidden items-center gap-6 whitespace-nowrap lg:flex">{links}</nav>
         <button

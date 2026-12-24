@@ -1,7 +1,6 @@
-import { caseStudiesList, CaseStudy } from './content';
+import { caseStudies, CaseStudy, Text } from './caseStudies';
 
 export type Goal = 'sales' | 'chats' | 'leads';
-type Text = { en: string; ar: string };
 
 export interface WorkItem {
   id: string;
@@ -36,7 +35,7 @@ export const workIndex: WorkItem[] = [
   { id: 'snap-nfc-car-hanger', goal: 'sales', sector: t('New product launch', 'إطلاق منتج جديد'), source: snap, period: t('Dec 2026', 'ديسمبر 2026'), result: t('777 SAR', '777 ريال'), resultLabel: sales, cost: t('1.73x', '1.73x'), costLabel: roas },
 
   { id: 'meta-equipment-supplier', goal: 'chats', sector: t('Industrial equipment', 'معدات صناعية'), source: meta, result: t('3,100+', '\u200E+3,100'), resultLabel: chats, cost: t('1.95 EGP', '1.95 جنيه'), costLabel: t('each', 'للمحادثة') },
-  { id: 'meta-software-company', goal: 'chats', sector: t('Software company', 'شركة برمجيات'), source: meta, result: t('740+', '\u200E+740'), resultLabel: chats, cost: t('23.90 EGP', '23.90 جنيه'), costLabel: t('each, main campaign', 'في الحملة الرئيسية') },
+  { id: 'meta-software-company', goal: 'chats', sector: t('Software company', 'شركة برمجيات'), source: meta, result: t('740+', '\u200E+740'), resultLabel: chats, cost: t('23.91 EGP', '23.91 جنيه'), costLabel: t('each, main campaign', 'في الحملة الرئيسية') },
   { id: 'meta-statistics-academy', goal: 'chats', sector: t('Statistics academy', 'أكاديمية إحصاء'), source: meta, period: t('Nov and Dec 2026', 'نوفمبر وديسمبر 2026'), result: t('298', '298'), resultLabel: chats, cost: t('3.21 USD', '3.21 دولار'), costLabel: t('each', 'للمحادثة') },
   { id: 'meta-ecommerce-web-design', goal: 'chats', sector: t('Online store design', 'تصميم متاجر إلكترونية'), source: meta, period: t('Nov and Dec 2026', 'نوفمبر وديسمبر 2026'), result: t('195', '195'), resultLabel: chats, cost: t('38.55 EGP', '38.55 جنيه'), costLabel: t('each', 'للمحادثة') },
   { id: 'meta-web-app-agency', goal: 'chats', sector: t('Web and app agency', 'وكالة مواقع وتطبيقات'), source: meta, result: t('160+', '\u200E+160'), resultLabel: chats, cost: t('8.77 EGP', '8.77 جنيه'), costLabel: t('each, main ad set', 'في المجموعة الرئيسية') },
@@ -46,7 +45,7 @@ export const workIndex: WorkItem[] = [
 ];
 
 export const findCase = (id: string): CaseStudy => {
-  const found = caseStudiesList.find((c) => c.id === id);
+  const found = caseStudies.find((c) => c.id === id);
   if (!found) throw new Error(`Unknown case study: ${id}`);
   return found;
 };
@@ -60,9 +59,3 @@ export const returns = [
   { id: 'google-ads-saudi', x: 6.06, spend: t('9,220', '9,220'), sales: t('55.8K SAR', '55.8 ألف ريال') },
   { id: 'google-ads-q4', x: 7.4, spend: t('1,460', '1,460'), sales: t('10.8K SAR', '10.8 ألف ريال') },
 ];
-
-/** The older entries store currency in Arabic in both languages. */
-export const formatValue = (value: string, lang: 'en' | 'ar') =>
-  lang === 'ar'
-    ? value.replace('ر.س', 'ريال').replace('ج.م', 'جنيه').replace('SAR', 'ريال').replace('EGP', 'جنيه').replace('USD', 'دولار')
-    : value.replace('ر.س', 'SAR').replace('ج.م', 'EGP');

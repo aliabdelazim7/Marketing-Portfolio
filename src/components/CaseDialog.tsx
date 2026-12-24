@@ -2,7 +2,7 @@ import React, { useEffect, useRef } from 'react';
 import { X } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { whatsappLink } from '../data/site';
-import { findCase, formatValue, workIndex } from '../data/workIndex';
+import { findCase, workIndex } from '../data/workIndex';
 
 export const CaseDialog: React.FC<{ id: string | null; onClose: () => void }> = ({ id, onClose }) => {
   const { lang, t } = useLanguage();
@@ -17,7 +17,6 @@ export const CaseDialog: React.FC<{ id: string | null; onClose: () => void }> = 
 
   const study = id ? findCase(id) : null;
   const item = workIndex.find((w) => w.id === id);
-  const ar = lang === 'ar';
 
   return (
     <dialog
@@ -32,7 +31,7 @@ export const CaseDialog: React.FC<{ id: string | null; onClose: () => void }> = 
           <div className="sticky top-0 z-10 flex items-center justify-between gap-4 border-b border-line bg-white px-5 py-2 sm:px-8">
             <p className="text-sm text-ink-soft">
               {item.sector[lang]}
-              {ar ? '، ' : ', '}
+              {lang === 'ar' ? '، ' : ', '}
               {item.source[lang]}
             </p>
             <button onClick={() => ref.current?.close()} aria-label={t.close} className="-me-3 flex h-11 w-11 items-center justify-center">
@@ -42,32 +41,32 @@ export const CaseDialog: React.FC<{ id: string | null; onClose: () => void }> = 
 
           <div className="px-5 pb-10 pt-6 sm:px-8">
             <h2 id="case-title" className="text-2xl sm:text-3xl rtl:text-xl sm:rtl:text-2xl">
-              {ar ? study.titleAr : study.title}
+              {study.title[lang]}
             </h2>
 
             {/* Dashboards are wide: phones scroll them sideways so the figures stay readable. */}
             <div className="mt-6 overflow-x-auto border border-line" dir="ltr" tabIndex={0} role="region" aria-label={t.work.shot}>
-              <img src={study.proofImage} alt={`${t.work.shot}: ${item.sector[lang]}`} className="w-[210%] max-w-none sm:w-full" />
+              <img src={study.image} alt={`${t.work.shot}: ${item.sector[lang]}`} className="w-[210%] max-w-none sm:w-full" />
             </div>
-            <a href={study.proofImage} target="_blank" rel="noopener noreferrer" className="link mt-2 inline-block py-1 text-sm">
+            <a href={study.image} target="_blank" rel="noopener noreferrer" className="link mt-2 inline-block py-1 text-sm">
               {t.work.enlarge}
             </a>
 
             <dl className="mt-7 grid grid-cols-2 gap-x-6 gap-y-5 border-y border-line py-5 sm:grid-cols-4">
               {study.metrics.map((m) => (
-                <div key={m.label} className="flex flex-col-reverse justify-end">
-                  <dt className="text-sm leading-snug text-ink-soft">{ar ? m.labelAr : m.label}</dt>
-                  <dd className="num text-2xl font-bold rtl:text-xl">{formatValue(m.value, lang)}</dd>
+                <div key={m.label.en} className="flex flex-col-reverse justify-end">
+                  <dt className="text-sm leading-snug text-ink-soft">{m.label[lang]}</dt>
+                  <dd className="num text-2xl font-bold rtl:text-xl">{m.value[lang]}</dd>
                 </div>
               ))}
             </dl>
 
             <div className="mt-8 max-w-[42rem] space-y-7">
               {[
-                [t.work.challenge, ar ? study.challengeAr : study.challenge],
-                [t.work.did, ar ? study.strategyAr : study.strategy],
-                [t.work.result, ar ? study.resultsSummaryAr : study.resultsSummary],
-                [t.work.learned, ar ? study.creativeTesting.learningAr : study.creativeTesting.learning],
+                [t.work.challenge, study.challenge[lang]],
+                [t.work.did, study.did[lang]],
+                [t.work.result, study.result[lang]],
+                [t.work.learned, study.learned[lang]],
               ].map(([title, body]) => (
                 <div key={title}>
                   <h3 className="text-lg font-bold">{title}</h3>
@@ -75,23 +74,23 @@ export const CaseDialog: React.FC<{ id: string | null; onClose: () => void }> = 
                 </div>
               ))}
 
-              <details className="border-t border-line pt-3">
+              {study.split && <details className="border-t border-line pt-3">
                 <summary className="link flex min-h-[2.75rem] cursor-pointer items-center">{t.work.structure}</summary>
                 <ul className="mt-3 space-y-5">
-                  {study.campaignStructure.map((s) => (
-                    <li key={s.funnelStage}>
+                  {study.split.map((s) => (
+                    <li key={s.name.en}>
                       <p className="font-semibold">
-                        {ar ? s.funnelStageAr : s.funnelStage} <span className="num text-ink-soft">{s.budgetAllocation}</span>
+                        {s.name[lang]} <span className="num text-ink-soft">{s.share}</span>
                       </p>
                       <ul className="ms-5 list-disc text-ink-soft">
-                        {(ar ? s.tacticsAr : s.tactics).map((x) => (
+                        {s.points[lang].map((x) => (
                           <li key={x}>{x}</li>
                         ))}
                       </ul>
                     </li>
                   ))}
                 </ul>
-              </details>
+              </details>}
 
               <a
                 href={whatsappLink(t.work.similarMsg(item.sector[lang]))}
