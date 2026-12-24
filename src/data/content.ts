@@ -16,6 +16,8 @@ export interface CaseStudy {
   timeframe: string;
   timeframeAr: string;
   proofImage?: string;
+  /** Where the capture comes from, when it is not the Ads Manager implied by `platform`. */
+  proofSource?: { en: string; ar: string };
   /** Card preview ratio (width / height). When set, the preview shows the right side of the capture, where the metrics are. */
   proofAspect?: number;
   metrics: {
@@ -604,8 +606,8 @@ export const caseStudiesList: CaseStudy[] = [
     platform: "meta",
     category: "Heavy Equipment & Industrial Machinery (Meta)",
     categoryAr: "المعدات الثقيلة والآلات الصناعية ومضخات المياه (Meta)",
-    title: "Generating 3,100+ Qualified Inquiries for Industrial Equipment & Machinery at 1.18 EGP",
-    titleAr: "أكثر من 3,100 محادثة شراء لمعدات صناعية ومضخات مياه بتكلفة قياسية 1.18 جنيه",
+    title: "Generating 3,100+ Qualified Inquiries for Industrial Equipment & Machinery at 1.95 EGP Each",
+    titleAr: "أكثر من 3,100 محادثة شراء لمعدات صناعية ومضخات مياه بمتوسط 1.95 جنيه للمحادثة",
     tagline: "Direct-response video demonstrations showcasing heavy machinery, power saws, and water pumps to commercial buyers.",
     taglineAr: "استعراض عملي حي لقوة الآلات ومناشير الخشب ومضخات المياه حقق تدفقاً استثنائياً لطلبات الشراء والتوريد التجاري.",
     clientIndustry: "Heavy Machinery, Power Saws & Water Pumps",
@@ -622,11 +624,11 @@ export const caseStudiesList: CaseStudy[] = [
         sublabelAr: "عبر 11 مجموعة إعلانية رابحة",
       },
       {
-        label: "Record Cost Per Message",
-        labelAr: "أدنى تكلفة محادثة شراء",
-        value: "1.18 ج.م",
-        sublabel: "Best ad set ($0.024 USD)",
-        sublabelAr: "في المجموعة الإعلانية الأعلى كفاءة",
+        label: "Average Cost Per Message",
+        labelAr: "متوسط تكلفة المحادثة",
+        value: "1.95 ج.م",
+        sublabel: "1.18 in the best ad set",
+        sublabelAr: "1.18 في أفضل مجموعة إعلانية",
       },
       {
         label: "Verified Impressions",
@@ -708,13 +710,14 @@ export const caseStudiesList: CaseStudy[] = [
         "في قطاع التجزئة والمنتجات سريعة الحركة، الشفافية التامة في السعر وتوضيح المنتج على الطبيعة يزيلان أي تردد لدى العميل ويحفزان الطلب الفوري.",
     },
     resultsSummary:
-      "Delivered over 3,100 qualified customer conversations and 254K+ impressions on a total ad spend of just 6,351 EGP, setting an exceptional efficiency benchmark of 1.18 EGP per chat.",
+      "Delivered over 3,100 qualified customer conversations and 254K+ impressions on a total ad spend of just 6,351 EGP, averaging 1.95 EGP per chat (1.18 EGP in the best ad set).",
     resultsSummaryAr:
-      "تحقيق أكثر من 3,100 محادثة شراء فعلية و254 ألف ظهور بميزانية إجمالية قدرها 6,351 جنيهاً، مع تسجيل مؤشر كفاءة قياسي بلغ 1.18 جنيه للمحادثة.",
-    tags: ["Heavy Equipment", "Machinery & Tools", "1.18 EGP CPL", "Commercial Scale", "Meta Ads"],
+      "تحقيق أكثر من 3,100 محادثة شراء فعلية و254 ألف ظهور بميزانية إجمالية قدرها 6,351 جنيهاً، بمتوسط 1.95 جنيه للمحادثة، و1.18 جنيه في أفضل مجموعة إعلانية.",
+    tags: ["Heavy Equipment", "Machinery & Tools", "1.95 EGP Avg CPL", "Commercial Scale", "Meta Ads"],
   },
   {
     id: "salla-ecommerce",
+    proofSource: { en: "Salla Store Dashboard", ar: "لوحة متجر سلة" },
     platform: "ecommerce",
     category: "Salla Store & GCC Growth",
     categoryAr: "متجر سلة وتجارة إلكترونية (الخليج)",
@@ -827,6 +830,7 @@ export const caseStudiesList: CaseStudy[] = [
   },
   {
     id: "shopify-usd-scale",
+    proofSource: { en: "Ads Dashboard", ar: "لوحة الإعلانات" },
     platform: "ecommerce",
     category: "Shopify International E-Commerce",
     categoryAr: "متجر Shopify وتجارة دولية بالدولار",
@@ -1164,120 +1168,6 @@ export const caseStudiesList: CaseStudy[] = [
     tags: ["Tech Systems", "Web & App Development", "B2B Software", "740+ Inquiries", "Meta Ads"],
   },
   {
-    id: "heba-bales",
-    platform: "b2b",
-    category: "Wholesale & B2B Trade",
-    categoryAr: "تجارة وتوريد بالات ملابس جملة (B2B)",
-    title: "Capturing 590+ Merchant & Wholesale Inquiries for European Apparel Bales",
-    titleAr: "استقطاب أكثر من 590 تاجراً وموزع جملة لحساب توريد بالات الملابس الأوروبية",
-    tagline: "Precision targeting of apparel traders, retail store owners, and bulk buyers across commercial trade hubs.",
-    taglineAr: "استهداف تجاري دقيق لأصحاب المحلات ومشتري الجملة في المراكز التجارية والمحافظات مع استبعاد المستهلك الفردي.",
-    clientIndustry: "Apparel Bales & Bulk Wholesale Trade",
-    clientIndustryAr: "تجارة الجملة وتوريد البالات الأوروبية (B2B)",
-    timeframe: "B2B Campaign Scale",
-    timeframeAr: "حملات مبيعات وتوريد B2B",
-    proofImage: "/results/heba-bales.png",
-    metrics: [
-      {
-        label: "Wholesale Inquiries",
-        labelAr: "محادثات واستفسارات تجار",
-        value: "590+",
-        sublabel: "Bulk buyers & shop owners",
-        sublabelAr: "تجار وأصحاب محلات وموزعين",
-      },
-      {
-        label: "Top Campaign CPA",
-        labelAr: "تكلفة محادثة التاجر المؤهل",
-        value: "23.91 ج.م",
-        sublabel: "431 bulk chats on main ad set",
-        sublabelAr: "431 محادثة جملة بالحملة الرئيسية",
-      },
-      {
-        label: "Ad Impressions",
-        labelAr: "مرات الظهور الإعلاني",
-        value: "53,741",
-        sublabel: "Across merchant hubs",
-        sublabelAr: "ظهور إعلاني موجه في أقاليم التجارة",
-      },
-      {
-        label: "Targeted Merchants",
-        labelAr: "الوصول للتجار المستهدفين",
-        value: "28,688",
-        sublabel: "Verified commercial audience",
-        sublabelAr: "حسابات تجارية لمهتمين بملابس البالات",
-      },
-    ],
-    challenge:
-      "B2B wholesale trading in imported apparel bales requires reaching actual merchants and shop owners who have real purchasing capital, while avoiding retail consumers who only want single garments.",
-    challengeAr:
-      "تتطلب تجارة الجملة للبالات الوصول إلى تجار فعليين وأصحاب محلات يمتلكون الملاءة المالية للشراء بكميات تجارية، مع فلترة المستهلكين الأفراد لمنع هدر الميزانية ووقت فريق المبيعات.",
-    strategy:
-      "Created qualifying creative assets explicitly highlighting 'Wholesale Only - European Grade A Bales'. Structured campaigns with minimum order thresholds stated in the copy, directing qualified merchants directly into a WhatsApp wholesale closing desk.",
-    strategyAr:
-      "صياغة محتوى إعلاني حاسم يبرز 'البيع بالجملة فقط - بالات أوروبية فرز أول مختومة'، مع توضيح الحد الأدنى للطلب وتوجيه المشترين المؤهلين مباشرة إلى قنوات إغلاق الصفقات عبر WhatsApp.",
-    campaignStructure: [
-      {
-        funnelStage: "Trader Acquisition & Grade Demonstration (70% Budget)",
-        funnelStageAr: "استقطاب التجار وتوثيق جودة الفرز (70% من الميزانية)",
-        objective: "Qualified Wholesale Chat Inquiries",
-        objectiveAr: "محادثات تجارية لبدء طلبيات التوريد",
-        budgetAllocation: "70%",
-        tactics: [
-          "Video inspections showing actual opening of European sealed bales",
-          "Explicit wholesale pricing and grade breakdown (Super Cream / First Class)",
-          "Daily budget scaling to 260 EGP driving 431 chats at 23.91 EGP",
-        ],
-        tacticsAr: [
-          "مقاطع توثيق ميدانية تفتح البالات الأوروبية المختومة أمام الكاميرا في المستودع",
-          "توضيح درجات الفرز وتكلفة الكيلو والبالة بكل شفافية للمشتري",
-          "توسيع الإنفاق اليومي إلى 260 جنيهاً مع تسجيل 431 محادثة تجارية بتكلفة 23.91 جنيهاً",
-        ],
-      },
-      {
-        funnelStage: "New Shipment Alerts (30% Budget)",
-        funnelStageAr: "إشعارات وصول الحاويات والشحنات الجديدة (30% من الميزانية)",
-        objective: "Urgent Booking on New Arrivals",
-        objectiveAr: "حجوزات مسبقة للشحنات فور وصولها المستودع",
-        budgetAllocation: "30%",
-        tactics: [
-          "Time-sensitive alerts when a new European container arrives at the warehouse",
-          "Exclusive bulk discount tiers for repeat merchants",
-        ],
-        tacticsAr: [
-          "تنبيهات فورية للتجار عند وصول حاويات جديدة للمستودع",
-          "شرائح خصومات تفضيلية للموزعين ذوي المسحوبات الدورية",
-        ],
-      },
-    ],
-    creativeTesting: {
-      hypothesis:
-        "Showing unedited live videos of bale opening and inspecting branded tags inside the bale will generate far higher trust among provincial merchants than polished graphic banners.",
-      hypothesisAr:
-        "مقاطع فتح البالات وفحص بطاقات العلامات التجارية داخل المستودع ستولد ثقة تجارية أعلى بكثير من التصاميم الدعائية الثابتة.",
-      testedFormats: [
-        "Live warehouse bale opening video vs. Static branded poster",
-        "Transparent price per kilogram/bale vs. 'Inquire for price'",
-      ],
-      testedFormatsAr: [
-        "مقاطع توثيق ميداني مباشر في المستودع مقابل التصاميم الدعائية الثابتة",
-        "إعلان التسعير والفرز مباشرة في بداية المقطع مقابل الحجب للاستفسار",
-      ],
-      winningAsset:
-        "Warehouse bale opening clip with direct price transparency produced 431 wholesale inquiries at 23.91 EGP per chat.",
-      winningAssetAr:
-        "مقطع توثيق فتح البالة في المستودع مع إعلان التسعير الصريح حقق 431 محادثة تاجر جملة بتكلفة 23.91 جنيهاً للمحادثة.",
-      learning:
-        "B2B merchants value proof of inventory and honest grading above all else. Radical visual honesty converts wholesale capital faster than polished branding.",
-      learningAr:
-        "في قطاع B2B، يرتكز قرار التاجر على المعاينة الموثوقة والشفافية في درجات الفرز؛ المصداقية البصرية تقود لتعاقدات توريد فورية.",
-    },
-    resultsSummary:
-      "Secured 590+ merchant inquiries, 53,741 impressions, and reached 28,688 targeted apparel traders, solidifying the client as a premier European bale supplier.",
-    resultsSummaryAr:
-      "استقطاب أكثر من 590 تاجراً ومشتري جملة، وتحقيق 53 ألف ظهور، والوصول إلى 28 ألف تاجر مستهدف في قطاع الملابس الأوروبية.",
-    tags: ["B2B Wholesale", "Apparel Bales", "High-Volume Leads", "Merchant Acquisition", "Meta Ads"],
-  },
-  {
     id: "pixelmind",
     platform: "b2b",
     category: "Enterprise Software & Web Development (B2B)",
@@ -1390,105 +1280,6 @@ export const caseStudiesList: CaseStudy[] = [
     resultsSummaryAr:
       "تحقيق أكثر من 160 محادثة تجارية مع شركات ورواد أعمال، و81 ألف ظهور، و490 تفاعلاً موثقاً بتكلفة تبدأ من 3.84 جنيه للمحادثة.",
     tags: ["Enterprise Software", "Web & App Development", "Tech Systems", "3.84 EGP Chat", "B2B Inquiries"],
-  },
-  {
-    id: "honaijel-cameras",
-    platform: "meta",
-    category: "Security Systems & Electronics",
-    categoryAr: "أنظمة أمنية ومراقبة وتجهيزات تقنية (Meta)",
-    title: "Converting High-Value CCTV & Smart Security Inquiries at 25.29 EGP Per Qualified Chat",
-    titleAr: "طلبات تركيب كاميرات مراقبة وحلول أمنية ذكية بتكلفة 25.29 جنيه للمحادثة المؤهلة",
-    tagline: "High-intent direct response campaigns targeting homeowners, factories, and commercial facility managers.",
-    taglineAr: "حملات استجابة مباشرة عالية الاستهداف لأصحاب العقارات، المنشآت التجارية، والمصانع لتأمين ممتلكاتهم.",
-    clientIndustry: "Surveillance, Security Systems & Smart Tech",
-    clientIndustryAr: "كاميرات مراقبة وشبكات وأنظمة أمنية",
-    timeframe: "Focused Security Campaign",
-    timeframeAr: "حملة استقطاب طلبات تركيب الكاميرات",
-    proofImage: "/results/honaijel-cameras.png",
-    metrics: [
-      {
-        label: "Security Buyer Chats",
-        labelAr: "محادثات طلبات الكاميرات",
-        value: "72+",
-        sublabel: "High-ticket installations",
-        sublabelAr: "طلبات تركيب للمنازل والمنشآت",
-      },
-      {
-        label: "Cost Per Inquiry",
-        labelAr: "تكلفة المحادثة المؤهلة",
-        value: "25.29 ج.م",
-        sublabel: "Exceptional for electronics",
-        sublabelAr: "ممتازة لقطاع الأجهزة والتركيبات",
-      },
-      {
-        label: "Targeted Impressions",
-        labelAr: "مرات الظهور الإعلاني",
-        value: "20,348",
-        sublabel: "High local relevance",
-        sublabelAr: "ظهور دقيق في النطاق المستهدف",
-      },
-      {
-        label: "Facility Owners Reached",
-        labelAr: "الوصول لملاك المنشآت",
-        value: "10,687",
-        sublabel: "Property & business owners",
-        sublabelAr: "أصحاب عقارات ومحلات ومصانع",
-      },
-    ],
-    challenge:
-      "Surveillance systems carry a high purchase consideration cycle. The client needed to generate qualified inquiries from serious buyers ready to install multi-camera packages rather than casual price-checkers.",
-    challengeAr:
-      "تتميز أنظمة المراقبة الأمنية بدورة اتخاذ قرار مدروسة تتطلب بناء الثقة والإجابة عن المواصفات الفنية قبل التركيب. تمثل التحدي في استقطاب طلبات معاينة وتركيب جادة للمنظومات المتكاملة.",
-    strategy:
-      "Engineered an offer-focused ad set detailing complete turnkey installation packages (cameras, DVR/NVR, hard drive, and mobile monitoring setup). Launched messaging ads with immediate technical inquiry prompts at 25.29 EGP per conversation.",
-    strategyAr:
-      "هيكلة عروض تسويقية متكاملة تقدم منظومة جاهزة للتشغيل (كاميرات بالرؤية الليلية، أجهزة تسجيل NVR، قرص تخزين، وتطبيق المتابعة عبر الهاتف)، مع تشغيل حملات محادثات فورية بتكلفة 25.29 جنيهاً.",
-    campaignStructure: [
-      {
-        funnelStage: "Turnkey Package Promotion (100% Budget)",
-        funnelStageAr: "ترويج باقات المنظومات الأمنية المتكاملة (100% من الميزانية)",
-        objective: "Direct Messaging for Site Inspection & Quotes",
-        objectiveAr: "محادثات مباشرة لطلب المعاينة الميدانية وعروض الأسعار",
-        budgetAllocation: "100%",
-        tactics: [
-          "Clear package breakdown: 4-camera and 8-camera full kits with night vision",
-          "Highlighting mobile viewing on phone app anywhere in the world",
-          "Automated messenger screening for location, property type, and installation date",
-        ],
-        tacticsAr: [
-          "توضيح تفاصيل الباقة: باقات 4 و8 كاميرات مع التمديدات والتركيب والضمان المعتمد",
-          "إبراز ميزة المراقبة الحية من أي مكان في العالم عبر تطبيق الهاتف الذكي",
-          "تأهيل تلقائي للمستفسرين لتحديد موقع المنشأة ونوع العقار وموعد المعاينة المناسب",
-        ],
-      },
-    ],
-    creativeTesting: {
-      hypothesis:
-        "Showing real mobile screen recordings of live camera playback in 4K night vision will convert significantly better than manufacturer hardware photos.",
-      hypothesisAr:
-        "استعراض البث المباشر الفعلي لكاميرات المراقبة بالرؤية الليلية عبر تطبيق الهاتف سيقنع العميل أسرع بكثير من صور المعدات المجردة.",
-      testedFormats: [
-        "Live mobile app camera playback video vs. Manufacturer equipment photos",
-        "Full installation package price vs. Camera-only price",
-      ],
-      testedFormatsAr: [
-        "مقاطع تسجيل حي لتطبيق الهاتف أثناء التشغيل الليلي مقابل صور الكتالوج للمعدات",
-        "عرض سعر الباقة المتكاملة شاملاً التركيب والضمان مقابل سعر الكاميرا المفردة",
-      ],
-      winningAsset:
-        "Live mobile monitoring demonstration video produced 72 qualified customer inquiries at 25.29 EGP per conversation.",
-      winningAssetAr:
-        "مقطع تجربة المتابعة الحية عبر الهاتف حقق 72 محادثة لعملاء مؤهلين لطلب المعاينة والتركيب بتكلفة 25.29 جنيهاً.",
-      learning:
-        "Electronics and surveillance buyers buy peace of mind and crystal-clear visibility. Demonstrating the live phone app experience removes all technical doubts.",
-      learningAr:
-        "يبحث مشتري الأنظمة الأمنية عن الاطمئنان والموثوقية التقنية؛ رؤية البث المباشر عبر الهاتف يزيل كل الشكوك الفنية ويحفز التعاقد.",
-    },
-    resultsSummary:
-      "Acquired 72+ qualified security camera inquiries, delivered 20,348 impressions, and reached 10,687 potential facility owners on an efficient budget of 3,536 EGP.",
-    resultsSummaryAr:
-      "استقطاب أكثر من 72 محادثة مؤهلة لتركيب الأنظمة الأمنية، وتحقيق 20 ألف ظهور، والوصول إلى 10 آلاف مالك منشأة وعقار بميزانية 3,536 جنيهاً.",
-    tags: ["Security Systems", "CCTV Cameras", "High-Intent Leads", "25.29 EGP CPL", "Meta Ads"],
   },
   ...adsManagerCaseStudies,
 ];
@@ -1837,14 +1628,14 @@ export const experienceTimeline: ExperienceItem[] = [
     summaryAr:
       "إدارة وتوسيع منظومات الإعلانات الممولة لمتاجر التجارة الإلكترونية (Shopify، سلة) والأنشطة التجارية في السعودية والخليج ومصر. التخصص في توسيع ميزانيات CBO، تتبع الخادم CAPI، وحملات الرسائل البيعية المباشرة.",
     highlights: [
-      "Delivered 120,797 SAR in verified monthly revenue for a Saudi perfume store at 3.68x ROAS",
+      "Delivered 120,797 SAR in verified monthly revenue for a Saudi perfume store",
       "Achieved a record efficiency benchmark of 1.18 EGP (~$0.02) cost per qualified buyer conversation",
       "Scaled international Shopify e-commerce sales generating $8,370+ USD with a 3.68x ROAS",
       "Awarded Rising Talent status on Upwork for consistent client satisfaction and high technical delivery",
     ],
     highlightsAr: [
-      "تحقيق مبيعات قياسية بلغت 120,797 ر.س لمتجر عطور سعودي بعائد إعلاني 3.68x ROAS",
-      "تسجيل تكلفة قياسية 1.18 ج.م للمحادثة البيعية لحملات أزياء وتجزئة في السوق المصري",
+      "تحقيق مبيعات قياسية بلغت 120,797 ر.س لمتجر عطور سعودي",
+      "تسجيل تكلفة قياسية 1.18 ج.م للمحادثة البيعية في أفضل مجموعة إعلانية بالسوق المصري",
       "تحقيق أكثر من 8,370 دولار مبيعات لمتجر Shopify دولي بعائد استثماري 3.68x",
       "الحصول على شارة موهبة صاعدة (Rising Talent) على منصة Upwork للتميز في التنفيذ والجودة",
     ],

@@ -272,7 +272,9 @@ export const CaseStudiesSection: React.FC = () => {
                             <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-live"></span>
                           </span>
                           <span className="text-[11px] sm:text-xs">
-                            {study.platform === 'google'
+                            {study.proofSource
+                              ? (lang === 'ar' ? `سجل معتمد: ${study.proofSource.ar}` : `Verified: ${study.proofSource.en}`)
+                              : study.platform === 'google'
                               ? (lang === 'ar' ? 'سجل معتمد: Google Ads Manager' : 'Verified: Google Ads Manager')
                               : study.platform === 'snapchat'
                               ? (lang === 'ar' ? 'سجل معتمد: Snapchat Ads Manager' : 'Verified: Snapchat Ads Manager')
@@ -409,7 +411,7 @@ export const CaseStudiesSection: React.FC = () => {
             <div className="flex items-center justify-between p-4 bg-surface border-b border-border-hairline">
               <span className="text-xs font-mono font-bold text-ink flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-emerald-live" />
-                <span>{lang === 'ar' ? 'سجل التحقق من مدير الإعلانات (عرض كامل)' : 'Verified Ads Manager Capture (Full Resolution)'}</span>
+                <span>{lang === 'ar' ? 'سجل التحقق (عرض كامل)' : 'Verified Capture (Full Resolution)'}</span>
               </span>
               <button
                 onClick={() => setLightboxImage(null)}

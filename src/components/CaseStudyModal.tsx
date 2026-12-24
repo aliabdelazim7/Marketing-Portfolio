@@ -32,7 +32,8 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ caseStudy, onClo
 
   if (!caseStudy) return null;
 
-  const platformName = caseStudy.platform === 'snapchat' ? 'Snapchat' : 'Meta';
+  const platformName = { meta: 'Meta', snapchat: 'Snapchat', google: 'Google', ecommerce: 'Meta', b2b: 'Meta' }[caseStudy.platform];
+  const source = caseStudy.proofSource;
   const hasCreativeTests = Boolean(caseStudy.creativeTesting.testedFormats?.length);
 
   return (
@@ -132,7 +133,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ caseStudy, onClo
               }`}
             >
               <ShieldCheck className="w-3.5 h-3.5" />
-              <span>{lang === 'ar' ? 'سجل التحقق من مدير الإعلانات' : 'Ads Manager Proof'}</span>
+              <span>{lang === 'ar' ? 'سجل التحقق' : 'Proof Capture'}</span>
             </button>
           )}
         </div>
@@ -358,8 +359,8 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ caseStudy, onClo
                   <ShieldCheck className="w-4 h-4 text-emerald-live" />
                   <span className="font-mono text-xs font-bold text-ink">
                     {lang === 'ar'
-                      ? `سجل أداء موثق من داخل مدير إعلانات ${platformName}`
-                      : `Verified Dashboard Capture — ${platformName} Ads Manager`}
+                      ? `سجل أداء موثق من داخل ${source?.ar ?? `مدير إعلانات ${platformName}`}`
+                      : `Verified Dashboard Capture — ${source?.en ?? `${platformName} Ads Manager`}`}
                   </span>
                 </div>
                 <a
