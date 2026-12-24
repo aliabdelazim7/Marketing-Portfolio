@@ -1,8 +1,10 @@
-export type PlatformCategory = 'all' | 'meta' | 'google' | 'ecommerce' | 'b2b';
+import { adsManagerCaseStudies } from './adsManagerCaseStudies';
+
+export type PlatformCategory = 'all' | 'meta' | 'google' | 'snapchat' | 'ecommerce' | 'b2b';
 
 export interface CaseStudy {
   id: string;
-  platform: 'meta' | 'google' | 'ecommerce' | 'b2b';
+  platform: 'meta' | 'google' | 'snapchat' | 'ecommerce' | 'b2b';
   category: string;
   categoryAr: string;
   title: string;
@@ -14,6 +16,8 @@ export interface CaseStudy {
   timeframe: string;
   timeframeAr: string;
   proofImage?: string;
+  /** Card preview ratio (width / height). When set, the preview shows the right side of the capture, where the metrics are. */
+  proofAspect?: number;
   metrics: {
     label: string;
     labelAr: string;
@@ -34,13 +38,14 @@ export interface CaseStudy {
     tactics: string[];
     tacticsAr: string[];
   }[];
+  /** The creative tab is hidden when testedFormats is missing. */
   creativeTesting: {
-    hypothesis: string;
-    hypothesisAr: string;
-    testedFormats: string[];
-    testedFormatsAr: string[];
-    winningAsset: string;
-    winningAssetAr: string;
+    hypothesis?: string;
+    hypothesisAr?: string;
+    testedFormats?: string[];
+    testedFormatsAr?: string[];
+    winningAsset?: string;
+    winningAssetAr?: string;
     learning: string;
     learningAr: string;
   };
@@ -178,12 +183,13 @@ export const contentData = {
       chapter: "01 // VERIFIED CASE STUDIES",
       title: "Real commercial results backed by raw data and strategy.",
       subtitle:
-        "Every case study below represents actual client campaigns, verified Ads Manager screenshots, and proven marketing methodology across Meta and Google.",
+        "Every case study below represents actual client campaigns, verified Ads Manager screenshots, and proven marketing methodology across Meta, Google and Snapchat.",
       ctaDetails: "Inspect Deep Breakdown",
       closeDetails: "Close Breakdown",
       filterAll: "All Channels",
       filterMeta: "Meta Ads (IG & FB)",
       filterGoogle: "Google Ads",
+      filterSnapchat: "Snapchat Ads",
       filterEcommerce: "E-Commerce Stores",
       filterB2b: "B2B & Wholesale",
       expandButton: "View Remaining Case Studies",
@@ -362,12 +368,13 @@ export const contentData = {
       chapter: "01 // نتائج وحملات موثقة بالأرقام",
       title: "نتائج حقيقية من واقع الحملات.. قائمة على بيانات موثقة وقابلة للتحقق.",
       subtitle:
-        "تستعرض كل دراسة حالة أدناه حملة واقعية مع مؤشرات الأداء الأساسية، وسجل النتائج، واستراتيجية التنفيذ المعتمدة على منصات Meta وGoogle.",
+        "تستعرض كل دراسة حالة أدناه حملة واقعية مع مؤشرات الأداء الأساسية، وسجل النتائج، واستراتيجية التنفيذ المعتمدة على منصات Meta وGoogle وSnapchat.",
       ctaDetails: "تفاصيل دراسة الحالة والبيانات",
       closeDetails: "إغلاق التفاصيل",
       filterAll: "جميع القنوات",
       filterMeta: "إعلانات Meta",
       filterGoogle: "إعلانات Google",
+      filterSnapchat: "إعلانات Snapchat",
       filterEcommerce: "متاجر إلكترونية (سلة & Shopify)",
       filterB2b: "خدمات وتجارة B2B",
       expandButton: "عرض كافة دراسات الحالة والنتائج",
@@ -1483,6 +1490,7 @@ export const caseStudiesList: CaseStudy[] = [
       "استقطاب أكثر من 72 محادثة مؤهلة لتركيب الأنظمة الأمنية، وتحقيق 20 ألف ظهور، والوصول إلى 10 آلاف مالك منشأة وعقار بميزانية 3,536 جنيهاً.",
     tags: ["Security Systems", "CCTV Cameras", "High-Intent Leads", "25.29 EGP CPL", "Meta Ads"],
   },
+  ...adsManagerCaseStudies,
 ];
 
 export const expertiseData: ExpertiseItem[] = [

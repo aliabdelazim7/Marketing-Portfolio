@@ -13,6 +13,10 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ caseStudy, onClo
   const [activeTab, setActiveTab] = useState<'overview' | 'funnel' | 'creative' | 'results' | 'proof'>('overview');
 
   useEffect(() => {
+    setActiveTab('overview');
+  }, [caseStudy]);
+
+  useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
     };
@@ -27,6 +31,9 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ caseStudy, onClo
   }, [caseStudy, onClose]);
 
   if (!caseStudy) return null;
+
+  const platformName = caseStudy.platform === 'snapchat' ? 'Snapchat' : 'Meta';
+  const hasCreativeTests = Boolean(caseStudy.creativeTesting.testedFormats?.length);
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6 overflow-y-auto">
@@ -91,16 +98,18 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ caseStudy, onClo
             {lang === 'ar' ? 'هيكلة الحملات والمسار' : 'Campaign Architecture'}
           </button>
 
-          <button
-            onClick={() => setActiveTab('creative')}
-            className={`min-h-[44px] flex items-center pb-3 px-3 text-xs sm:text-sm font-bold tracking-wider uppercase whitespace-nowrap transition-colors border-b-2 ${
-              activeTab === 'creative'
-                ? 'border-accent text-accent'
-                : 'border-transparent text-ink-muted hover:text-ink'
-            }`}
-          >
-            {lang === 'ar' ? 'اختبار الإعلانات والفيديوهات' : 'Creative Testing Matrix'}
-          </button>
+          {hasCreativeTests && (
+            <button
+              onClick={() => setActiveTab('creative')}
+              className={`min-h-[44px] flex items-center pb-3 px-3 text-xs sm:text-sm font-bold tracking-wider uppercase whitespace-nowrap transition-colors border-b-2 ${
+                activeTab === 'creative'
+                  ? 'border-accent text-accent'
+                  : 'border-transparent text-ink-muted hover:text-ink'
+              }`}
+            >
+              {lang === 'ar' ? 'اختبار الإعلانات والفيديوهات' : 'Creative Testing Matrix'}
+            </button>
+          )}
 
           <button
             onClick={() => setActiveTab('results')}
@@ -242,7 +251,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ caseStudy, onClo
           )}
 
           {/* TAB 3: CREATIVE TESTING */}
-          {activeTab === 'creative' && (
+          {activeTab === 'creative' && hasCreativeTests && (
             <div className="space-y-6">
               <div className="flex items-center gap-2">
                 <PieChart className="w-4 h-4 text-accent" />
@@ -270,7 +279,7 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ caseStudy, onClo
                   {(lang === 'ar'
                     ? caseStudy.creativeTesting.testedFormatsAr
                     : caseStudy.creativeTesting.testedFormats
-                  ).map((format, fIdx) => (
+                  )?.map((format, fIdx) => (
                     <div
                       key={fIdx}
                       className="p-3.5 rounded-lg bg-canvas border border-border-hairline text-xs sm:text-sm text-ink-secondary flex items-start gap-2"
@@ -349,8 +358,8 @@ export const CaseStudyModal: React.FC<CaseStudyModalProps> = ({ caseStudy, onClo
                   <ShieldCheck className="w-4 h-4 text-emerald-live" />
                   <span className="font-mono text-xs font-bold text-ink">
                     {lang === 'ar'
-                      ? 'سجل أداء موثق من داخل مدير إعلانات Meta'
-                      : 'Verified Dashboard Capture — Meta Ads Manager'}
+                      ? `سجل أداء موثق من داخل مدير إعلانات ${platformName}`
+                      : `Verified Dashboard Capture — ${platformName} Ads Manager`}
                   </span>
                 </div>
                 <a

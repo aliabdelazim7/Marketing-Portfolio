@@ -16,6 +16,7 @@ import {
   Maximize2,
   X,
   Clock,
+  Ghost,
 } from 'lucide-react';
 
 export const CaseStudiesSection: React.FC = () => {
@@ -30,6 +31,7 @@ export const CaseStudiesSection: React.FC = () => {
     all: caseStudiesList.length,
     meta: caseStudiesList.filter((s) => s.platform === 'meta').length,
     google: caseStudiesList.filter((s) => s.platform === 'google').length,
+    snapchat: caseStudiesList.filter((s) => s.platform === 'snapchat').length,
     ecommerce: caseStudiesList.filter((s) => s.platform === 'ecommerce').length,
     b2b: caseStudiesList.filter((s) => s.platform === 'b2b').length,
   };
@@ -52,6 +54,12 @@ export const CaseStudiesSection: React.FC = () => {
       labelEn: t.caseStudiesSection.filterMeta,
       labelAr: t.caseStudiesSection.filterMeta,
       icon: <Layers className="w-3.5 h-3.5" />,
+    },
+    {
+      id: 'snapchat',
+      labelEn: t.caseStudiesSection.filterSnapchat,
+      labelAr: t.caseStudiesSection.filterSnapchat,
+      icon: <Ghost className="w-3.5 h-3.5" />,
     },
     {
       id: 'ecommerce',
@@ -149,7 +157,7 @@ export const CaseStudiesSection: React.FC = () => {
                 {/* Top Card Bar */}
                 <div className="px-6 py-3.5 sm:px-8 bg-surface/70 border-b border-border-hairline flex flex-wrap items-center justify-between gap-3 text-xs font-mono">
                   <div className="flex flex-wrap items-center gap-2 sm:gap-3 min-w-0">
-                    <span className="text-accent font-bold shrink-0">CASE_0{index + 1}</span>
+                    <span className="text-accent font-bold shrink-0">CASE_{String(index + 1).padStart(2, '0')}</span>
                     <span className="text-border-hairline shrink-0">•</span>
                     <span className="text-ink font-semibold font-sans">
                       <bdi>{lang === 'ar' ? study.categoryAr : study.category}</bdi>
@@ -266,6 +274,8 @@ export const CaseStudiesSection: React.FC = () => {
                           <span className="text-[11px] sm:text-xs">
                             {study.platform === 'google'
                               ? (lang === 'ar' ? 'سجل معتمد: Google Ads Manager' : 'Verified: Google Ads Manager')
+                              : study.platform === 'snapchat'
+                              ? (lang === 'ar' ? 'سجل معتمد: Snapchat Ads Manager' : 'Verified: Snapchat Ads Manager')
                               : (lang === 'ar' ? 'سجل معتمد: Meta Ads Manager' : 'Verified: Meta Ads Manager')}
                           </span>
                         </div>
@@ -292,7 +302,12 @@ export const CaseStudiesSection: React.FC = () => {
                             src={study.proofImage}
                             alt={study.title}
                             loading="lazy"
-                            className="w-full h-[220px] sm:h-[280px] lg:h-[300px] object-cover object-top transition-transform duration-300 group-hover/img:scale-[1.02]"
+                            style={study.proofAspect ? { aspectRatio: study.proofAspect } : undefined}
+                            className={`w-full transition-transform duration-300 group-hover/img:scale-[1.02] ${
+                              study.proofAspect
+                                ? 'object-cover object-right'
+                                : 'h-[220px] sm:h-[280px] lg:h-[300px] object-cover object-top'
+                            }`}
                           />
                           <div className="absolute inset-0 bg-ink/35 opacity-0 group-hover/img:opacity-100 transition-opacity flex items-center justify-center p-4">
                             <span className="px-4 py-2 rounded-full bg-ink/90 text-canvas text-xs font-bold font-mono flex items-center gap-2 shadow-lg backdrop-blur-xs">
@@ -404,11 +419,11 @@ export const CaseStudiesSection: React.FC = () => {
                 <X className="w-5 h-5" />
               </button>
             </div>
-            <div className="p-2 sm:p-4 overflow-auto max-h-[calc(92vh-64px)] bg-canvas-dark flex items-center justify-center">
+            <div className="p-2 sm:p-4 overflow-auto max-h-[calc(92vh-64px)] bg-canvas-dark flex items-start sm:items-center justify-start sm:justify-center">
               <img
                 src={lightboxImage}
                 alt="Campaign Proof Screenshot"
-                className="max-w-full h-auto object-contain rounded-lg shadow-md"
+                className="w-[860px] max-w-none sm:w-auto sm:max-w-full h-auto object-contain rounded-lg shadow-md"
               />
             </div>
           </div>
