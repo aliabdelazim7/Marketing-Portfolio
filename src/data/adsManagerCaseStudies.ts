@@ -9,7 +9,7 @@ export const adsManagerCaseStudies: CaseStudy[] = [
   {
     id: 'snap-digital-subscriptions',
     platform: 'snapchat',
-    proofImage: '/results/snap-digital-subscriptions.png',
+    proofImage: '/results/snap-digital-subscriptions.webp',
     proofAspect: 1190 / 430,
     category: 'Digital Subscriptions Store (Snapchat)',
     categoryAr: 'متجر اشتراكات رقمية (Snapchat)',
@@ -57,7 +57,7 @@ export const adsManagerCaseStudies: CaseStudy[] = [
   {
     id: 'meta-statistics-academy',
     platform: 'meta',
-    proofImage: '/results/meta-statistics-academy.png',
+    proofImage: '/results/meta-statistics-academy.webp',
     proofAspect: 1170 / 613,
     category: 'Statistics Training Academy (Meta)',
     categoryAr: 'أكاديمية تدريب في الإحصاء التطبيقي (Meta)',
@@ -114,7 +114,7 @@ export const adsManagerCaseStudies: CaseStudy[] = [
   {
     id: 'snap-car-brokerage-leads',
     platform: 'snapchat',
-    proofImage: '/results/snap-car-brokerage-leads.png',
+    proofImage: '/results/snap-car-brokerage-leads.webp',
     proofAspect: 1190 / 631,
     category: 'Car Brokerage (Snapchat)',
     categoryAr: 'وساطة بيع وشراء السيارات (Snapchat)',
@@ -167,7 +167,7 @@ export const adsManagerCaseStudies: CaseStudy[] = [
   {
     id: 'meta-ecommerce-web-design',
     platform: 'meta',
-    proofImage: '/results/meta-ecommerce-web-design.png',
+    proofImage: '/results/meta-ecommerce-web-design.webp',
     proofAspect: 1170 / 616,
     category: 'Online Store Design Service (Meta)',
     categoryAr: 'خدمة تصميم متاجر إلكترونية (Meta)',
@@ -224,7 +224,7 @@ export const adsManagerCaseStudies: CaseStudy[] = [
   {
     id: 'meta-coffee-gear-store',
     platform: 'meta',
-    proofImage: '/results/meta-coffee-gear-store.png',
+    proofImage: '/results/meta-coffee-gear-store.webp',
     proofAspect: 1190 / 498,
     category: 'Specialty Coffee Gear Store (Meta)',
     categoryAr: 'متجر أدوات القهوة المختصة (Meta)',
@@ -277,7 +277,7 @@ export const adsManagerCaseStudies: CaseStudy[] = [
   {
     id: 'snap-home-services-app',
     platform: 'snapchat',
-    proofImage: '/results/snap-home-services-app.png',
+    proofImage: '/results/snap-home-services-app.webp',
     proofAspect: 1190 / 582,
     category: 'Home Services App (Snapchat)',
     categoryAr: 'تطبيق خدمات منزلية (Snapchat)',
@@ -330,7 +330,7 @@ export const adsManagerCaseStudies: CaseStudy[] = [
   {
     id: 'snap-nfc-car-hanger',
     platform: 'snapchat',
-    proofImage: '/results/snap-nfc-car-hanger.png',
+    proofImage: '/results/snap-nfc-car-hanger.webp',
     proofAspect: 1190 / 478,
     category: 'NFC Athkar Car Hanger Store (Snapchat)',
     categoryAr: 'متجر تعليقة أذكار للسيارة بتقنية NFC (Snapchat)',

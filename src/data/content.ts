@@ -56,48 +56,6 @@ export interface CaseStudy {
   tags: string[];
 }
 
-export interface ExpertiseItem {
-  id: string;
-  number: string;
-  title: string;
-  titleAr: string;
-  description: string;
-  descriptionAr: string;
-  deliverables: string[];
-  deliverablesAr: string[];
-  tag: string;
-}
-
-export interface WorkflowStep {
-  step: string;
-  title: string;
-  titleAr: string;
-  shortDesc: string;
-  shortDescAr: string;
-  details: string[];
-  detailsAr: string[];
-  output: string;
-  outputAr: string;
-}
-
-export interface TestimonialItem {
-  id: string;
-  quote: string;
-  quoteAr: string;
-  context: string;
-  contextAr: string;
-  authorRole: string;
-  authorRoleAr: string;
-  category: string;
-  categoryAr: string;
-  screenshot: string;
-  timestamp: string;
-  metricsBadge: string;
-  metricsBadgeAr: string;
-  highlights: string[];
-  highlightsAr: string[];
-}
-
 export interface ExperienceItem {
   period: string;
   periodAr: string;
@@ -113,394 +71,21 @@ export interface ExperienceItem {
   highlightsAr: string[];
 }
 
-export const contentData = {
-  en: {
-    meta: {
-      name: "Ali Abdelazim",
-      title: "Performance Marketer & Media Buyer",
-      location: "Remote Worldwide • GCC & MENA Coverage",
-      availability: "Available for Q1/Q2 Audits & Campaigns",
-      heroHeadlinePrefix: "Ads That Drive Sales.",
-      heroHeadlineItalic: "Numbers That Hit Your Bank Account.",
-      heroSubheadline:
-        "I build, optimize, and scale paid acquisition systems across Meta and Google Ads. Treating every advertising dollar as capital deployed for measurable commercial growth — combining direct-response creative psychology with rock-solid server-side attribution.",
-      ctaPrimary: "Schedule a Growth Audit",
-      ctaSecondary: "Explore Real Case Studies",
-      viewWork: "View Selected Work",
-      statAdSpend: "650K+",
-      statAdSpendLabel: "Verified Impressions",
-      statAvgRoas: "1.18 EGP",
-      statAvgRoasLabel: "Lowest Cost Per Inquiry",
-      statConversionLift: "5,200+",
-      statConversionLiftLabel: "Buyer Chats & Orders",
-      statCampaigns: "740%",
-      statCampaignsLabel: "Peak ROAS Achieved",
-      linkedinUrl: "https://www.linkedin.com/in/ali-abdelazim/",
-      cvUrl: "/Ali_Abdelazim_Resume.pdf",
-      ctaResume: "View CV (PDF)",
-    },
-    nav: {
-      work: "Work",
-      about: "Philosophy",
-      expertise: "Capabilities",
-      journey: "Timeline",
-      contact: "Contact",
-      reviews: "Reviews",
-      cv: "CV",
-      auditButton: "Audit",
-    },
-    hero: {
-      liveStatus: "Live & Taking Q1/Q2 Projects",
-      badgeText: "Performance Marketer & Media Buyer",
-      scrollPrompt: "Scroll to explore systems & results",
-      highlights: [
-        "Meta Ads Architecture & CBO Scaling",
-        "Google Search & Shopping (P-Max)",
-        "Server-Side CAPI Tracking",
-        "Funnel Economics & Net Margins",
-      ],
-    },
-    about: {
-      chapter: "02 // PHILOSOPHY & MINDSET",
-      title: "Advertising is not magic or vanity likes. It is commercial capital deployed to generate profit.",
-      p1: "Over two years in performance marketing and media buying, I've seen brands make the same two costly mistakes: either creating artsy ads that look pretty but don't generate a single sale, or randomly boosting posts inside Ads Manager without understanding customer psychology or purchase triggers.",
-      p2: "My approach combines both: direct-response creative that hooks your ideal buyer and compels them to order, paired with disciplined campaign architecture (CBO, Google Performance Max) and bulletproof server-side tracking (CAPI) to eliminate wasted spend.",
-      p3: "No vanity reach. No fake platform metrics that evaporate when you check your bank account. Just clear commercial focus: lowering your cost per inquiry, boosting average order value, and scaling campaigns that deliver predictable net profit.",
-      pillars: [
-        {
-          title: "The Creative Testing Engine",
-          desc: "Creative is your real targeting lever on Meta. We test hooks, formats, and angles rapidly to isolate winning ads before scaling spend.",
-        },
-        {
-          title: "Server-Side Tracking (CAPI)",
-          desc: "Clean Conversions API and Pixel integration to ensure full attribution data flow despite iOS updates and browser blockers.",
-        },
-        {
-          title: "Unit Economics & Margins",
-          desc: "Aligning ad spend with gross margins, shipping costs, and repeat purchases so scaling produces real profit, not just cash turnover.",
-        },
-      ],
-    },
-    caseStudiesSection: {
-      chapter: "01 // VERIFIED CASE STUDIES",
-      title: "Real commercial results backed by raw data and strategy.",
-      subtitle:
-        "Every case study below represents actual client campaigns, verified Ads Manager screenshots, and proven marketing methodology across Meta, Google and Snapchat.",
-      ctaDetails: "Inspect Deep Breakdown",
-      closeDetails: "Close Breakdown",
-      filterAll: "All Channels",
-      filterMeta: "Meta Ads (IG & FB)",
-      filterGoogle: "Google Ads",
-      filterSnapchat: "Snapchat Ads",
-      filterEcommerce: "E-Commerce Stores",
-      filterB2b: "B2B & Wholesale",
-      expandButton: "View Remaining Case Studies",
-      expandSubtitle: "Explore results across Salla, Shopify, Google Ads, and B2B wholesale campaigns",
-      collapseButton: "Show Top Flagship Cases Only",
-      modalTitles: {
-        challenge: "The Core Business Challenge",
-        strategy: "Strategy & Tactical Framework",
-        funnel: "Full Funnel Architecture",
-        creative: "Creative Hypothesis & Testing Matrix",
-        results: "Key Commercial Outcomes & Learnings",
-      },
-    },
-    expertiseSection: {
-      chapter: "03 // CORE CAPABILITIES",
-      title: "A practical stack engineered for profitable acquisition.",
-      subtitle: "Focused on technical campaign architecture, behavioral direct response, and reliable attribution.",
-    },
-    methodologySection: {
-      chapter: "04 // HOW I WORK",
-      title: "A seven-stage operating system for predictable campaign scale.",
-      subtitle: "No guesswork. Every campaign follows a structured sequence from initial audit to scaled profitability.",
-      keyDeliverable: "Phase Deliverable",
-    },
-    calculatorSection: {
-      chapter: "05 // INTERACTIVE UNIT ECONOMICS",
-      title: "Media Buying ROI & Breakeven Simulator",
-      subtitle:
-        "Test your campaign assumptions before allocating capital. Adjust spend, conversion rates, and average order value to model required CPA and contribution revenue.",
-      monthlySpend: "Monthly Ad Budget ($)",
-      aov: "Average Order / Deal Value ($)",
-      conversionRate: "Store / Lander Conversion Rate (%)",
-      targetRoas: "Target ROAS Multiplier",
-      outputRevenue: "Projected Gross Revenue",
-      outputCpa: "Allowable Target CPA",
-      outputOrders: "Required Orders / Conversions",
-      outputProfit: "Gross Ad Contribution (Revenue - Spend)",
-      note: "Based on standard performance funnel economics. Use this model during our discovery call to evaluate campaign viability.",
-    },
-    testimonialsSection: {
-      chapter: "05 // LIVE CLIENT FEEDBACK",
-      title: "Real, unfiltered feedback from active campaigns.",
-      subtitle:
-        "Direct WhatsApp screenshots from business owners and partners — verifying lead inflow, rapid problem-solving, and day-to-day execution reliability.",
-      verifiedBadge: "Verified WhatsApp Communication",
-      zoomPrompt: "Click screenshot to inspect full resolution",
-      closeModal: "Close Preview",
-      viewFullChat: "View Full Screenshot",
-    },
-    experienceSection: {
-      chapter: "04 // PROFESSIONAL JOURNEY",
-      title: "Focused, rigorous hands-on execution.",
-      subtitle: "Two years of continuous ad spend management, testing, and conversion optimization.",
-      downloadResume: "View Full CV (PDF)",
-      resumeSubtext: "Official 2-Page Verified Resume • Experience, Track Record & Education",
-    },
-    contactSection: {
-      chapter: "06 // DIRECT CONTACT & AUDIT",
-      title: "Ready to scale your paid acquisition with discipline?",
-      subtitle:
-        "Whether you're launching a new venture, troubleshooting rising customer acquisition costs, or seeking a media buyer to scale an existing funnel.",
-      formName: "Your Full Name",
-      formEmail: "Work Email Address",
-      formCompany: "Company / Brand Name",
-      formBudget: "Monthly Ad Spend Range",
-      formBudgetOptions: [
-        "Under $2,500 / month",
-        "$2,500 – $5,000 / month",
-        "$5,000 – $15,000 / month",
-        "$15,000+ / month",
-      ],
-      formGoal: "Primary Business Objective",
-      formGoalOptions: [
-        "Scale E-commerce Sales profitably",
-        "Generate High-Intent B2B / Service Leads",
-        "Audit & Fix Underperforming Meta Ads",
-        "Set up Tracking, CAPI & Funnel Strategy",
-      ],
-      formMessage: "Brief Campaign Details or Challenge",
-      formSubmit: "Submit Audit Request",
-      formSuccess: "Thank you! Ali will review your details and respond within 24 hours.",
-      directHeading: "Or Connect Directly",
-      emailLabel: "Direct Email",
-      emailValue: "ali.performance.ads@gmail.com",
-      whatsappLabel: "WhatsApp Direct",
-      whatsappValue: "+20 155 322 4824",
-      whatsappRaw: "201553224824",
-      locationLabel: "HQ Timezone",
-      locationValue: "Remote Worldwide (UTC+2) • GCC & MENA Active",
-      copyEmail: "Copy Email",
-      copied: "Copied to Clipboard!",
-      verifiedNote: "Verified Channels • Direct Response Within 24 Hours",
-      linkedinLabel: "LinkedIn Profile",
-      linkedinValue: "linkedin.com/in/ali-abdelazim",
-      linkedinUrl: "https://www.linkedin.com/in/ali-abdelazim/",
-      cvLabel: "Official CV (PDF)",
-      cvValue: "Ali_Abdelazim_Resume.pdf",
-      cvUrl: "/Ali_Abdelazim_Resume.pdf",
-      cvAction: "View PDF",
-      connectAction: "Connect",
-    },
-    footer: {
-      colophon: "Designed & engineered as an art-directed performance marketing showcase.",
-      rights: "All rights reserved. © 2026 Ali Abdelazim.",
-      backToTop: "Back to top",
-    },
-  },
-  ar: {
-    meta: {
-      name: "علي عبد العظيم",
-      title: "أخصائي تسويق الأداء وإدارة الحملات الإعلانية (Performance Marketer & Media Buyer)",
-      location: "إدارة الحملات الإقليمية والدولية (عن بُعد) • الخليج ومصر",
-      availability: "متاح لاستلام مشاريع جديدة وتدقيق الحسابات الإعلانية",
-      heroHeadlinePrefix: "إعلانات موجهة لتحقيق المبيعات.",
-      heroHeadlineItalic: "وعوائد ملموسة تعزز نمو أرباحك.",
-      heroSubheadline:
-        "أقوم ببناء وتطوير وإدارة منظومات الإعلانات المدفوعة عبر منصات Meta وGoogle Ads. أتعامل مع كل دولار إعلاني كرأس مال استثماري يستهدف تحقيق نمو تجاري مستدام — عبر الدمج بين سيكولوجية الإعلانات المباشرة والربط التقني المتقدم لتتبع التحويلات.",
-      ctaPrimary: "طلب تدقيق الحساب الإعلاني",
-      ctaSecondary: "استعراض دراسات الحالة والنتائج",
-      viewWork: "استكشف النتائج الموثقة",
-      statAdSpend: "+650 ألف",
-      statAdSpendLabel: "مرات ظهور محققة",
-      statAvgRoas: "1.18 ج.م",
-      statAvgRoasLabel: "أدنى تكلفة محادثة شراء",
-      statConversionLift: "+5,200",
-      statConversionLiftLabel: "محادثة شراء وطلب مكتمل",
-      statCampaigns: "740%",
-      statCampaignsLabel: "أعلى عائد إعلاني محقق (ROAS)",
-      linkedinUrl: "https://www.linkedin.com/in/ali-abdelazim/",
-      cvUrl: "/Ali_Abdelazim_Resume.pdf",
-      ctaResume: "عرض السيرة الذاتية (CV)",
-    },
-    nav: {
-      work: "النتائج",
-      about: "الفلسفة",
-      expertise: "الخدمات",
-      journey: "المسار",
-      contact: "تواصل",
-      reviews: "آراء العملاء",
-      cv: "الـ CV",
-      auditButton: "طلب تدقيق",
-    },
-    hero: {
-      liveStatus: "متاح لبدء حملات ومشاريع الربع الحالي",
-      badgeText: "إدارة الحملات الإعلانية الممولة (Meta & Google Ads)",
-      scrollPrompt: "استكشف منهجية العمل والنتائج الموثقة بالأرقام",
-      highlights: [
-        "هيكلة حسابات Meta المتقدمة وتوسيع الميزانيات بأمان (CBO)",
-        "حملات بحث وجوجل للتسوق (Google Search & Performance Max)",
-        "ربط تتبع التحويلات عبر الخادم (Meta Conversions API - CAPI)",
-        "تحليل اقتصاديات الوحدة وهوامش الربح الصافية (Unit Economics)",
-      ],
-    },
-    about: {
-      chapter: "02 // الفلسفة ومنهجية العمل",
-      title: "الإعلانات المدفوعة ليست مجرد تفاعل سطحي.. بل استثمار مباشر يجب أن ينعكس نمواً في أرباحك.",
-      p1: "خلال عامين من الإدارة الميدانية للحملات الإعلانية وشراء المساحات الإعلانية (Media Buying)، لمست فجوتين متكررتين لدى معظم الشركات والعلامات التجارية: إما إعلانات ذات تصاميم جذابة لكنها تفتقر للقدرة البيعية وتهدر الميزانيات، أو تركيز تقني بحت على إعدادات الحساب دون فهم عميق لسيكولوجية المشتري ودوافع اتخاذ القرار.",
-      p2: "ترتكز منهجيتي على التوفيق بين الجانبين: إنتاج محتوى إعلاني موجه ومقاطع فيديو تحفز الرغبة الشرائية وتخاطب المشترين بدقة، بالتوازي مع بنية فنية منضبطة تعتمد على حملات CBO الموحدة، حملات Google Performance Max، وتتبع الخادم المباشر عبر Conversions API للقضاء على أي هدر في الميزانية.",
-      p3: "لا أعتمد على مؤشرات الوصول السطحية أو الوعود النظرية غير المجدية تجارياً. ينصب تركيزي الكامل مع شركاء الأعمال على المقاييس الفعلية: تكلفة الاستحواذ على العميل (CPA)، جودة العملاء المحتملين، وصافي العائد المحقق على الإنفاق الإعلاني (ROAS).",
-      pillars: [
-        {
-          title: "منظومة اختبار المحتوى الإعلاني (Creative Testing)",
-          desc: "المحتوى الإعلاني هو أداة الاستهداف الأقوى حالياً. نختبر زوايا ورسائل تسويقية متعددة لفرز الإعلانات الرابحة ذات التحويل الأعلى قبل توسيع الإنفاق.",
-        },
-        {
-          title: "دقة التتبع وربط الخوادم (Data & CAPI Tracking)",
-          desc: "إعداد وتفعيل Meta Conversions API وGoogle Tag Manager مباشرة من جانب الخادم لمواجهة قيود التتبع وضمان مطابقة البيانات بدقة متناهية.",
-        },
-        {
-          title: "تحليل اقتصاديات الوحدة والربحية (Unit Economics)",
-          desc: "دراسة تكاليف الاستحواذ مقابل هوامش الربح الإجمالية وقيمة الطلب، لضمان أن توسيع الحملات يرفع صافي الأرباح وليس مجرد تدوير للسيولة.",
-        },
-      ],
-    },
-    caseStudiesSection: {
-      chapter: "01 // نتائج وحملات موثقة بالأرقام",
-      title: "نتائج حقيقية من واقع الحملات.. قائمة على بيانات موثقة وقابلة للتحقق.",
-      subtitle:
-        "تستعرض كل دراسة حالة أدناه حملة واقعية مع مؤشرات الأداء الأساسية، وسجل النتائج، واستراتيجية التنفيذ المعتمدة على منصات Meta وGoogle وSnapchat.",
-      ctaDetails: "تفاصيل دراسة الحالة والبيانات",
-      closeDetails: "إغلاق التفاصيل",
-      filterAll: "جميع القنوات",
-      filterMeta: "إعلانات Meta",
-      filterGoogle: "إعلانات Google",
-      filterSnapchat: "إعلانات Snapchat",
-      filterEcommerce: "متاجر إلكترونية (سلة & Shopify)",
-      filterB2b: "خدمات وتجارة B2B",
-      expandButton: "عرض كافة دراسات الحالة والنتائج",
-      expandSubtitle: "استعراض نتائج إضافية لمتاجر سلة، Shopify، إعلانات Google، وتجارة B2B",
-      collapseButton: "عرض أهم دراستين فقط",
-      modalTitles: {
-        challenge: "التحدي التشغيلي والأهداف",
-        strategy: "الاستراتيجية وهيكلة الميزانية",
-        funnel: "مسار التحويل ورحلة العميل (Funnel)",
-        creative: "اختبار المحتوى والزوايا الإعلانية",
-        results: "النتائج النهائية والدروس المستفادة",
-      },
-    },
-    expertiseSection: {
-      chapter: "03 // مجالات التخصص والقدرات الفنية",
-      title: "منظومة متكاملة لإدارة الحملات الإعلانية وتوسيع المبيعات بأمان.",
-      subtitle: "تركيز استراتيجي على التنفيذ الفني الاحترافي، ابتكار المحتوى البيعي، والتحليل الدقيق للعائد الاستثماري.",
-    },
-    methodologySection: {
-      chapter: "04 // مراحل ومنهجية العمل",
-      title: "نظام تشغيلي من 7 مراحل يضمن استقرار النمو والربحية.",
-      subtitle: "منهجية منضبطة تستند إلى البيانات لحماية رأس المال الإعلاني، تبدأ بالتدقيق والتحليل الأولي وتتدرج نحو التوسع ومضاعفة الإنفاق المدروس.",
-      keyDeliverable: "المخرجات المعتمدة لهذه المرحلة",
-    },
-    calculatorSection: {
-      chapter: "05 // محاكي اقتصاديات الوحدة والعائد",
-      title: "حاسبة التكلفة ونقطة التعادل الإعلاني (ROAS & Unit Economics Modeler)",
-      subtitle:
-        "نمذجة وتوقع الأرقام المالية قبل إطلاق الحملات. أدخل الميزانية المقترحة، متوسط قيمة الطلب، ونسبة التحويل، لحساب تكلفة الاستحواذ المستهدفة وحجم المبيعات المتوقع.",
-      monthlySpend: "الميزانية الشهرية المقترحة ($)",
-      aov: "متوسط قيمة الطلب / سلة الشراء ($)",
-      conversionRate: "معدل تحويل المتجر أو صفحة البيع (%)",
-      targetRoas: "مضاعف العائد المستهدف على الإنفاق (ROAS)",
-      outputRevenue: "إجمالي المبيعات المتوقعة",
-      outputCpa: "أقصى تكلفة استحواذ مسموحة (Target CPA)",
-      outputOrders: "عدد الطلبات المستهدفة",
-      outputProfit: "فائض الإنفاق الإعلاني (المبيعات - الميزانية)",
-      note: "يعتمد هذا النموذج على معادلات مسار التحويل المعيارية. يمكننا مناقشة هذه الأرقام تفصيلياً خلال جلسة تدقيق الحساب لتحديد المستهدفات بدقة.",
-    },
-    testimonialsSection: {
-      chapter: "05 // آراء وتجارب العملاء الحية",
-      title: "رسائل حقيقية ومباشرة من قلب الحملات الإعلانية.",
-      subtitle:
-        "لقطات شاشة أصلية من محادثات WhatsApp اليومية مع أصحاب الأعمال والشركاء — تبرهن على غزارة تدفق الطلبات، التفكير الهندسي، والثقة في التنفيذ.",
-      verifiedBadge: "محادثة موثقة عبر WhatsApp",
-      zoomPrompt: "اضغط على الصورة لمعاينة لقطة الشاشة بالحجم الكامل",
-      closeModal: "إغلاق المعاينة",
-      viewFullChat: "معاينة اللقطة بالحجم الكامل",
-    },
-    experienceSection: {
-      chapter: "04 // الخبرة والمسار المهني",
-      title: "عامان من الخبرة الميدانية المركزة في إدارة وتوسيع الحملات الإعلانية.",
-      subtitle: "إدارة تشغيلية يومية لميزانيات إعلانية على منصات Meta وGoogle، تشمل اختبار مئات الأصول الإعلانية وتحسين معدلات التحويل التجاري.",
-      downloadResume: "استعراض السيرة الذاتية الكاملة (PDF)",
-      resumeSubtext: "سيرة ذاتية رسمية موثقة من صفحتين • الخبرات، سابقة الأعمال والتعليم",
-    },
-    contactSection: {
-      chapter: "06 // قنوات الاتصال وطلب التدقيق",
-      title: "هل أنت مستعد لمضاعفة مبيعاتك وبناء منظومة إعلانية رابحة؟",
-      subtitle:
-        "سواء كنت تؤسس علامة تجارية جديدة، أو تسعى لخفض تكلفة الاستحواذ ورفع كفاءة ميزانياتك الإعلانية، أو تبحث عن متخصص يدير ويوجه حساباتك باحترافية.",
-      formName: "الاسم بالكامل",
-      formEmail: "البريد الإلكتروني المهني",
-      formCompany: "اسم العلامة التجارية أو المنشأة",
-      formBudget: "الميزانية الإعلانية الشهرية المتوقعة",
-      formBudgetOptions: [
-        "أقل من 2,500$ شهرياً (أو ما يعادلها)",
-        "من 2,500$ إلى 5,000$ شهرياً",
-        "من 5,000$ إلى 15,000$ شهرياً",
-        "أكثر من 15,000$ شهرياً",
-      ],
-      formGoal: "الهدف الرئيسي المطلوب تحقيقه",
-      formGoalOptions: [
-        "زيادة مبيعات المتجر الإلكتروني ورفع العائد الاستثماري (ROAS)",
-        "استقطاب عملاء محتملين مؤهلين (B2B، خدمات، عقارات)",
-        "تدقيق وإعادة هيكلة الحسابات الإعلانية منخفضة الأداء",
-        "التهيئة الفنية للتتبع المتقدم وربط CAPI ومسارات التحويل",
-      ],
-      formMessage: "نبذة عن النشاط التجاري والتحديات التسويقية الحالية",
-      formSubmit: "إرسال طلب تدقيق الحساب الإعلاني",
-      formSuccess: "تم استلام طلبك بنجاح. سأقوم بدراسة تفاصيل الحساب والتواصل معك خلال 24 ساعة.",
-      directHeading: "قنوات الاتصال المباشر",
-      emailLabel: "البريد الإلكتروني المباشر",
-      emailValue: "ali.performance.ads@gmail.com",
-      whatsappLabel: "واتساب (محادثات واتصال)",
-      whatsappValue: "+20 155 322 4824",
-      whatsappRaw: "201553224824",
-      locationLabel: "نطاق العمل وموقع الخدمة",
-      locationValue: "إدارة الحملات الإقليمية والدولية (عن بُعد) • الخليج ومصر",
-      copyEmail: "نسخ البريد الإلكتروني",
-      copied: "تم النسخ بنجاح!",
-      verifiedNote: "قنوات اتصال رسمية ومباشرة • استجابة مهنية خلال 24 ساعة",
-      linkedinLabel: "الملف المهني على LinkedIn",
-      linkedinValue: "linkedin.com/in/ali-abdelazim",
-      linkedinUrl: "https://www.linkedin.com/in/ali-abdelazim/",
-      cvLabel: "السيرة الذاتية الرسمية (PDF)",
-      cvValue: "Ali_Abdelazim_Resume.pdf",
-      cvUrl: "/Ali_Abdelazim_Resume.pdf",
-      cvAction: "عرض PDF",
-      connectAction: "تواصل",
-    },
-    footer: {
-      colophon: "تم تصميم وتطوير هذا الموقع كمعرض أعمال مهني يبرز نتائج ومنهجية تسويق الأداء وإدارة الحملات الإعلانية.",
-      rights: "جميع الحقوق محفوظة. © 2026 علي عبد العظيم.",
-      backToTop: "العودة للأعلى",
-    },
-  },
-};
-
 export const caseStudiesList: CaseStudy[] = [
   {
     id: "google-ads-saudi",
     platform: "google",
     category: "Google Ads & Looker Studio Attribution",
     categoryAr: "إعلانات Google وتتبع Looker Studio (السعودية)",
-    title: "Scaling Google Search & Shopping to 55.8K SAR at 606% Actual ROAS",
-    titleAr: "تحقيق مبيعات 55,800 ريال وعائد 606% على إعلانات Google",
+    title: "55.8K SAR in Sales at 6.06x ROAS on Google Ads",
+    titleAr: "مبيعات 55.8 ألف ريال بعائد 6.06x على إعلانات Google",
     tagline: "Laser-focused Performance Max and Search campaigns delivering 213+ high-value purchases in the Saudi market.",
     taglineAr: "حملات بحث وأداء أقصى (Performance Max) استهدفت نية الشراء في السوق السعودي، محققة 213 طلباً بعائد استثماري 6.06x.",
     clientIndustry: "E-Commerce & Retail (KSA)",
     clientIndustryAr: "تجارة إلكترونية وتجزئة (السوق السعودي)",
     timeframe: "Scale Phase (Looker Studio Verified)",
     timeframeAr: "مرحلة التوسع وتنمية المبيعات",
-    proofImage: "/results/google-ads-scale.png",
+    proofImage: "/results/google-ads-scale.webp",
     metrics: [
       {
         label: "Sales Generated",
@@ -536,9 +121,9 @@ export const caseStudiesList: CaseStudy[] = [
     challengeAr:
       "استهدف المتجر التوسع السريع في السوق السعودي عبر إعلانات Google واقتناص الباحثين ذوي نية الشراء العالية، مع اشتراط الحفاظ على عائد إعلاني لا يقل عن 350% ROAS لحماية هوامش الربح الصافية.",
     strategy:
-      "Engineered an integrated Google Ads structure combining precision long-tail Search with asset-optimized Performance Max. Applied negative keyword filters to drive average CPC down to 0.48 SAR, and verified true transaction values with Looker Studio attribution.",
+      "Engineered an integrated Google Ads structure combining precision long-tail Search with asset-optimized Performance Max. Applied negative keyword filters and verified true transaction values with Looker Studio attribution.",
     strategyAr:
-      "بناء هيكل حملات متكامل يجمع بين الكلمات الدلالية المحددة (Long-Tail Search) وحملات Performance Max المحدثة، مع تطبيق معايير استبعاد الكلمات غير المجدية لخفض تكلفة النقرة إلى 0.48 ريال، والتحقق من القيمة الشرائية عبر Looker Studio.",
+      "بناء هيكل حملات متكامل يجمع بين الكلمات الدلالية المحددة (Long-Tail Search) وحملات Performance Max المحدثة، مع تطبيق معايير استبعاد الكلمات غير المجدية والتحقق من القيمة الشرائية عبر Looker Studio.",
     campaignStructure: [
       {
         funnelStage: "High-Intent Google Search (65% Budget)",
@@ -602,19 +187,19 @@ export const caseStudiesList: CaseStudy[] = [
     tags: ["Google Ads", "KSA Market", "606% ROAS", "55.8K SAR", "Performance Max"],
   },
   {
-    id: "hassan-elhout",
+    id: "meta-equipment-supplier",
     platform: "meta",
     category: "Heavy Equipment & Industrial Machinery (Meta)",
     categoryAr: "المعدات الثقيلة والآلات الصناعية ومضخات المياه (Meta)",
-    title: "Generating 3,100+ Qualified Inquiries for Industrial Equipment & Machinery at 1.95 EGP Each",
-    titleAr: "أكثر من 3,100 محادثة شراء لمعدات صناعية ومضخات مياه بمتوسط 1.95 جنيه للمحادثة",
+    title: "3,100+ WhatsApp Conversations at EGP 1.95 Each for an Equipment Supplier",
+    titleAr: "أكثر من 3,100 محادثة بمتوسط 1.95 جنيه لمورّد معدات صناعية",
     tagline: "Direct-response video demonstrations showcasing heavy machinery, power saws, and water pumps to commercial buyers.",
     taglineAr: "استعراض عملي حي لقوة الآلات ومناشير الخشب ومضخات المياه حقق تدفقاً استثنائياً لطلبات الشراء والتوريد التجاري.",
     clientIndustry: "Heavy Machinery, Power Saws & Water Pumps",
     clientIndustryAr: "المعدات الثقيلة والآلات ومضخات المياه والمناشير",
     timeframe: "Scale Phase (Verified Results)",
     timeframeAr: "مرحلة التوسع ومضاعفة المبيعات",
-    proofImage: "/results/hassan-elhout.png",
+    proofImage: "/results/meta-equipment-supplier.webp",
     metrics: [
       {
         label: "Buyer Conversations",
@@ -721,15 +306,15 @@ export const caseStudiesList: CaseStudy[] = [
     platform: "ecommerce",
     category: "Salla Store & GCC Growth",
     categoryAr: "متجر سلة وتجارة إلكترونية (الخليج)",
-    title: "Breaking Store Records with 120,797 SAR Monthly Revenue & 458 Orders on Salla",
-    titleAr: "تحقيق مبيعات قياسية بلغت 120,797 ريال و458 طلباً مكتملاً على منصة سلة",
+    title: "SAR 120,797 in One Month From 458 Orders on Salla",
+    titleAr: "120,797 ريال في شهر واحد من 458 طلباً على سلة",
     tagline: "Surpassing the 100K monthly milestone by +20,797 SAR through multi-channel acquisition and high-intent funnel conversion.",
     taglineAr: "تجاوز المستهدف الشهري بفائض 20,797+ ريال مع توجيه 25,943 زيارة شرائية عالية التحويل للمتجر.",
     clientIndustry: "E-Commerce Platform (Salla)",
     clientIndustryAr: "تجارة إلكترونية وتجزئة (منصة سلة - الخليج)",
     timeframe: "Monthly Record Phase",
     timeframeAr: "شهر المبيعات القياسي (سبتمبر)",
-    proofImage: "/results/salla-ecommerce.png",
+    proofImage: "/results/salla-ecommerce.webp",
     metrics: [
       {
         label: "Monthly Revenue",
@@ -834,15 +419,15 @@ export const caseStudiesList: CaseStudy[] = [
     platform: "ecommerce",
     category: "Shopify International E-Commerce",
     categoryAr: "متجر Shopify وتجارة دولية بالدولار",
-    title: "Generating $8,371.57 Revenue at 3.68x ROAS with 725 Started Checkouts",
-    titleAr: "تحقيق مبيعات 8,370 دولار ومضاعف عائد 3.68x على متجر Shopify مع 725 مبادرة دفع",
-    tagline: "Scaling direct-to-consumer store acquisition on Shopify with $2,275 ad spend and peak test windows hitting 4.98x ROAS.",
-    taglineAr: "إدارة وتوسيع مبيعات متجر تجارة إلكترونية دولي بميزانية 2,275 دولار مع بلوغ العائد 4.98x في فترات الذروة.",
+    title: "$8,371 in Sales at 3.68x ROAS for a Shopify Store",
+    titleAr: "مبيعات 8,371 دولار بعائد 3.68x لمتجر Shopify",
+    tagline: "Scaling direct-to-consumer store acquisition on Shopify with $2,275 ad spend at a 3.68x ROAS.",
+    taglineAr: "إدارة وتوسيع مبيعات متجر تجارة إلكترونية دولي بميزانية 2,275 دولار وعائد 3.68x.",
     clientIndustry: "International E-Commerce (Shopify)",
     clientIndustryAr: "تجارة إلكترونية دولية ومتاجر Shopify",
     timeframe: "Scale Phase Execution",
     timeframeAr: "مرحلة التوسع والمبيعات الدولية",
-    proofImage: "/results/shopify-usd-scale.png",
+    proofImage: "/results/shopify-usd-scale.webp",
     metrics: [
       {
         label: "Total Sales",
@@ -855,8 +440,8 @@ export const caseStudiesList: CaseStudy[] = [
         label: "Purchase ROAS",
         labelAr: "العائد على الإنفاق (ROAS)",
         value: "3.68x",
-        sublabel: "Peak windows reached 4.98x",
-        sublabelAr: "وصل إلى 4.98x في فترات الذروة",
+        sublabel: "On $2,275 ad spend",
+        sublabelAr: "بإنفاق 2,275 دولار",
       },
       {
         label: "Checkouts Started",
@@ -946,15 +531,15 @@ export const caseStudiesList: CaseStudy[] = [
     platform: "google",
     category: "Google Ads & Holiday Scaling",
     categoryAr: "إعلانات Google وتوسيع مبيعات موسم Q4",
-    title: "Dominating Q4 Sales with 740.10% Actual ROAS & 10.8K SAR Revenue on Google",
-    titleAr: "تحقيق عائد استثنائي 740% ومبيعات 10,800 ريال في موسم تخفيضات Q4",
+    title: "SAR 10.8K in Sales at 7.40x ROAS in the Q4 Sale Season",
+    titleAr: "مبيعات 10.8 ألف ريال بعائد 7.40x في موسم تخفيضات نهاية العام",
     tagline: "Capitalizing on peak holiday buyer demand with razor-sharp CPCs under 0.50 SAR and high-converting search intent.",
     taglineAr: "استثمار موسم التخفيضات بحملات بحثية مركزة حققت تكلفة نقرة أقل من 0.50 ريال وعائد استثماري 7.4x.",
     clientIndustry: "E-Commerce (Q4 Holiday Scale)",
     clientIndustryAr: "تجارة إلكترونية (موسم تخفيضات نهاية العام Q4)",
     timeframe: "Q4 Holiday Season",
     timeframeAr: "موسم التخفيضات والربع الأخير",
-    proofImage: "/results/google-ads-q4.png",
+    proofImage: "/results/google-ads-q4.webp",
     metrics: [
       {
         label: "Peak Actual ROAS",
@@ -971,13 +556,6 @@ export const caseStudiesList: CaseStudy[] = [
         sublabelAr: "إيرادات مؤكدة عبر الحملة",
       },
       {
-        label: "Average CPC",
-        labelAr: "متوسط تكلفة النقرة (CPC)",
-        value: "0.48 ر.س",
-        sublabel: "Razor-sharp bidding",
-        sublabelAr: "مزايدة ذكية بأقل من نصف ريال للنقرة",
-      },
-      {
         label: "Lean Ad Cost",
         labelAr: "الميزانية المنفقة",
         value: "1,460 ر.س",
@@ -990,9 +568,9 @@ export const caseStudiesList: CaseStudy[] = [
     challengeAr:
       "خلال موسم الربع الأخير (Q4)، ترتفع تكلفة المزايدة (CPC) على إعلانات Google بصورة حادة. تمثل التحدي في تحقيق حجم مبيعات قوي دون الانزلاق إلى مزايدات مكلفة مع المنافسين الكبار.",
     strategy:
-      "Captured specific commercial long-tail keywords that competitors overlooked. Implemented automated Target ROAS bidding paired with seasonal promotion extensions, securing 0.48 SAR CPCs and a 740.10% ROAS.",
+      "Captured specific commercial long-tail keywords that competitors overlooked. Implemented automated Target ROAS bidding paired with seasonal promotion extensions, reaching a 740.10% ROAS.",
     strategyAr:
-      "اقتناص الكلمات الدلالية النوعية ذات النية الشرائية الصريحة التي يغفل عنها المنافسون، وتطبيق استراتيجية Target ROAS التلقائية مع إضافات العروض الموسمية، مما خفض النقرة إلى 0.48 ريال وحقق عائد 740.10%.",
+      "اقتناص الكلمات الدلالية النوعية ذات النية الشرائية الصريحة التي يغفل عنها المنافسون، وتطبيق استراتيجية Target ROAS التلقائية مع إضافات العروض الموسمية، مما حقق عائد 740.10%.",
     campaignStructure: [
       {
         funnelStage: "Holiday Promotion Search Ads (80% Budget)",
@@ -1039,34 +617,34 @@ export const caseStudiesList: CaseStudy[] = [
         "عناوين تركز على محدودية الوقت المتبقي مقابل عناوين مزايا المنتجات العامة",
       ],
       winningAsset:
-        "Countdown search copy with transparent shipping discount unlocked a peak 740.10% ROAS and 0.48 SAR CPC.",
+        "Countdown search copy with transparent shipping discount unlocked a peak 740.10% ROAS.",
       winningAssetAr:
-        "نص البحث المقترن بالعد التنازلي وتخفيض الشحن حقق أعلى عائد استثماري بلغ 740.10% ROAS بتكلفة نقرة 0.48 ريال.",
+        "نص البحث المقترن بالعد التنازلي وتخفيض الشحن حقق أعلى عائد استثماري بلغ 740.10% ROAS.",
       learning:
         "During high-competition seasons, precision intent targeting combined with transparent price offers in the title secures high ROAS at fractional CPCs.",
       learningAr:
         "خلال مواسم المنافسة الإعلانية الشرسة، يؤدي الاستهداف الدقيق لنوايا البحث المقترن بعروض واضحة في العنوان إلى تحقيق أعلى عائد بأقل تكلفة ممكنة.",
     },
     resultsSummary:
-      "Delivered an extraordinary 740.10% ROAS and 10,800 SAR in revenue on just 1,460 SAR ad spend with a record 0.48 SAR average CPC.",
+      "Delivered a 740.10% ROAS and 10,800 SAR in revenue on just 1,460 SAR ad spend.",
     resultsSummaryAr:
-      "تحقيق عائد استثنائي 740.10% ROAS وإيرادات قدرها 10,800 ريال مقابل إنفاق إعلاني 1,460 ريال فقط مع تكلفة نقرة قياسية 0.48 ريال.",
-    tags: ["Google Ads", "740% ROAS", "Q4 Scale", "0.48 SAR CPC", "E-Commerce"],
+      "تحقيق عائد 740.10% ROAS وإيرادات قدرها 10,800 ريال مقابل إنفاق إعلاني 1,460 ريال فقط.",
+    tags: ["Google Ads", "740% ROAS", "Q4 Scale", "E-Commerce"],
   },
   {
-    id: "devora",
+    id: "meta-software-company",
     platform: "meta",
     category: "Enterprise Software & Tech Solutions",
     categoryAr: "الأنظمة البرمجية والمواقع وتطبيقات الهاتف (Meta)",
-    title: "Generating 740+ Commercial Inquiries for Enterprise Software Systems & Web Apps",
-    titleAr: "أكثر من 740 استفسار تجاري لشركات لطلب أنظمة برمجية ومواقع وتطبيقات",
+    title: "740+ Business Enquiries for a Software Company",
+    titleAr: "أكثر من 740 استفساراً لشركة برمجيات",
     tagline: "High-intent B2B messaging campaigns generating qualified corporate leads for management software, web platforms, and mobile apps.",
     taglineAr: "حملات استجابة مباشرة لاستقطاب الشركات وأصحاب الأعمال الراغبين في برمجة وتطوير أنظمة إدارية ومواقع وتطبيقات ذكية.",
     clientIndustry: "Enterprise Software, Web & App Development",
     clientIndustryAr: "تطوير الأنظمة البرمجية والمواقع وتطبيقات الجوال",
     timeframe: "Scaling Campaign Execution",
     timeframeAr: "إدارة وتوسيع استفسارات التعاقد للأنظمة",
-    proofImage: "/results/devora.png",
+    proofImage: "/results/meta-software-company.webp",
     metrics: [
       {
         label: "Business Inquiries",
@@ -1168,19 +746,19 @@ export const caseStudiesList: CaseStudy[] = [
     tags: ["Tech Systems", "Web & App Development", "B2B Software", "740+ Inquiries", "Meta Ads"],
   },
   {
-    id: "pixelmind",
+    id: "meta-web-app-agency",
     platform: "b2b",
     category: "Enterprise Software & Web Development (B2B)",
     categoryAr: "تطوير الأنظمة البرمجية والمواقع والتطبيقات (B2B)",
-    title: "High-Value Inquiries for Custom Tech Systems & Web Apps at as Low as 3.84 EGP Per Chat",
-    titleAr: "استقطاب شركات لخدمات الأنظمة البرمجية وتطوير المواقع والتطبيقات بتكلفة تبدأ من 3.84 جنيه",
+    title: "160+ Conversations for a Web and App Agency, From EGP 3.84 Each",
+    titleAr: "أكثر من 160 محادثة لوكالة مواقع وتطبيقات، تبدأ من 3.84 جنيه",
     tagline: "Direct B2B acquisition campaigns connecting business owners and founders with custom tech architecture and application development.",
     taglineAr: "حملات استقطاب موجهة ربطت أصحاب المشاريع والشركات بحلول الأنظمة البرمجية، وتطوير مواقع الويب وتطبيقات الهاتف المخصصة.",
     clientIndustry: "Enterprise Software, Web & Mobile App Solutions",
     clientIndustryAr: "تطوير البرمجيات، الأنظمة المؤسسية وتطبيقات الهاتف",
     timeframe: "Service Acquisition Campaign",
     timeframeAr: "حملات استقطاب طلبات الأنظمة والتطوير",
-    proofImage: "/results/pixelmind.png",
+    proofImage: "/results/meta-web-app-agency.webp",
     metrics: [
       {
         label: "Lowest Chat Cost",
@@ -1216,7 +794,7 @@ export const caseStudiesList: CaseStudy[] = [
     challengeAr:
       "تواجه شركات تطوير البرمجيات والأنظمة ارتفاعاً ملحوظاً في تكلفة الاستحواذ (CPA) عند استهداف عملاء الشركات (B2B)، مع تحدي فرز الاستفسارات غير الجادة.",
     strategy:
-      "Crafted an agile testing structure combining real tech system demonstrations with high-intent consultation offers. Isolated ad sets achieved record efficiency: 72 enterprise conversations at 8.77 EGP and 24 conversations at an astonishing 3.84 EGP per message.",
+      "Crafted an agile testing structure combining real tech system demonstrations with high-intent consultation offers. The best ad sets reached 72 enterprise conversations at 8.77 EGP and 24 conversations at 3.84 EGP per message.",
     strategyAr:
       "بناء استراتيجية إعلانية تجمع بين استعراض كفاءة الأنظمة البرمجية ونماذج التطبيقات، مع فتح قناة استشارة تقنية مباشرة. حققت المجموعات الرابحة نتائج استثنائية: 72 محادثة بتكلفة 8.77 جنيه و24 محادثة بتكلفة 3.84 جنيه فقط.",
     campaignStructure: [
@@ -1276,7 +854,7 @@ export const caseStudiesList: CaseStudy[] = [
         "عملاء البرمجيات والأنظمة B2B لا يبحثون عن وعود عامة، بل يستثمرون في الكفاءة التقنية المثبتة وحلول أتمتة الأعمال الموثوقة.",
     },
     resultsSummary:
-      "Generated over 160 corporate conversations, 81,642 impressions, and 490 engagements at costs as low as 3.84 EGP, demonstrating that high-value tech systems can be acquired at record efficiency.",
+      "Generated over 160 corporate conversations, 81,642 impressions, and 490 engagements at costs as low as 3.84 EGP.",
     resultsSummaryAr:
       "تحقيق أكثر من 160 محادثة تجارية مع شركات ورواد أعمال، و81 ألف ظهور، و490 تفاعلاً موثقاً بتكلفة تبدأ من 3.84 جنيه للمحادثة.",
     tags: ["Enterprise Software", "Web & App Development", "Tech Systems", "3.84 EGP Chat", "B2B Inquiries"],
@@ -1284,289 +862,38 @@ export const caseStudiesList: CaseStudy[] = [
   ...adsManagerCaseStudies,
 ];
 
-export const expertiseData: ExpertiseItem[] = [
-  {
-    id: "meta-ads-architecture",
-    number: "01",
-    title: "Meta Ads Architecture & CBO Systems",
-    titleAr: "هيكلة حسابات Meta ومنظومات ميزانية CBO",
-    description:
-      "Structuring ad accounts to maximize Meta's algorithmic machine learning. Moving away from fragmented, self-competing ad sets toward consolidated Advantage+ Shopping and CBO architectures that scale smoothly.",
-    descriptionAr:
-      "إعادة تنظيم وتوحيد الحساب الإعلاني لتوجيه خوارزميات التعلم الآلي لدى Meta لصالح نمو المبيعات. التخلص من التشتت وتضارب المجموعات عبر نماذج Advantage+ وCBO لتوسيع الإنفاق بأمان مع الحفاظ على كفاءة التكلفة.",
-    deliverables: [
-      "Account Consolidation & Anti-Cannibalization",
-      "Advantage+ Shopping Campaign (ASC) Optimization",
-      "CBO Budget Allocation & Bid Cap Strategies",
-      "Dynamic Product Ads (DPA) Catalog Setup",
-    ],
-    deliverablesAr: [
-      "دمج المجموعات الإعلانية ومنع تضارب المزادات وهدر الميزانية",
-      "إعداد وتحسين حملات Advantage+ Shopping لمتاجر التجارة الإلكترونية",
-      "توزيع ميزانيات CBO واستراتيجيات الحد الأقصى للمزايدة (Bid Caps)",
-      "ربط كتالوج المنتجات الديناميكية وتحديث الأسعار التلقائي (DPA)",
-    ],
-    tag: "Scale Engine",
-  },
-  {
-    id: "creative-testing-matrix",
-    number: "02",
-    title: "Creative Testing & Fatigue Management",
-    titleAr: "منظومة اختبار المحتوى وإدارة الإرهاق الإعلاني",
-    description:
-      "Creative is the most powerful targeting lever in modern paid social. Developing disciplined testing matrices that isolate hooks, visual pacing, value propositions, and calls to action before committing budget.",
-    descriptionAr:
-      "المحتوى الإعلاني هو أداة الاستهداف الأقوى في الإعلانات الحديثة. نطبق مصفوفة اختبار منضبطة تفصل بين الخطاف البصري الأول، سرعة العرض، والرسالة البيعية، للتحقق من كفاءة الإعلان قبل رفع الميزانية.",
-    deliverables: [
-      "Dynamic Creative Testing (DCT) Workflows",
-      "Hook Rate (>35%) & Hold Rate (>15%) Optimization",
-      "UGC Scripting & Angle Diversification",
-      "Iterative Post-Fatigue Refresh Protocol",
-    ],
-    deliverablesAr: [
-      "مسارات اختبار الإعلانات الديناميكية (DCT) لاكتشاف التوليفة الرابحة",
-      "تحسين معدل جذب الانتباه (Hook Rate >35%) ونسبة المشاهدة المستمرة",
-      "صياغة سيناريوهات مقاطع واقعية (UGC) وتنويع الزوايا البيعية",
-      "بروتوكول تجديد دوري للمحتوى لتفادي هبوط الأداء (Ad Fatigue)",
-    ],
-    tag: "Creative Alpha",
-  },
-  {
-    id: "pixel-capi-tracking",
-    number: "03",
-    title: "Conversions API (CAPI) & Tracking Rigor",
-    titleAr: "ربط وتفعيل تتبع الخوادم المباشر (Conversions API - CAPI)",
-    description:
-      "Ensuring attribution resilience against browser tracking restrictions and iOS updates. Setting up server-side Conversions API, advanced matching parameters, and custom offline event datasets.",
-    descriptionAr:
-      "حماية بيانات الحملات ودقة الإسناد من قيود المتصفحات وتحديثات الخصوصية. إعداد وتفعيل Meta Conversions API بالتوازي مع البكسل من جانب الخادم لضمان تسجيل كل عملية شراء بدقة تامة.",
-    deliverables: [
-      "Meta Conversions API (CAPI) Server-Side Implementation",
-      "Event Deduplication (Browser Pixel + Server)",
-      "Advanced Matching Parameter Quality Score 8.0+",
-      "Custom Value & Stage Progression Event Mapping",
-    ],
-    deliverablesAr: [
-      "تثبيت وإعداد Meta Conversions API (CAPI) من جانب الخادم",
-      "منع تكرار الأحداث البيعية بين المتصفح والخادم (Deduplication)",
-      "رفع مؤشر جودة مطابقة بيانات الزوار (Match Quality Score) إلى 8.0+",
-      "تتبع دقيق لأحداث التحويل المخصصة ومراحل التقدم في المتجر",
-    ],
-    tag: "Data Precision",
-  },
-  {
-    id: "funnel-economics-cro",
-    number: "04",
-    title: "Full-Funnel Strategy & Conversion Optimization",
-    titleAr: "استراتيجية مسار التحويل الكامل وتحسين معدل التحويل (CRO)",
-    description:
-      "Traffic means nothing if the destination is leaky. Optimizing the post-click experience: landing page messaging coherence, friction reduction, offer structuring, and cart abandonment triggers.",
-    descriptionAr:
-      "لا قيمة للزيارات الإعلانية إذا كانت تجربة ما بعد النقر تعاني من التسرب. تحسين توافق الرسالة الإعلانية مع صفحة الهبوط، تبسيط إجراءات الدفع عبر الهاتف، وتصميم عروض الحزم لرفع متوسط سلة الشراء (AOV).",
-    deliverables: [
-      "Ad-to-Landing Page Congruence Audit",
-      "Mobile Checkout Friction Reduction",
-      "Offer Bundling & Average Order Value (AOV) Boosters",
-      "Lead Qualification Quizzes & Multi-Step Forms",
-    ],
-    deliverablesAr: [
-      "تدقيق تطابق الرسالة الإعلانية مع صفحات الهبوط للحد من الارتداد",
-      "تبسيط وتسهيل خطوات إتمام الطلب والدفع عبر الهواتف الذكية",
-      "تصميم عروض وحزم ترفع متوسط قيمة الطلب (AOV Boosters)",
-      "بناء نماذج واستبيانات تفاعلية لتأهيل العملاء المحتملين",
-    ],
-    tag: "Conversion Lift",
-  },
-  {
-    id: "audience-research-segmentation",
-    number: "05",
-    title: "Audience Segmentation & Behavioral Research",
-    titleAr: "دراسة سلوك الجمهور والتحليل التنافسي المتعمق",
-    description:
-      "Going beyond basic demographic checkboxes. Uncovering deep customer objections, triggers, and aspirations through review mining, competitor ad library research, and psychographic segmentation.",
-    descriptionAr:
-      "تجاوز الاستهداف الديموغرافي السطحي إلى سيكولوجية المشتري الفعلية. فحص تقييمات العملاء، تفكيك مكتبة إعلانات المنافسين (Meta Ad Library)، واستخراج الاعتراضات والدوافع الأساسية لبناء زوايا تسويقية فعالة.",
-    deliverables: [
-      "Competitor Ad Library & Angle Reverse-Engineering",
-      "Customer Review Mining & Voice-of-Customer Sheets",
-      "First-Party Customer List Lookalike Calibration",
-      "Exclusion Matrices to Prevent Wasteful Ad Spend",
-    ],
-    deliverablesAr: [
-      "تحليل وتفكيك مكتبة إعلانات المنافسين (Meta Ad Library)",
-      "استخراج صوت العميل الفعلي (Voice-of-Customer) من التعليقات والتقييمات",
-      "بناء جماهير مخصصة وشبيهة عالية الدقة من قوائم العملاء الفعليين",
-      "تطبيق مصفوفات استبعاد ذكية لمنع الإنفاق على المشترين الحاليين",
-    ],
-    tag: "Intelligence",
-  },
-  {
-    id: "analytics-reporting-attribution",
-    number: "06",
-    title: "Marketing Analytics & Transparent Reporting",
-    titleAr: "التحليلات التسويقية والتقارير الشفافة للأداء",
-    description:
-      "No smoke and mirrors. Clean dashboards tracking Blended ROAS, Marketing Efficiency Ratio (MER), Cost Per Acquisition (CPA), and net contribution margin so stakeholders see the real commercial picture.",
-    descriptionAr:
-      "تقارير واضحة وقابلة للتطبيق العملي دون تعقيد. لوحات متابعة دقيقة ترصد العائد المجمع (Blended ROAS)، ومعدل الكفاءة التسويقية (MER)، وتكلفة الاستحواذ (CPA)، وصافي هامش المساهمة لتقديم رؤية تجارية حقيقية.",
-    deliverables: [
-      "Blended ROAS & MER (Marketing Efficiency Ratio) Tracking",
-      "UTM Parameter Naming Convention Discipline",
-      "Google Analytics 4 (GA4) Funnel Explorations",
-      "Weekly Action-Oriented Performance Summaries",
-    ],
-    deliverablesAr: [
-      "متابعة العائد المجمع ونسبة الكفاءة التسويقية الإجمالية (MER)",
-      "تنظيم معايير روابط التتبع (UTM) لضمان دقة التحليل في GA4",
-      "استكشاف مسارات وسلوك المستخدم داخل المتجر عبر Google Analytics 4",
-      "تقارير أداء دورية تتضمن قرارات تنفيذية محددة للمرحلة التالية",
-    ],
-    tag: "Clarity",
-  },
-];
-
-export const methodologySteps: WorkflowStep[] = [
-  {
-    step: "01",
-    title: "Research & Discovery",
-    titleAr: "التدقيق الشامل واكتشاف الفرص",
-    shortDesc: "Auditing historic account data, customer economics, and market positioning.",
-    shortDescAr: "مراجعة البيانات التاريخية للحساب، اقتصاديات التسعير وهوامش الربح، والتموضع التنافسي في السوق.",
-    details: [
-      "Deep dive into historical ad performance & CPA trends",
-      "Review of unit economics, margins, and customer lifetime value",
-      "Competitor intelligence & Meta Ad Library tear-down",
-    ],
-    detailsAr: [
-      "تحليل متعمق لأداء الحملات السابقة ومسارات تكلفة الاستحواذ (CPA Trends)",
-      "فحص اقتصاديات الوحدة وهوامش الربحية والقيمة الدائمة للعميل (LTV)",
-      "دراسة استخباراتية للمنافسين وتفكيك مكتبة إعلانات Meta",
-    ],
-    output: "Comprehensive Account Audit & Growth Opportunity Roadmap",
-    outputAr: "تقرير تدقيق شامل وخارطة طريق واضحة لفرص النمو",
-  },
-  {
-    step: "02",
-    title: "Market & Audience Analysis",
-    titleAr: "تحليل السوق وسيكولوجية الجمهور",
-    shortDesc: "Uncovering core purchase drivers, anxieties, and unaddressed customer desires.",
-    shortDescAr: "استكشاف دوافع الشراء الأساسية، ونقاط القلق والتردد، والاحتياجات غير الملبّاة لدى المشترين.",
-    details: [
-      "Review mining across social channels, forums, and competitors",
-      "Creation of primary customer avatars and emotional angles",
-      "Formulation of explicit value propositions for cold traffic",
-    ],
-    detailsAr: [
-      "استخراج صوت العميل (Review Mining) عبر المنصات ومراجعات المنافسين",
-      "تحديد شخصيات المشترين المستهدفين وصياغة الزوايا العاطفية والمنطقية",
-      "بلورة عروض القيمة الصريحة لاستهداف الجماهير الباردة (Cold Traffic)",
-    ],
-    output: "Voice-of-Customer Matrix & Messaging Framework",
-    outputAr: "مصفوفة صوت العميل وإطار صياغة الرسائل الإعلانية",
-  },
-  {
-    step: "03",
-    title: "Strategy & Funnel Architecture",
-    titleAr: "بناء الاستراتيجية وهيكلة مسار التحويل",
-    shortDesc: "Mapping the customer journey from first impression to closed revenue.",
-    shortDescAr: "رسم مسار رحلة العميل من أول انطباع حتى إتمام عملية الشراء وتحقيق الإيراد.",
-    details: [
-      "Budget allocation modeling across TOF, MOF, and BOF stages",
-      "Setting allowable target CPA and breakeven ROAS thresholds",
-      "Landing page alignment check to eliminate post-click drops",
-    ],
-    detailsAr: [
-      "نمذجة توزيع الميزانية بين مراحل الاستقطاب وإعادة الاستهداف (TOF, MOF, BOF)",
-      "تحديد أقصى تكلفة مسموحة للاستحواذ (Target CPA) ومضاعف نقطة التعادل (Breakeven ROAS)",
-      "مواءمة صفحات الهبوط ومسارات التواصل لتقليل معدلات الارتداد بعد النقر",
-    ],
-    output: "Full Funnel Blueprint & Financial Breakeven Model",
-    outputAr: "مخطط مسار التحويل والنموذج المالي لنقطة التعادل",
-  },
-  {
-    step: "04",
-    title: "Technical Tracking & Infrastructure",
-    titleAr: "البنية التحتية والربط التقني للتتبع",
-    shortDesc: "Setting up server-side Conversions API and verified event tracking.",
-    shortDescAr: "إعداد وتفعيل تتبع الخوادم المباشر عبر Conversions API وتوثيق الأحداث بدقة.",
-    details: [
-      "Meta Pixel + CAPI setup with event deduplication",
-      "UTM structure standardization for cross-platform analytics",
-      "Custom conversion value passing and offline lead status sync",
-    ],
-    detailsAr: [
-      "تثبيت وتكامل Meta Pixel وCAPI مع إلغاء ازدواجية الأحداث (Deduplication)",
-      "توحيد معايير روابط التتبع UTM لضمان دقة التحليل عبر المنصات وGA4",
-      "تتبع قيم المعاملات المخصصة وتحديث بيانات العملاء دون اتصال",
-    ],
-    output: "Clean Tracking Pipeline with 8.0+ Match Quality Score",
-    outputAr: "منظومة تتبع متكاملة وموثوقة بجودة مطابقة بيانات 8.0+",
-  },
-  {
-    step: "05",
-    title: "Creative Production & Launch",
-    titleAr: "إنتاج واختبار المحتوى الإعلاني",
-    shortDesc: "Deploying structured Dynamic Creative Tests (DCT) to surface winning hooks.",
-    shortDescAr: "إطلاق مصفوفة اختبارات المحتوى الديناميكي (DCT) لاكتشاف الخطافات والزوايا الأكثر ربحية.",
-    details: [
-      "Scripting and editing 3 distinct hook variations per product angle",
-      "Deploying isolated DCT campaigns to test without budget skew",
-      "Strict 72-hour algorithmic learning phase protection",
-    ],
-    detailsAr: [
-      "كتابة وتجهيز 3 خطافات بصرية ورسائل مختلفة لكل زاوية بيعية",
-      "إطلاق حملات اختبار مستقلة لمنع انحياز توزيع الميزانية",
-      "حماية فترة التعلم الآلي للخوارزميات خلال أول 72 ساعة من الإطلاق",
-    ],
-    output: "Active Testing Matrix & Baseline Performance Benchmarks",
-    outputAr: "مصفوفة اختبار نشطة وتحديد المعايير المرجعية للأصول الرابحة",
-  },
-  {
-    step: "06",
-    title: "Optimization & Scaling Decisions",
-    titleAr: "قرارات التحسين وتوسيع الإنفاق (Scaling)",
-    shortDesc: "Cutting losing creative ruthlessly and scaling winning assets horizontally and vertically.",
-    shortDescAr: "استبعاد الإعلانات منخفضة الكفاءة ومضاعفة الإنفاق على الأصول الرابحة أفقياً ورأسياً.",
-    details: [
-      "Gradual vertical budget increases (15-20%) on stable CBOs",
-      "Horizontal expansion into new creative angles & broad audiences",
-      "Immediate cut of ads failing to meet 3-second hook rate thresholds",
-    ],
-    detailsAr: [
-      "زيادة رأسية تدريجية للميزانية (15-20%) على حملات CBO المستقرة",
-      "توسع أفقي نحو زوايا إعلانية جديدة وشرائح جماهيرية أوسع",
-      "إيقاف فوري للإعلانات التي لا تحقق الحد الأدنى لمعدل جذب الانتباه (3s Hook Rate)",
-    ],
-    output: "Weekly Optimization Log & Scaled Winning Campaign Stack",
-    outputAr: "سجل تحسين أسبوعي ومجموعة حملات رابحة قابلة للتوسع المستمر",
-  },
-  {
-    step: "07",
-    title: "Performance Reporting & Strategy Iteration",
-    titleAr: "تقارير الأداء وتطوير الاستراتيجية",
-    shortDesc: "Delivering actionable insights on true commercial contribution and next steps.",
-    shortDescAr: "تقديم تحليلات دورية دقيقة توضح المردود التجاري الفعلي للميزانيات المنفقة والخطوات القادمة.",
-    details: [
-      "Transparent dashboard showing Blended ROAS, CPA, and net revenue",
-      "Weekly video loom breakdown of wins, losses, and learning",
-      "Creative brief refresh schedule to prevent upcoming ad fatigue",
-    ],
-    detailsAr: [
-      "لوحة متابعة شفافة ترصد العائد المجمع (Blended ROAS) وتكلفة الاستحواذ والإيراد الصافي",
-      "ملخص أسبوعي مرئي ومكتوب يحلل النتائج والدروس المستفادة",
-      "جدول دوري لتجديد الأفكار والمحتوى الإعلاني لمنع الإرهاق الإعلاني",
-    ],
-    output: "Executive Monthly Summary & Rolling Campaign Roadmap",
-    outputAr: "تقرير أداء شهري وخطة عمل تشغيلية متجددة",
-  },
-];
-
 export const experienceTimeline: ExperienceItem[] = [
+  {
+    period: "Jul 2024 — Present",
+    periodAr: "يوليو 2024 — حتى الآن",
+    role: "Freelance Performance Marketer & Media Buyer",
+    roleAr: "أخصائي تسويق أداء وميديا باير حر (Freelance Performance Marketer)",
+    organization: "Upwork & Independent Client Accounts (GCC & Egypt)",
+    organizationAr: "منصة Upwork وعملاء مستقلون (السعودية، الإمارات ومصر)",
+    type: "Freelance • Remote (Rising Talent)",
+    typeAr: "عمل حر • عن بُعد (Rising Talent)",
+    summary:
+      "Managing high-ROAS paid acquisition campaigns for e-commerce stores (Salla, Shopify) and retail brands across the GCC and Egypt. Specializing in CBO scaling, direct-response video creative, and server-side CAPI tracking.",
+    summaryAr:
+      "إدارة وتوسيع منظومات الإعلانات الممولة لمتاجر التجارة الإلكترونية (Shopify، سلة) والأنشطة التجارية في السعودية والخليج ومصر. التخصص في توسيع ميزانيات CBO، تتبع الخادم CAPI، وحملات الرسائل البيعية المباشرة.",
+    highlights: [
+      "Delivered 120,797 SAR in verified monthly revenue for a Saudi perfume store",
+      "Achieved a record efficiency benchmark of 1.18 EGP (~$0.02) cost per qualified buyer conversation",
+      "Scaled international Shopify e-commerce sales generating $8,370+ USD with a 3.68x ROAS",
+      "Awarded Rising Talent status on Upwork for consistent client satisfaction and high technical delivery",
+    ],
+    highlightsAr: [
+      "تحقيق مبيعات قياسية بلغت 120,797 ر.س لمتجر عطور سعودي",
+      "تسجيل تكلفة قياسية 1.18 ج.م للمحادثة البيعية في أفضل مجموعة إعلانية بالسوق المصري",
+      "تحقيق أكثر من 8,370 دولار مبيعات لمتجر Shopify دولي بعائد استثماري 3.68x",
+      "الحصول على شارة موهبة صاعدة (Rising Talent) على منصة Upwork للتميز في التنفيذ والجودة",
+    ],
+  },
   {
     period: "Jul 2026 — Oct 2026",
     periodAr: "يوليو 2026 — أكتوبر 2026",
-    role: "Mid-Level Media Buyer",
-    roleAr: "ميد ليفل ميديا باير (Mid-Level Media Buyer)",
+    role: "Media Buyer",
+    roleAr: "ميديا باير (Media Buyer)",
     organization: "Assemat Al-Kawn for Elevators (عاصمة الكون للمصاعد)",
     organizationAr: "شركة عاصمة الكون للمصاعد",
     type: "Full-time • On-site",
@@ -1612,32 +939,6 @@ export const experienceTimeline: ExperienceItem[] = [
       "توليد أكثر من 75 محادثة واستفسار تجاري مؤهل عبر حملات رسائل Meta Ads الموجهة",
       "المراقبة اليومية لمؤشرات النقر والتكلفة (CTR, CPC, CPL) لإعادة توجيه الميزانية نحو المجموعات الرابحة",
       "صياغة واختبار نصوص وتصاميم إعلانية مباشرة تعالج التحديات التقنية لعملاء الشركات",
-    ],
-  },
-  {
-    period: "2025 — Present",
-    periodAr: "2025 — حتى الآن",
-    role: "Freelance Performance Marketer & Media Buyer",
-    roleAr: "أخصائي تسويق أداء وميديا باير حر (Freelance Performance Marketer)",
-    organization: "Upwork & Independent Client Accounts (GCC & Egypt)",
-    organizationAr: "منصة Upwork وعملاء مستقلون (السعودية، الإمارات ومصر)",
-    type: "Freelance • Remote (Rising Talent)",
-    typeAr: "عمل حر • عن بُعد (Rising Talent)",
-    summary:
-      "Managing high-ROAS paid acquisition campaigns for e-commerce stores (Salla, Shopify) and retail brands across the GCC and Egypt. Specializing in CBO scaling, direct-response video creative, and server-side CAPI tracking.",
-    summaryAr:
-      "إدارة وتوسيع منظومات الإعلانات الممولة لمتاجر التجارة الإلكترونية (Shopify، سلة) والأنشطة التجارية في السعودية والخليج ومصر. التخصص في توسيع ميزانيات CBO، تتبع الخادم CAPI، وحملات الرسائل البيعية المباشرة.",
-    highlights: [
-      "Delivered 120,797 SAR in verified monthly revenue for a Saudi perfume store",
-      "Achieved a record efficiency benchmark of 1.18 EGP (~$0.02) cost per qualified buyer conversation",
-      "Scaled international Shopify e-commerce sales generating $8,370+ USD with a 3.68x ROAS",
-      "Awarded Rising Talent status on Upwork for consistent client satisfaction and high technical delivery",
-    ],
-    highlightsAr: [
-      "تحقيق مبيعات قياسية بلغت 120,797 ر.س لمتجر عطور سعودي",
-      "تسجيل تكلفة قياسية 1.18 ج.م للمحادثة البيعية في أفضل مجموعة إعلانية بالسوق المصري",
-      "تحقيق أكثر من 8,370 دولار مبيعات لمتجر Shopify دولي بعائد استثماري 3.68x",
-      "الحصول على شارة موهبة صاعدة (Rising Talent) على منصة Upwork للتميز في التنفيذ والجودة",
     ],
   },
   {
@@ -1695,86 +996,3 @@ export const experienceTimeline: ExperienceItem[] = [
 ];
 
 
-export const testimonialsList: TestimonialItem[] = [
-  {
-    id: "whatsapp-leads-inflow",
-    quote: "الواتساب مليان ماشاء الله",
-    quoteAr: "الواتساب مليان ماشاء الله",
-    context:
-      "Direct snapshot from a live WhatsApp campaign showing high-velocity message volume, active customer orders, and seamless AI automated CRM reply sequences handling incoming buyer inquiries.",
-    contextAr:
-      "لقطة حية من صندوق محادثات WhatsApp لحملة تجارية نشطة، توضح تدفقاً غزيراً للاستفسارات وطلبيات العملاء، بالتكامل مع أتمتة الردود بالذكاء الاصطناعي لحسم المحادثات فورياً.",
-    authorRole: "Commercial Printing & Wholesale Merchant",
-    authorRoleAr: "عميل في قطاع الطباعة والتوريد التجاري B2B",
-    category: "High-Volume Lead Inflow & Automation",
-    categoryAr: "تدفق مكثف للاستفسارات وأتمتة الردود",
-    screenshot: "/testimonials/whatsapp-feedback-1.jpg",
-    timestamp: "3:45 PM",
-    metricsBadge: "Lead Volume Spike",
-    metricsBadgeAr: "تدفق محادثات بيعية مستمر",
-    highlights: [
-      "Overwhelming inbound buyer chats requiring automated CRM delegation",
-      "Real-time customer order processing without inquiry drop-off",
-      "Seamless integration of AI response workflows to capture every lead",
-    ],
-    highlightsAr: [
-      "تدفق محادثات مكثف من المشترين استدعى تفعيل الردود الآلية بالذكاء الاصطناعي",
-      "معالجة فورية لاستفسارات العملاء على مدار الساعة دون فقدان أي فرصة بيعية",
-      "كفاءة استهداف إعلاني حققت طلباً تجارياً حقيقياً فاق توقعات العميل",
-    ],
-  },
-  {
-    id: "whatsapp-engineer-praise",
-    quote: "يابني انت والله برنس اقسم بالله... مهندس مهندس يعني مفيش كلام",
-    quoteAr: "يابني انت والله برنس اقسم بالله... مهندس مهندس يعني مفيش كلام",
-    context:
-      "Unfiltered feedback from an active business partner acknowledging the engineering mindset, algorithmic ad account structuring, and rapid troubleshooting under live campaign conditions.",
-    contextAr:
-      "رسالة مباشرة وغير مفلترة من شريك أعمال تؤكد على العقلية الهندسية المنضبطة في تحليل الحسابات الإعلانية، دقة الاستهداف، والسرعة الفائقة في تخطي التحديات التقنية.",
-    authorRole: "Business Partner & Account Operations Lead",
-    authorRoleAr: "شريك أعمال ومدير عمليات الحسابات الإعلانية",
-    category: "Engineering Rigor & Execution Trust",
-    categoryAr: "عقلية هندسية منضبطة وموثوقية تنفيذية",
-    screenshot: "/testimonials/whatsapp-feedback-2.png",
-    timestamp: "4:44 PM",
-    metricsBadge: "100% Execution Trust",
-    metricsBadgeAr: "دقة وثقة تنفيذية كاملة",
-    highlights: [
-      "Engineering-first approach to paid media architectures and data attribution",
-      "Eliminating guesswork through rapid ad set diagnosis and bid optimization",
-      "High client retention built on radical transparency and commercial results",
-    ],
-    highlightsAr: [
-      "منهجية هندسية صارمة في هيكلة الحملات وقراءة مؤشرات البيانات الإعلانية",
-      "تجاوز التحديات التقنية بسرعة وحسم دون إهدار الميزانية",
-      "ثقة وشراكة مستمرة قائمة على الشفافية التامة وتحقيق الأهداف",
-    ],
-  },
-  {
-    id: "whatsapp-retention-partnership",
-    quote: "اللهم بارك يا بشمهندس علي والله.. وعدت و وفيت و مكملين مع بعض باذن الله ❤️",
-    quoteAr: "اللهم بارك يا بشمهندس علي والله.. وعدت و وفيت و مكملين مع بعض باذن الله ❤️",
-    context:
-      "A message from an ongoing client confirming target fulfillment, reliability on deliverables, and renewing for continuous long-term campaign partnership.",
-    contextAr:
-      "رسالة مباشرة من عميل تؤكد الوفاء بالوعود التسويقية، تحقيق المستهدفات المتفق عليها، وتجديد التعاقد لشراكة طويلة الأمد.",
-    authorRole: "E-Commerce Brand Founder & Client",
-    authorRoleAr: "مؤسس علامة تجارية ومتجر إلكتروني",
-    category: "Contract Renewal & Target Delivery",
-    categoryAr: "تحقيق المستهدف وتجديد الشراكة",
-    screenshot: "/testimonials/whatsapp-feedback-3.png",
-    timestamp: "12:47 AM",
-    metricsBadge: "Long-Term Retention",
-    metricsBadgeAr: "تجديد وشراكة مستمرة",
-    highlights: [
-      "Hitting agreed performance milestones and ROAS targets consistently",
-      "Transition from initial test phase into ongoing monthly retainer growth",
-      "High client loyalty built on delivering promised results without excuses",
-    ],
-    highlightsAr: [
-      "تحقيق المستهدفات البيعية والعائد الاستثماري المتفق عليه في مرحلة الإطلاق",
-      "الانتقال السلس من مرحلة الاختبار المبدئي إلى شراكة شهرية مستدامة ومربحة",
-      "بناء علاقة عمل طويلة الأمد قائمة على الوفاء بالوعود وتحقيق أرقام حقيقية",
-    ],
-  },
-];

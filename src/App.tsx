@@ -1,33 +1,33 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { LanguageProvider } from './context/LanguageContext';
-import { Navbar } from './components/Navbar';
+import { Header } from './components/Header';
 import { Hero } from './components/Hero';
-import { LiveTicker } from './components/LiveTicker';
-import { CaseStudiesSection } from './components/CaseStudiesSection';
-import { AboutSection } from './components/AboutSection';
-import { ExpertiseSection } from './components/ExpertiseSection';
-import { ExperienceTimeline } from './components/ExperienceTimeline';
-import { TestimonialsSection } from './components/TestimonialsSection';
-import { ContactSection } from './components/ContactSection';
-import { Footer } from './components/Footer';
+import { Work } from './components/Work';
+import { CaseDialog } from './components/CaseDialog';
+import { Calculator } from './components/Calculator';
+import { HowIWork } from './components/HowIWork';
+import { Voices } from './components/Voices';
+import { Experience } from './components/Experience';
+import { Contact } from './components/Contact';
+import { MobileBar } from './components/MobileBar';
 
 export const App: React.FC = () => {
+  const [openCase, setOpenCase] = useState<string | null>(null);
+
   return (
     <LanguageProvider>
-      <div className="min-h-screen bg-canvas text-ink flex flex-col font-sans selection:bg-accent selection:text-white overflow-x-hidden w-full max-w-[100vw]">
-        <Navbar />
-        <main className="flex-1">
-          <Hero />
-          <LiveTicker />
-          <CaseStudiesSection />
-          <AboutSection />
-          <ExpertiseSection />
-          <ExperienceTimeline />
-          <TestimonialsSection />
-          <ContactSection />
-        </main>
-        <Footer />
-      </div>
+      <Header />
+      <main id="main">
+        <Hero onOpen={setOpenCase} />
+        <Work onOpen={setOpenCase} />
+        <Calculator />
+        <HowIWork />
+        <Voices />
+        <Experience />
+        <Contact />
+      </main>
+      <MobileBar />
+      <CaseDialog id={openCase} onClose={() => setOpenCase(null)} />
     </LanguageProvider>
   );
 };
