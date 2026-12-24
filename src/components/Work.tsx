@@ -1,87 +1,57 @@
 import React, { useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { findCase, Goal, workIndex } from '../data/workIndex';
+import { Goal, workIndex } from '../data/workIndex';
+import { Shot } from './Shot';
 
-const goals: Goal[] = ['sales', 'chats', 'leads'];
+const filters: (Goal | 'all')[] = ['all', 'sales', 'chats', 'leads'];
 
 export const Work: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => {
   const { lang, t } = useLanguage();
-  const [selected, setSelected] = useState(workIndex[0].id);
-  const study = findCase(selected);
-  const item = workIndex.find((w) => w.id === selected)!;
-
-  // Wide screens show the case beside the list. Narrow ones open it on top.
-  const pick = (id: string) => {
-    setSelected(id);
-    if (!window.matchMedia('(min-width: 1024px)').matches) onOpen(id);
-  };
+  const [filter, setFilter] = useState<Goal | 'all'>('all');
+  const shown = workIndex.filter((w) => filter === 'all' || w.goal === filter);
 
   return (
-    <section id="work" className="wrap py-16 sm:py-24">
-      <h2 className="h2 max-w-[22ch] rtl:max-w-none">{t.work.title}</h2>
-      <p className="mt-3 max-w-[38rem] text-ink-soft">{t.work.sub}</p>
-
-      <div className="mt-10 grid gap-12 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
-        <div className="space-y-9">
-          {goals.map((goal) => (
-            <div key={goal}>
-              <h3 className="border-b-2 border-pine pb-2 text-lg font-bold">{t.work.goals[goal]}</h3>
-              <ul>
-                {workIndex
-                  .filter((w) => w.goal === goal)
-                  .map((w) => {
-                    const active = w.id === selected;
-                    return (
-                      <li key={w.id} className="border-b border-line">
-                        <button
-                          onClick={() => pick(w.id)}
-                          aria-pressed={active}
-                          className={`flex w-full items-center justify-between gap-4 py-3 text-start leading-snug hover:bg-mist lg:px-3 ${
-                            active ? 'lg:bg-pine lg:text-white lg:hover:bg-pine' : ''
-                          }`}
-                        >
-                          <span>
-                            <span className="block font-semibold">{w.sector[lang]}</span>
-                            <span className={`block text-sm text-ink-soft ${active ? 'lg:text-mint' : ''}`}>
-                              {w.source[lang]}
-                              {w.period && (lang === 'ar' ? `، ${w.period.ar}` : `, ${w.period.en}`)}
-                            </span>
-                          </span>
-                          <span className="shrink-0 text-end max-[340px]:shrink">
-                            <span className="num block text-lg font-bold">
-                              {w.result[lang]} <span className="text-sm font-normal">{w.resultLabel[lang]}</span>
-                            </span>
-                            <span className={`num block text-sm text-ink-soft ${active ? 'lg:text-mint' : ''}`}>
-                              {w.cost[lang]} {w.costLabel[lang]}
-                            </span>
-                          </span>
-                        </button>
-                      </li>
-                    );
-                  })}
-              </ul>
-            </div>
+    <section id="work" className="bg-mist py-14 sm:py-24">
+      <div className="wrap">
+        <h2 className="h2">{t.work.title}</h2>
+        <div className="mt-6 flex flex-wrap gap-2" role="group" aria-label={t.nav.work}>
+          {filters.map((f) => (
+            <button
+              key={f}
+              onClick={() => setFilter(f)}
+              aria-pressed={filter === f}
+              className={`min-h-[2.75rem] rounded-md px-4 font-semibold ${
+                filter === f ? 'bg-pine text-white' : 'bg-white text-ink hover:bg-mint'
+              }`}
+            >
+              {t.work.goals[f]}
+            </button>
           ))}
         </div>
 
-        <div className="hidden lg:block">
-          <div className="sticky top-24" aria-live="polite">
-            <button
-              onClick={() => onOpen(selected)}
-              aria-label={t.work.full}
-              className="flex aspect-[16/8] w-full items-center justify-center bg-mist p-4"
-            >
-              <img src={study.image} alt={`${t.work.shot}: ${item.sector[lang]}`} className="max-h-full w-full object-contain" />
-            </button>
-            <h3 className="mt-6 text-2xl font-bold leading-tight rtl:text-xl rtl:leading-relaxed">
-              {study.title[lang]}
-            </h3>
-            <p className="mt-3 text-ink-soft">{study.did[lang]}</p>
-            <button onClick={() => onOpen(selected)} className="link mt-5 min-h-[2.75rem]">
-              {t.work.full}
-            </button>
-          </div>
-        </div>
+        <ul className="mt-8 grid gap-6 md:grid-cols-2 lg:gap-9">
+          {shown.map((w, i) => (
+            <li key={w.id}>
+              <button onClick={() => onOpen(w.id)} className="group block w-full overflow-hidden rounded-lg bg-pine text-start text-white">
+                <Shot id={w.id} alt={`${t.work.shot}: ${w.sector[lang]}`} lazy={i > 1} />
+                <span className="flex items-end justify-between gap-4 px-4 py-4 sm:px-6 sm:py-5">
+                  <span className="min-w-0">
+                    <span className="num block text-[1.7rem] font-bold leading-tight text-gold sm:text-4xl rtl:text-2xl sm:rtl:text-3xl">
+                      {w.result[lang]} <span className="text-base font-semibold text-white sm:text-lg">{w.resultLabel[lang]}</span>
+                    </span>
+                    <span className="mt-1 block leading-snug group-hover:underline">{w.sector[lang]}</span>
+                    <span className="block text-sm text-mint">{w.source[lang]}</span>
+                  </span>
+                  <span className="max-w-[40%] shrink-0 text-end leading-tight">
+                    <span className="num block text-lg font-bold sm:text-2xl rtl:text-base sm:rtl:text-xl">{w.cost[lang]}</span>
+                    <span className="mt-1 block text-sm text-mint">{w.costLabel[lang]}</span>
+                  </span>
+                </span>
+              </button>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-6 text-sm text-ink-soft">{t.work.sub}</p>
       </div>
     </section>
   );

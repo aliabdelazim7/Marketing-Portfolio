@@ -59,7 +59,7 @@ const requiredFiles = [
   'public/Ali_Abdelazim_Resume.pdf',
   'public/cv.pdf',
   'public/og-image.png',
-  'public/ali-abdelazim.webp',
+  'public/ali-logo.webp',
   'public/ali-abdelazim-small.webp',
   'public/robots.txt',
   'public/sitemap.xml'

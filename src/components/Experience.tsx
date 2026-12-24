@@ -9,14 +9,6 @@ export const Experience: React.FC = () => {
   return (
     <section id="experience" className="wrap grid gap-10 py-16 sm:py-24 lg:grid-cols-[minmax(0,4fr)_minmax(0,7fr)] lg:gap-20">
       <div>
-        <img
-          src="/ali-abdelazim.webp"
-          alt={t.name}
-          width="720"
-          height="888"
-          loading="lazy"
-          className="mb-8 h-auto w-full max-w-[20rem] lg:max-w-none"
-        />
         <h2 className="h2">{t.experience.title}</h2>
         <p className="mt-4 text-ink-soft">{t.experience.sub}</p>
         <p className="mt-6 flex gap-6">

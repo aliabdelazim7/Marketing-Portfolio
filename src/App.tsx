@@ -4,7 +4,7 @@ import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { Work } from './components/Work';
 import { CaseDialog } from './components/CaseDialog';
-import { Fit } from './components/Fit';
+import { Returns } from './components/Returns';
 import { Calculator } from './components/Calculator';
 import { HowIWork } from './components/HowIWork';
 import { Voices } from './components/Voices';
@@ -21,7 +21,7 @@ export const App: React.FC = () => {
       <main id="main">
         <Hero onOpen={setOpenCase} />
         <Work onOpen={setOpenCase} />
-        <Fit onOpen={setOpenCase} />
+        <Returns onOpen={setOpenCase} />
         <Calculator />
         <HowIWork />
         <Voices />

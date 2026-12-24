@@ -19,7 +19,7 @@ export const Header: React.FC = () => {
       </a>
       <div className="wrap flex h-16 items-center gap-4 lg:gap-6">
         <a href="#main" className="me-auto flex items-center gap-2.5 whitespace-nowrap leading-tight">
-          <img src="/ali-abdelazim-small.webp" alt="" width="40" height="40" className="rounded-full" />
+          <img src="/ali-abdelazim-small.webp" alt="" width="44" height="44" className="rounded-full" />
           <span className="font-bold">{t.name}</span>
           <span className="hidden text-mint min-[400px]:inline">{t.role}</span>
         </a>
