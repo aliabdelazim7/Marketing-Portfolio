@@ -1615,8 +1615,8 @@ export const experienceTimeline: ExperienceItem[] = [
     ],
   },
   {
-    period: "2025 — Present",
-    periodAr: "2025 — حتى الآن",
+    period: "Jul 2024 — Present",
+    periodAr: "يوليو 2024 — حتى الآن",
     role: "Freelance Performance Marketer & Media Buyer",
     roleAr: "أخصائي تسويق أداء وميديا باير حر (Freelance Performance Marketer)",
     organization: "Upwork & Independent Client Accounts (GCC & Egypt)",
