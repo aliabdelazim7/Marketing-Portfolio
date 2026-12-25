@@ -3,6 +3,7 @@ import { LanguageProvider } from './context/LanguageContext';
 import { Header } from './components/Header';
 import { Hero } from './components/Hero';
 import { Work } from './components/Work';
+import { Decisions } from './components/Decisions';
 import { CaseDialog } from './components/CaseDialog';
 import { Trust } from './components/Trust';
 import { Returns } from './components/Returns';
@@ -23,6 +24,7 @@ export const App: React.FC = () => {
       <main id="main">
         <Hero onOpen={setOpenCase} />
         <Work onOpen={setOpenCase} />
+        <Decisions onOpen={setOpenCase} />
         <Trust />
         <Returns onOpen={setOpenCase} />
         <Voices />

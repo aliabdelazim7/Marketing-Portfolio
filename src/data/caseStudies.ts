@@ -318,7 +318,7 @@ export const caseStudies: CaseStudy[] = [
     challenge: { en: 'The academy teaches tools like SPSS, Stata and R. Few people need that, and they ask a lot before they enrol, so the ads had to start real conversations.', ar: 'تدرّس الأكاديمية برامج مثل SPSS وStata وR. من يحتاجها قليلون ويسألون كثيراً قبل التسجيل، فكان على الإعلانات أن تفتح محادثات حقيقية.' },
     did: { en: 'I sent people straight to WhatsApp, with a separate campaign for each specialisation, and compared every campaign on what one conversation cost.', ar: 'وجّهت الناس إلى واتساب مباشرة، بحملة منفصلة لكل تخصص، وقارنت كل الحملات بتكلفة المحادثة الواحدة.' },
     result: { en: '298 conversations at $3.21 each and 177 recorded leads, from $955.80 in November and December 2026.', ar: '298 محادثة بتكلفة 3.21 دولار و177 عميلاً محتملاً مسجلاً، من إنفاق 955.80 دولاراً في نوفمبر وديسمبر 2026.' },
-    learned: { en: 'One campaign used 8% of the budget and brought about 30% of the conversations. That tells you where the next budget should go.', ar: 'استخدمت حملة واحدة 8% من الميزانية وجلبت حوالي 30% من المحادثات. هذا يخبرك أين تضع الميزانية التالية.' },
+    learned: { en: 'One campaign brought 88 conversations at $0.87, far below the average, but none was recorded as a lead. A cheap conversation is a reason to check quality and tracking, not yet a reason to add budget.', ar: 'جلبت إحدى الحملات 88 محادثة بتكلفة 0.87 دولار، أقل بكثير من المتوسط، لكن لم يُسجل منها أي عميل محتمل. المحادثة الرخيصة سبب لفحص الجودة والتتبع، وليست وحدها سبباً لزيادة الميزانية.' },
     split: [
       {
         share: '8%',
