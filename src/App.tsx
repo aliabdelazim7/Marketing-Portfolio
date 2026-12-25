@@ -7,6 +7,7 @@ import { CaseDialog } from './components/CaseDialog';
 import { Returns } from './components/Returns';
 import { Calculator } from './components/Calculator';
 import { HowIWork } from './components/HowIWork';
+import { Questions } from './components/Questions';
 import { Voices } from './components/Voices';
 import { Experience } from './components/Experience';
 import { Contact } from './components/Contact';
@@ -22,9 +23,10 @@ export const App: React.FC = () => {
         <Hero onOpen={setOpenCase} />
         <Work onOpen={setOpenCase} />
         <Returns onOpen={setOpenCase} />
-        <Calculator />
-        <HowIWork />
         <Voices />
+        <HowIWork />
+        <Questions />
+        <Calculator />
         <Experience />
         <Contact />
       </main>

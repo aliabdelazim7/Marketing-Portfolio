@@ -6,6 +6,8 @@ export const contact = {
   cv: '/Ali_Abdelazim_Resume.pdf',
 };
 
+export const tools = ['Meta Ads Manager', 'Google Ads', 'Performance Max', 'Snapchat Ads', 'Conversions API', 'Google Tag Manager', 'GA4', 'Looker Studio', 'Salla', 'Shopify', 'WordPress'];
+
 export const whatsappLink = (text: string) => `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(text)}`;
 
 const en = {
@@ -23,7 +25,8 @@ const en = {
   cv: 'View CV',
   hero: {
     title: 'I turn ad budgets into sales you can check.',
-    sub: 'I run Meta, Google and Snapchat ads. These are real results from my clients, not promises.',
+    sub: 'I run Meta, Google and Snapchat ads for stores and businesses in Saudi Arabia, Egypt and abroad. These are real screenshots from their accounts.',
+    first: 'Send me your store or page link, and I will tell you where I would start.',
     results: 'See the results',
     chart: 'What every 1 spent brought back',
     chartHelp: 'Sales for each 1 of ad spend in six stores, before product costs.',
@@ -32,6 +35,7 @@ const en = {
   },
   work: {
     title: '14 results. See for yourself.',
+    more: 'More results from other fields',
     sub: 'Client names are hidden for their privacy. Press any result for the full screenshot and the story behind it.',
     goals: { all: 'All', sales: 'Store sales', chats: 'WhatsApp conversations', leads: 'Leads' },
     enlarge: 'Open the screenshot at full size',
@@ -73,8 +77,17 @@ const en = {
       { title: 'I scale and report', body: 'I stop what loses, put more behind what wins, and send you a report you can read in minutes.' },
     ],
   },
+  questions: {
+    title: 'What you may be wondering',
+    items: [
+      { q: 'Can you promise me a return?', a: 'No, and be careful with anyone who does. It depends on your product, price and margin. The stores on this page got between 1.73x and 7.40x. Before we spend, we work out the return you need to make a profit.' },
+      { q: 'Do I have to hand over my ad account?', a: 'No. The account, the page and the customer data stay yours. You give me access to work, and you can remove it whenever you want.' },
+      { q: 'What if I already ran ads and lost money?', a: 'Then we start with what happened. I go through the old ads, the tracking and the page to see where the money went before you spend more.' },
+      { q: 'What if the problem is my page, not the ads?', a: 'I will tell you. I build landing pages and set up tracking too, so I can fix it instead of asking you for a bigger budget.' },
+    ],
+  },
   voices: {
-    title: 'Messages from clients',
+    title: 'What people say after working with me',
     items: [
       { quote: 'اللهم بارك يا بشمهندس علي والله، وعدت ووفيت ومكملين مع بعض بإذن الله', translation: '"God bless you, Ali. You promised and you delivered, and we are continuing together."', who: 'Online store owner', image: '/testimonials/message-3.webp', size: [284, 120] },
       { quote: 'الواتساب مليان ماشاء الله', translation: '"WhatsApp is full, mashallah."', who: 'Printing and supplies business', image: '/testimonials/message-1.webp', size: [479, 132] },
@@ -84,6 +97,7 @@ const en = {
   experience: {
     title: 'You work with me directly',
     sub: 'I have been buying media since July 2024, and I also build web pages. So when the ad works and the page does not, I can fix that too.',
+    tools: 'Tools I work with',
   },
   contact: {
     title: 'Tell me what you sell, and I will tell you where I would start',
@@ -93,7 +107,7 @@ const en = {
     goal: 'What do you need?',
     goals: ['More store sales', 'More leads or WhatsApp conversations', 'A review of my current ads', 'Tracking and Conversions API setup', 'A media buyer for my team'],
     budget: 'Monthly ad budget',
-    budgets: ['Not sure yet', 'Under $2,500', '$2,500 to $5,000', '$5,000 to $15,000', 'More than $15,000'],
+    budgets: ['Not sure yet', 'Under $500', '$500 to $1,500', '$1,500 to $5,000', 'More than $5,000'],
     message: 'Anything else I should know?',
     optional: 'optional',
     submit: 'Continue on WhatsApp',
@@ -126,7 +140,8 @@ const ar: typeof en = {
   cv: 'السيرة الذاتية',
   hero: {
     title: 'أحوّل ميزانية إعلاناتك إلى مبيعات تراها بالأرقام.',
-    sub: 'أدير إعلانات Meta وGoogle وسناب شات. وهذه نتائج حقيقية من حسابات عملائي، لا وعود.',
+    sub: 'أدير إعلانات Meta وGoogle وسناب شات لمتاجر وشركات في السعودية ومصر وخارجهما. وهذه صور حقيقية من حساباتهم.',
+    first: 'أرسل لي رابط متجرك أو صفحتك، وأخبرك من أين أبدأ.',
     results: 'شاهد النتائج',
     chart: 'كل 1 أُنفق، كم أعاد؟',
     chartHelp: 'المبيعات مقابل كل 1 إنفاق إعلاني في ستة متاجر، قبل تكلفة المنتج.',
@@ -135,6 +150,7 @@ const ar: typeof en = {
   },
   work: {
     title: '14 نتيجة، شاهدها بنفسك',
+    more: 'نتائج أخرى في مجالات مختلفة',
     sub: 'أسماء العملاء مخفية حفاظاً على خصوصيتهم. اضغط على أي نتيجة لترى الصورة كاملة وقصتها.',
     goals: { all: 'الكل', sales: 'مبيعات المتاجر', chats: 'محادثات واتساب', leads: 'عملاء محتملون' },
     enlarge: 'افتح الصورة بالحجم الكامل',
@@ -176,8 +192,17 @@ const ar: typeof en = {
       { title: 'أوسّع وأرسل التقارير', body: 'أوقف ما يخسر، وأزيد ميزانية ما يربح، وأرسل لك تقريراً تفهمه في دقائق.' },
     ],
   },
+  questions: {
+    title: 'أسئلة قد تدور في بالك',
+    items: [
+      { q: 'هل تضمن لي عائداً محدداً؟', a: 'لا، واحذر ممن يضمنه لك. العائد يعتمد على منتجك وسعرك وهامش ربحك. المتاجر في هذه الصفحة حققت من 1.73x إلى 7.40x. وقبل أن ننفق، نحسب العائد الذي تحتاجه حتى تربح.' },
+      { q: 'هل أسلّمك حسابي الإعلاني؟', a: 'لا. الحساب والصفحة وبيانات عملائك تبقى ملكك. تعطيني صلاحية للعمل، وتستطيع إلغاءها في أي وقت.' },
+      { q: 'جربت الإعلانات من قبل وخسرت، ماذا نفعل؟', a: 'نبدأ بما حدث. أراجع الإعلانات السابقة والتتبع والصفحة لنعرف أين ذهب المال، قبل أن تنفق المزيد.' },
+      { q: 'ماذا لو كانت المشكلة في صفحتي وليست في الإعلان؟', a: 'سأقول لك ذلك. أبني صفحات الهبوط وأضبط التتبع أيضاً، فأصلحها بدلاً من أن أطلب منك ميزانية أكبر.' },
+    ],
+  },
   voices: {
-    title: 'رسائل وصلتني من العملاء',
+    title: 'ماذا يقول من عمل معي',
     items: [
       { quote: 'اللهم بارك يا بشمهندس علي والله، وعدت ووفيت ومكملين مع بعض بإذن الله', translation: '', who: 'صاحب متجر إلكتروني', image: '/testimonials/message-3.webp', size: [284, 120] },
       { quote: 'الواتساب مليان ماشاء الله', translation: '', who: 'نشاط طباعة وتوريد', image: '/testimonials/message-1.webp', size: [479, 132] },
@@ -187,6 +212,7 @@ const ar: typeof en = {
   experience: {
     title: 'تتعامل معي أنا مباشرة',
     sub: 'أعمل في الميديا باينج منذ يوليو 2024، وأبني صفحات الويب أيضاً. فإذا نجح الإعلان وتعثرت الصفحة، أستطيع إصلاحها.',
+    tools: 'أدوات أعمل بها',
   },
   contact: {
     title: 'أخبرني ماذا تبيع، وأخبرك من أين أبدأ',
@@ -196,7 +222,7 @@ const ar: typeof en = {
     goal: 'ما الذي تحتاجه؟',
     goals: ['زيادة مبيعات المتجر', 'عملاء محتملون أو محادثات واتساب أكثر', 'مراجعة إعلاناتي الحالية', 'ضبط التتبع وConversions API', 'ميديا باير لفريقي'],
     budget: 'ميزانية الإعلانات الشهرية',
-    budgets: ['لم أحدد بعد', 'أقل من 2,500 دولار', 'من 2,500 إلى 5,000 دولار', 'من 5,000 إلى 15,000 دولار', 'أكثر من 15,000 دولار'],
+    budgets: ['لم أحدد بعد', 'أقل من 500 دولار', 'من 500 إلى 1,500 دولار', 'من 1,500 إلى 5,000 دولار', 'أكثر من 5,000 دولار'],
     message: 'هل هناك شيء آخر يجب أن أعرفه؟',
     optional: 'اختياري',
     submit: 'أكمل على واتساب',

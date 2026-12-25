@@ -24,6 +24,7 @@ export const Hero: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => 
               {t.hero.results}
             </a>
           </div>
+          <p className="mt-4 text-mint">{t.hero.first}</p>
         </div>
 
         <div className="stage" dir="ltr">

@@ -6,7 +6,7 @@ import { contact, whatsappLink } from '../data/site';
 export const Header: React.FC = () => {
   const { lang, toggleLang, t } = useLanguage();
   const [open, setOpen] = useState(false);
-  const links = (['work', 'calc', 'how', 'experience', 'contact'] as const).map((id) => (
+  const links = (['work', 'how', 'calc', 'experience', 'contact'] as const).map((id) => (
     <a key={id} href={`#${id}`} onClick={() => setOpen(false)} className="py-3 hover:text-gold lg:py-2">
       {t.nav[id]}
     </a>
