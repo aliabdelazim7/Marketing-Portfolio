@@ -120,6 +120,21 @@ export const Work: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => 
           </>
         )}
         <p className="mt-6 text-sm text-ink-soft">{t.work.sub}</p>
+
+        {filter === 'all' && (
+          <div className="mt-10 border-t border-line pt-8">
+            <h3 className="text-xl font-bold sm:text-2xl">{t.work.past}</h3>
+            <p className="mt-2 text-ink-soft">{t.work.pastHelp}</p>
+            <dl className="mt-5 grid gap-5 md:grid-cols-2 lg:gap-9">
+              {t.work.pastItems.map((x) => (
+                <div key={x.title} className="rounded-lg bg-white p-5">
+                  <dt className="text-lg font-bold">{x.title}</dt>
+                  <dd className="mt-1 text-ink-soft">{x.body}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        )}
       </div>
     </section>
   );

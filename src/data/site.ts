@@ -36,6 +36,12 @@ const en = {
   work: {
     title: '12 results. See for yourself.',
     more: 'More results from other fields',
+    past: 'Past projects',
+    pastHelp: 'These projects have ended and I no longer have access to the accounts, so I describe the work without figures.',
+    pastItems: [
+      { title: 'Industrial equipment supplier', body: 'Meta ads that brought buyers into chat, using real videos of the machines working and a clear price.' },
+      { title: 'Web and app agency', body: 'Meta ads that showed real examples of systems and apps, and invited business owners to a consultation.' },
+    ],
     from: (spend: string) => `from ${spend} in ads`,
     target: 'The client asked for 3.5x.',
     next: 'The next result could be yours',
@@ -165,6 +171,12 @@ const ar: typeof en = {
   work: {
     title: '12 نتيجة، شاهدها بنفسك',
     more: 'نتائج أخرى في مجالات مختلفة',
+    past: 'مشاريع سابقة',
+    pastHelp: 'انتهت هذه المشاريع ولم تعد لديّ صلاحية على حساباتها، لذلك أصف العمل دون أرقام.',
+    pastItems: [
+      { title: 'مورّد معدات صناعية', body: 'إعلانات Meta جلبت المشترين إلى المحادثات، بفيديوهات حقيقية للمعدات وهي تعمل وسعر واضح.' },
+      { title: 'وكالة مواقع وتطبيقات', body: 'إعلانات Meta عرضت نماذج حقيقية من الأنظمة والتطبيقات، ودعت أصحاب الأعمال إلى استشارة.' },
+    ],
     from: (spend) => `من إعلانات بـ ${spend}`,
     target: 'العميل طلب 3.5x.',
     next: 'النتيجة القادمة قد تكون لك',
