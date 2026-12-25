@@ -58,6 +58,10 @@ const en = {
     similar: 'Talk to me about a case like this',
     similarMsg: (s: string) => `Hi Ali, I saw your "${s}" case study and want to discuss something similar for my business.`,
   },
+  decisions: {
+    title: 'What I do with the numbers',
+    sub: 'Three real accounts from this page, and the decision each one leads to.',
+  },
   trust: {
     title: 'See the numbers live. Keep what is yours.',
     items: [
@@ -192,6 +196,10 @@ const ar: typeof en = {
     learned: 'ما الذي تعلمته',
     similar: 'ناقشني في حالة مشابهة',
     similarMsg: (s) => `مرحباً علي، شاهدت دراسة حالة "${s}" وأريد مناقشة عمل مشابه لنشاطي.`,
+  },
+  decisions: {
+    title: 'ماذا أفعل بالأرقام',
+    sub: 'ثلاثة حسابات حقيقية من هذه الصفحة، والقرار الذي يقود إليه كل منها.',
   },
   trust: {
     title: 'شاهد الأرقام مباشرة، واحتفظ بكل ما هو لك',
