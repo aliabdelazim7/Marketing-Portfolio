@@ -39,9 +39,7 @@ const requiredFiles = [
   'design-research.md',
   'dist/index.html',
   'public/favicon.svg',
-  'public/results/meta-equipment-supplier.webp',
   'public/results/meta-software-company.webp',
-  'public/results/meta-web-app-agency.webp',
   'public/results/store-search-sales.webp',
   'public/results/salla-ecommerce.webp',
   'public/results/shopify-usd-scale.webp',
@@ -111,8 +109,8 @@ function testHttp(url) {
   assertTest('HTML contains viewport tag', serverCheck.data?.includes('width=device-width'), 'Missing viewport meta');
   assertTest('HTML contains Alexandria font', serverCheck.data?.includes('family=Alexandria'), 'Missing Alexandria font');
 
-  const assetCheck = await testHttp('http://localhost:4173/results/meta-equipment-supplier.webp');
-  assertTest('Asset HTTP Status 200: /results/meta-equipment-supplier.webp', assetCheck.statusCode === 200, `Status: ${assetCheck.statusCode}`);
+  const assetCheck = await testHttp('http://localhost:4173/results/meta-software-company.webp');
+  assertTest('Asset HTTP Status 200: /results/meta-software-company.webp', assetCheck.statusCode === 200, `Status: ${assetCheck.statusCode}`);
 
   console.log('\n====================================================');
   console.log(`📊 TEST EXECUTION SUMMARY:`);

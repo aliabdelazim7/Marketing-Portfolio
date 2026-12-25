@@ -34,7 +34,7 @@ const en = {
     open: 'Open case study',
   },
   work: {
-    title: '14 results. See for yourself.',
+    title: '12 results. See for yourself.',
     more: 'More results from other fields',
     from: (spend: string) => `from ${spend} in ads`,
     target: 'The client asked for 3.5x.',
@@ -163,7 +163,7 @@ const ar: typeof en = {
     open: 'افتح دراسة الحالة',
   },
   work: {
-    title: '14 نتيجة، شاهدها بنفسك',
+    title: '12 نتيجة، شاهدها بنفسك',
     more: 'نتائج أخرى في مجالات مختلفة',
     from: (spend) => `من إعلانات بـ ${spend}`,
     target: 'العميل طلب 3.5x.',

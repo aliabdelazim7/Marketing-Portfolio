@@ -7,7 +7,7 @@ import { Shot } from './Shot';
 const filters: (Goal | 'all')[] = ['all', 'sales', 'chats', 'leads'];
 
 /** Results shown large before the rest, when no filter is on. */
-const LEAD = 7;
+const LEAD = 5;
 
 export const Work: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => {
   const { lang, t } = useLanguage();
@@ -45,9 +45,9 @@ export const Work: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => 
     </button>
   );
 
-  const card = (w: WorkItem, lazy: boolean, small = false) => (
+  const card = (w: WorkItem, small = false) => (
     <button onClick={() => onOpen(w.id)} className="group flex h-full w-full flex-col overflow-hidden rounded-lg bg-pine text-start text-white">
-      <Shot id={w.id} alt={`${t.work.shot}: ${w.sector[lang]}`} lazy={lazy} />
+      <Shot id={w.id} alt={`${t.work.shot}: ${w.sector[lang]}`} />
       <span className={`flex w-full flex-1 justify-between gap-4 px-4 py-4 ${small ? 'flex-col gap-2' : 'items-end sm:px-6 sm:py-5'}`}>
         <span className="min-w-0">
           <span className={`num block font-bold leading-tight text-gold ${small ? 'text-2xl rtl:text-xl' : 'text-[1.7rem] sm:text-4xl rtl:text-2xl sm:rtl:text-3xl'}`}>
@@ -90,7 +90,7 @@ export const Work: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => 
         <ul className="mt-8 grid gap-6 md:grid-cols-2 lg:gap-9">
           {lead.map((w, i) => (
             <li key={w.id} className={filter === 'all' && i === 0 ? 'md:col-span-2' : ''}>
-              {filter === 'all' && i === 0 ? feature(w) : card(w, i > 1)}
+              {filter === 'all' && i === 0 ? feature(w) : card(w)}
             </li>
           ))}
         </ul>
@@ -98,11 +98,11 @@ export const Work: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => 
         {rest.length > 0 && (
           <>
             <h3 className="mt-12 text-xl font-bold sm:text-2xl">{t.work.more}</h3>
-            {/* Phones swipe through these sideways. Loaded up front, because lazy images stay blank until swiped to. */}
+            {/* Phones swipe through these sideways. */}
             <ul className="-mx-5 mt-5 flex snap-x scroll-px-5 gap-4 overflow-x-auto px-5 pb-3 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-5 sm:overflow-visible sm:px-0 lg:grid-cols-4">
               {rest.map((w) => (
                 <li key={w.id} className="w-[78%] shrink-0 snap-start sm:w-auto">
-                  {card(w, false, true)}
+                  {card(w, true)}
                 </li>
               ))}
               <li className="w-[78%] shrink-0 snap-start sm:w-auto">

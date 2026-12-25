@@ -2,8 +2,8 @@ import React from 'react';
 import { crops } from '../data/crops';
 import { findCase } from '../data/workIndex';
 
-/** A close-up of a dashboard capture with the figures that matter marked in gold. */
-export const Shot: React.FC<{ id: string; alt: string; lazy?: boolean }> = ({ id, alt, lazy }) => {
+/** A close-up of a dashboard capture with the figures that matter marked in gold. Never lazy: lazy images stay blank on a fast scroll. */
+export const Shot: React.FC<{ id: string; alt: string }> = ({ id, alt }) => {
   const { size, view, marks } = crops[id];
   const [x, y] = view;
   const w = view[2] - x;
@@ -17,7 +17,7 @@ export const Shot: React.FC<{ id: string; alt: string; lazy?: boolean }> = ({ id
         alt={alt}
         width={size[0]}
         height={size[1]}
-        loading={lazy ? 'lazy' : undefined}
+        fetchPriority="low"
         className="absolute h-auto max-w-none"
         style={{ width: pct(size[0], w), left: pct(-x, w), top: pct(-y, h) }}
       />

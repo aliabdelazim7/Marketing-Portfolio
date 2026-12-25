@@ -21,7 +21,6 @@ export const Returns: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) 
               <li key={r.id} className="lg:flex-1">
                 <button
                   onClick={() => onOpen(r.id)}
-                  aria-label={`${work.sector[lang]}, ${work.source[lang]}, ${r.x.toFixed(2)}x. ${t.hero.open}`}
                   style={{ '--x': r.x, '--i': i } as React.CSSProperties}
                   className="group flex w-full flex-col text-start"
                 >
@@ -45,6 +44,7 @@ export const Returns: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) 
                       {r.spend[lang]} {t.hero.to} {r.sales[lang]}
                     </span>
                   </span>
+                  <span className="sr-only">{t.hero.open}</span>
                 </button>
               </li>
             );
