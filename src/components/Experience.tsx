@@ -1,7 +1,7 @@
 import React from 'react';
 import { ChevronDown } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
-import { contact } from '../data/site';
+import { contact, tools } from '../data/site';
 import { experience } from '../data/experience';
 
 export const Experience: React.FC = () => {
@@ -19,11 +19,19 @@ export const Experience: React.FC = () => {
             LinkedIn
           </a>
         </p>
+        <h3 className="mt-6 font-bold">{t.experience.tools}</h3>
+        <ul className="mt-3 flex flex-wrap gap-2" dir="ltr">
+          {tools.map((x) => (
+            <li key={x} className="rounded bg-mist px-2.5 py-1 text-sm font-semibold">
+              {x}
+            </li>
+          ))}
+        </ul>
       </div>
       <ul className="border-t border-line">
-        {experience.map((e) => (
+        {experience.map((e, i) => (
           <li key={e.period.en} className="border-b border-line">
-            <details className="group">
+            <details className="group" open={i === 0}>
               <summary className="flex cursor-pointer items-center justify-between gap-4 py-4 leading-snug">
                 <span>
                   <span className="block font-bold">{e.role[lang]}</span>

@@ -4,7 +4,7 @@ import { useLanguage } from '../context/LanguageContext';
 export const HowIWork: React.FC = () => {
   const { t } = useLanguage();
   return (
-    <section id="how" className="wrap py-16 sm:py-24">
+    <section id="how" className="wrap pt-16 sm:pt-24">
       <h2 className="h2">{t.how.title}</h2>
       <ol className="mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
         {t.how.steps.map((s, i) => (
