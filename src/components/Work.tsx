@@ -65,11 +65,11 @@ export const Work: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => 
         {rest.length > 0 && (
           <>
             <h3 className="mt-12 text-xl font-bold sm:text-2xl">{t.work.more}</h3>
-            {/* Phones swipe through these sideways, with the next card in view. */}
+            {/* Phones swipe through these sideways. Loaded up front, because lazy images stay blank until swiped to. */}
             <ul className="-mx-5 mt-5 flex snap-x scroll-px-5 gap-4 overflow-x-auto px-5 pb-3 sm:mx-0 sm:grid sm:grid-cols-2 sm:gap-5 sm:overflow-visible sm:px-0 lg:grid-cols-4">
               {rest.map((w) => (
                 <li key={w.id} className="w-[78%] shrink-0 snap-start sm:w-auto">
-                  {card(w, true, true)}
+                  {card(w, false, true)}
                 </li>
               ))}
             </ul>
