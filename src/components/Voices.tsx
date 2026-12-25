@@ -11,7 +11,7 @@ export const Voices: React.FC = () => {
         <div className="mt-8 grid items-start gap-6 md:grid-cols-3 lg:gap-9">
           {t.voices.items.map((v) => (
             <figure key={v.image}>
-              <img src={v.image} alt={v.quote} width={v.size[0]} height={v.size[1]} loading="lazy" className="h-auto w-full rounded-lg" />
+              <img src={v.image} alt={v.quote} width={v.size[0]} height={v.size[1]} fetchPriority="low" className="h-auto w-full rounded-lg" />
               <figcaption className="mt-3">
                 {v.translation && <span className="block text-lg font-bold leading-snug">{v.translation}</span>}
                 {v.who}

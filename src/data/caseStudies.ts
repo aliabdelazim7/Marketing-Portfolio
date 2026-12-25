@@ -267,57 +267,30 @@ export const caseStudies: CaseStudy[] = [
     ]
   },
   {
-    id: 'meta-equipment-supplier',
-    image: '/results/meta-equipment-supplier.webp',
-    title: { en: '3,100+ buyer conversations for an equipment supplier, at EGP 1.95 each', ar: 'أكثر من 3,100 محادثة لمورّد معدات، بمتوسط 1.95 جنيه للمحادثة' },
-    metrics: [
-      {
-        value: { en: '3,100+', ar: '\u200E+3,100' },
-        label: { en: 'Conversations', ar: 'محادثة' }
-      },
-      {
-        value: { en: '1.95 EGP', ar: '1.95 جنيه' },
-        label: { en: 'Average cost of each', ar: 'متوسط تكلفة المحادثة' }
-      },
-      {
-        value: { en: '1.18 EGP', ar: '1.18 جنيه' },
-        label: { en: 'Best ad set', ar: 'في أفضل مجموعة' }
-      },
-      {
-        value: { en: '113,800', ar: '113,800' },
-        label: { en: 'People reached', ar: 'شخص وصلت إليهم الإعلانات' }
-      }
-    ],
-    challenge: { en: 'The supplier sells pumps, saws and heavy equipment, and closes sales in chat. It needed a steady flow of enquiries every day without a high cost for each one.', ar: 'يبيع المورّد مضخات ومناشير ومعدات ثقيلة، ويتم البيع في المحادثات. كان يحتاج إلى استفسارات يومية ثابتة دون تكلفة مرتفعة للمحادثة.' },
-    did: { en: 'I used real videos of the machines working, with the price stated clearly. I tested them in separate ad sets and moved the budget to the ones bringing the cheapest conversations.', ar: 'استخدمت فيديوهات حقيقية للمعدات وهي تعمل مع سعر واضح. اختبرتها في مجموعات منفصلة، ونقلت الميزانية إلى المجموعات التي تجلب أرخص المحادثات.' },
-    result: { en: '3,100+ conversations from 10 messaging ad sets on a total account spend of EGP 6,351. The best ad set brought 1,075 conversations at EGP 1.18 each.', ar: 'أكثر من 3,100 محادثة من 10 مجموعات رسائل، بإجمالي إنفاق 6,351 جنيهاً. وجلبت أفضل مجموعة 1,075 محادثة بتكلفة 1.18 جنيه.' },
-    learned: { en: 'Show the product working and say the price. The people who message you after that are ready to talk business.', ar: 'اعرض المنتج وهو يعمل واذكر السعر. من يراسلك بعد ذلك يكون جاهزاً للحديث في الشراء.' }
-  },
-  {
     id: 'meta-software-company',
     image: '/results/meta-software-company.webp',
-    title: { en: '740+ enquiries for a software company', ar: 'أكثر من 740 استفساراً لشركة برمجيات' },
+    title: { en: '909 enquiries for a software company, at EGP 27.92 each', ar: '909 استفسارات لشركة برمجيات، بمتوسط 27.92 جنيهاً للاستفسار' },
     metrics: [
       {
-        value: { en: '740+', ar: '\u200E+740' },
-        label: { en: 'Conversations', ar: 'محادثة' }
+        value: { en: '909', ar: '909' },
+        label: { en: 'Conversations', ar: 'محادثات' }
+      },
+      {
+        value: { en: '27.92 EGP', ar: '27.92 جنيهاً' },
+        label: { en: 'Average cost of each', ar: 'متوسط تكلفة المحادثة' }
       },
       {
         value: { en: '23.91 EGP', ar: '23.91 جنيهاً' },
         label: { en: 'Cost of each, main campaign', ar: 'تكلفة المحادثة في الحملة الرئيسية' }
       },
       {
-        value: { en: '19,290 EGP', ar: '19,290 جنيهاً' },
-        label: { en: 'Ad spend', ar: 'الإنفاق' }
-      },
-      {
-        value: { en: '51,817', ar: '51,817' },
+        value: { en: '64,173', ar: '64,173' },
         label: { en: 'People reached', ar: 'شخصاً وصلت إليهم الإعلانات' }
       }
     ],
     challenge: { en: 'The company builds systems, websites and apps for businesses. A project is a big decision, so it needed a steady flow of enquiries from people with a real need.', ar: 'تبني الشركة أنظمة ومواقع وتطبيقات للأعمال. المشروع قرار كبير، فاحتاجت إلى استفسارات مستمرة ممن لديهم حاجة حقيقية.' },
     did: { en: 'I showed the systems in use: dashboards, screens and the everyday problem each one solves. Then I gave most of the budget to the campaign that kept bringing enquiries.', ar: 'عرضت الأنظمة أثناء الاستخدام: لوحات التحكم والشاشات والمشكلة اليومية التي يحلها كل نظام. ثم أعطيت معظم الميزانية للحملة التي استمرت في جلب الاستفسارات.' },
-    result: { en: '740+ conversations across 11 campaigns on EGP 19,290 of ad spend. The main campaign brought 431 of them at EGP 23.91 each.', ar: 'أكثر من 740 محادثة من 11 حملة بإنفاق 19,290 جنيهاً. وجلبت الحملة الرئيسية 431 محادثة بتكلفة 23.91 جنيهاً.' },
+    result: { en: '909 conversations across 15 campaigns on EGP 25,382 of ad spend, from May to December 2026. The main campaign brought 431 of them at EGP 23.91 each.', ar: '909 محادثات من 15 حملة بإنفاق 25,382 جنيهاً، من مايو إلى ديسمبر 2026. وجلبت الحملة الرئيسية 431 محادثة بتكلفة 23.91 جنيهاً.' },
     learned: { en: 'Business buyers trust what they can see. A short look at a working system does more than a list of features.', ar: 'صاحب العمل يثق بما يراه. لقطة قصيرة لنظام يعمل تقنع أكثر من قائمة مميزات.' }
   },
   {
@@ -433,33 +406,6 @@ export const caseStudies: CaseStudy[] = [
         }
       }
     ]
-  },
-  {
-    id: 'meta-web-app-agency',
-    image: '/results/meta-web-app-agency.webp',
-    title: { en: '160+ conversations for a web and app agency', ar: 'أكثر من 160 محادثة لوكالة مواقع وتطبيقات' },
-    metrics: [
-      {
-        value: { en: '160+', ar: '\u200E+160' },
-        label: { en: 'Conversations', ar: 'محادثة' }
-      },
-      {
-        value: { en: '8.77 EGP', ar: '8.77 جنيه' },
-        label: { en: 'Cost of each, main ad set', ar: 'تكلفة المحادثة في المجموعة الرئيسية' }
-      },
-      {
-        value: { en: '3.84 EGP', ar: '3.84 جنيه' },
-        label: { en: 'Best small test', ar: 'في أفضل اختبار صغير' }
-      },
-      {
-        value: { en: '26,351', ar: '26,351' },
-        label: { en: 'People reached', ar: 'شخصاً وصلت إليهم الإعلانات' }
-      }
-    ],
-    challenge: { en: 'Ads for software services attract many people who are only curious. The agency wanted to hear from business owners without paying a lot for each conversation.', ar: 'إعلانات خدمات البرمجة تجذب كثيراً من الفضوليين. أرادت الوكالة أن يراسلها أصحاب أعمال دون دفع الكثير في كل محادثة.' },
-    did: { en: 'I showed real examples of systems and apps, and invited people to a consultation instead of a sales pitch. New ideas ran on small budgets first.', ar: 'عرضت نماذج حقيقية من الأنظمة والتطبيقات، ودعوت الناس إلى استشارة بدل عرض بيع. وبدأت كل فكرة جديدة بميزانية صغيرة.' },
-    result: { en: '160+ conversations. The main ad set brought 72 at EGP 8.77 each, and a small test brought 24 at EGP 3.84.', ar: 'أكثر من 160 محادثة. جلبت المجموعة الرئيسية 72 محادثة بتكلفة 8.77 جنيه، وجلب اختبار صغير 24 محادثة بتكلفة 3.84 جنيه.' },
-    learned: { en: 'Small tests are worth running. The cheapest conversations here came from one that cost EGP 92.', ar: 'الاختبارات الصغيرة تستحق. أرخص المحادثات هنا جاءت من اختبار كلّف 92 جنيهاً.' }
   },
   {
     id: 'snap-car-brokerage-leads',
