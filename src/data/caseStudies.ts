@@ -44,7 +44,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     id: 'google-ads-saudi',
-    image: '/results/google-ads-scale.webp',
+    image: '/results/store-search-sales.webp',
     title: { en: 'SAR 9,220 on Google Ads brought in SAR 55,800 in sales', ar: '9,220 ريال على إعلانات Google أعادت 55,800 ريال مبيعات' },
     metrics: [
       {
@@ -143,7 +143,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     id: 'google-ads-q4',
-    image: '/results/google-ads-q4.webp',
+    image: '/results/store-season-sales.webp',
     title: { en: 'A 7.40x return in the most expensive month to advertise', ar: 'عائد 7.40x في أغلى شهر للإعلانات' },
     metrics: [
       {
