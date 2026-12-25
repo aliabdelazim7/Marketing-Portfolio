@@ -30,7 +30,7 @@ export const experience: Job[] = [
   {
     period: { en: 'April to July 2026', ar: 'من أبريل إلى يوليو 2026' },
     role: { en: 'Media buyer', ar: 'ميديا باير' },
-    place: { en: 'CODEVER, remote', ar: 'CODEVER، عن بُعد' },
+    place: { en: 'CODEVER, Mansoura', ar: 'CODEVER، المنصورة' },
     points: {
       en: ['Brought 75+ enquiries from companies for software products.', 'Moved the budget daily to the ad sets that were performing.', 'Wrote ads around the problems business buyers want solved.'],
       ar: ['جلبت أكثر من 75 استفساراً من شركات لمنتجات برمجية.', 'نقلت الميزانية يومياً إلى المجموعات الأفضل أداءً.', 'كتبت إعلانات تنطلق من المشاكل التي يريد أصحاب الأعمال حلها.'],
