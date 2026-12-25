@@ -1,12 +1,13 @@
 import React, { useState } from 'react';
 import { useLanguage } from '../context/LanguageContext';
-import { Goal, WorkItem, workIndex } from '../data/workIndex';
+import { Goal, returns, WorkItem, workIndex } from '../data/workIndex';
+import { whatsappLink } from '../data/site';
 import { Shot } from './Shot';
 
 const filters: (Goal | 'all')[] = ['all', 'sales', 'chats', 'leads'];
 
 /** Results shown large before the rest, when no filter is on. */
-const LEAD = 6;
+const LEAD = 7;
 
 export const Work: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => {
   const { lang, t } = useLanguage();
@@ -14,6 +15,35 @@ export const Work: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => 
   const shown = workIndex.filter((w) => filter === 'all' || w.goal === filter);
   const lead = filter === 'all' ? shown.slice(0, LEAD) : shown;
   const rest = filter === 'all' ? shown.slice(LEAD) : [];
+
+  const spendLine = (w: WorkItem) => {
+    const r = returns.find((x) => x.id === w.id);
+    if (!r) return null;
+    const unit = { en: w.result.en.split(' ').pop(), ar: w.result.ar.split(' ').pop() }[lang];
+    return t.work.from(`${r.spend[lang]} ${unit}`);
+  };
+
+  /** The strongest result, across the full width. */
+  const feature = (w: WorkItem) => (
+    <button
+      onClick={() => onOpen(w.id)}
+      className="group grid w-full overflow-hidden rounded-lg bg-pine text-start text-white lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]"
+    >
+      <Shot id={w.id} alt={`${t.work.shot}: ${w.sector[lang]}`} />
+      <span className="flex flex-col justify-center px-4 py-5 sm:px-8">
+        <span className="num block text-5xl font-bold leading-none text-gold sm:text-6xl rtl:text-[2.1rem] sm:rtl:text-5xl">{w.result[lang]}</span>
+        <span className="mt-3 block text-lg font-semibold sm:text-xl">
+          {w.resultLabel[lang]} {spendLine(w)}
+        </span>
+        <span className="mt-4 block">
+          <span className="num text-2xl font-bold">{w.cost[lang]}</span> {w.costLabel[lang]}. {t.work.target}
+        </span>
+        <span className="mt-3 block text-sm text-mint group-hover:underline">
+          {[w.sector, w.source, w.period!].map((x) => x[lang]).join(lang === 'ar' ? '، ' : ', ')}
+        </span>
+      </span>
+    </button>
+  );
 
   const card = (w: WorkItem, lazy: boolean, small = false) => (
     <button onClick={() => onOpen(w.id)} className="group flex h-full w-full flex-col overflow-hidden rounded-lg bg-pine text-start text-white">
@@ -23,6 +53,7 @@ export const Work: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => 
           <span className={`num block font-bold leading-tight text-gold ${small ? 'text-2xl rtl:text-xl' : 'text-[1.7rem] sm:text-4xl rtl:text-2xl sm:rtl:text-3xl'}`}>
             {w.result[lang]} <span className={`font-semibold text-white ${small ? 'text-sm' : 'text-base sm:text-lg'}`}>{w.resultLabel[lang]}</span>
           </span>
+          {!small && spendLine(w) && <span className="block font-semibold">{spendLine(w)}</span>}
           <span className="mt-1 block leading-snug group-hover:underline">{w.sector[lang]}</span>
           <span className="block text-sm text-mint">
             {w.source[lang]}
@@ -58,7 +89,9 @@ export const Work: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => 
 
         <ul className="mt-8 grid gap-6 md:grid-cols-2 lg:gap-9">
           {lead.map((w, i) => (
-            <li key={w.id}>{card(w, i > 1)}</li>
+            <li key={w.id} className={filter === 'all' && i === 0 ? 'md:col-span-2' : ''}>
+              {filter === 'all' && i === 0 ? feature(w) : card(w, i > 1)}
+            </li>
           ))}
         </ul>
 
@@ -72,6 +105,17 @@ export const Work: React.FC<{ onOpen: (id: string) => void }> = ({ onOpen }) => 
                   {card(w, false, true)}
                 </li>
               ))}
+              <li className="w-[78%] shrink-0 snap-start sm:w-auto">
+                <a
+                  href={whatsappLink(t.whatsappHello)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex h-full min-h-[10rem] flex-col justify-end gap-2 rounded-lg bg-gold p-5 text-pine-deep hover:bg-gold-soft"
+                >
+                  <span className="text-2xl font-bold leading-tight">{t.work.next}</span>
+                  <span className="font-semibold underline underline-offset-4">{t.work.nextHelp}</span>
+                </a>
+              </li>
             </ul>
           </>
         )}

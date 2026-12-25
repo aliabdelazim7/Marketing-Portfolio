@@ -12,7 +12,7 @@ export const experience: Job[] = [
   {
     period: { en: 'July 2024 to present', ar: 'يوليو 2024 حتى الآن' },
     role: { en: 'Freelance media buyer', ar: 'ميديا باير مستقل' },
-    place: { en: 'Upwork and direct clients in Saudi Arabia, Egypt and abroad', ar: 'Upwork وعملاء مباشرون في السعودية ومصر وخارجهما' },
+    place: { en: 'Direct clients in Saudi Arabia, Egypt and abroad, and Upwork', ar: 'عملاء مباشرون في السعودية ومصر وخارجهما، وUpwork' },
     points: {
       en: ['Run strategy, budgets, ad testing and reporting on Meta, Google and Snapchat.', 'Produced the 14 case studies on this page.', 'Set up Conversions API tracking for clients.', 'Earned the Rising Talent badge on Upwork.'],
       ar: ['أدير الخطة والميزانية واختبار الإعلانات والتقارير على Meta وGoogle وسناب شات.', 'حققت نتائج دراسات الحالة الـ 14 في هذه الصفحة.', 'أضبط تتبع Conversions API للعملاء.', 'حصلت على شارة Rising Talent على Upwork.'],

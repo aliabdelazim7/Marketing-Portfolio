@@ -36,6 +36,10 @@ const en = {
   work: {
     title: '14 results. See for yourself.',
     more: 'More results from other fields',
+    from: (spend: string) => `from ${spend} in ads`,
+    target: 'The client asked for 3.5x.',
+    next: 'The next result could be yours',
+    nextHelp: 'Tell me what you sell',
     sub: 'Client names are hidden for their privacy. Press any result for the full screenshot and the story behind it.',
     goals: { all: 'All', sales: 'Store sales', chats: 'WhatsApp conversations', leads: 'Leads' },
     enlarge: 'Open the screenshot at full size',
@@ -47,6 +51,17 @@ const en = {
     learned: 'What I learned',
     similar: 'Talk to me about a case like this',
     similarMsg: (s: string) => `Hi Ali, I saw your "${s}" case study and want to discuss something similar for my business.`,
+  },
+  trust: {
+    title: 'See the numbers live. Keep what is yours.',
+    items: [
+      { title: 'I can show you live', body: 'Ask me for a call. I will open an account I am managing now, with that client\'s permission, and you will see the numbers for yourself.' },
+      { title: 'Your name stays private', body: 'You will not find a client\'s name on any result here. I will treat yours the same way, and never show your results with your name on them.' },
+      { title: 'The account is always yours', body: 'I work inside your account, with access you give me. When we finish, you remove it, and the account and its data stay with you. That is how my past projects ended.' },
+      { title: 'You deal with me', body: 'Most of my work is for clients who come to me directly, with no agency in between. The person you message is the one running your ads.' },
+    ],
+    cta: 'Ask for a live look',
+    msg: 'Hi Ali, I saw your portfolio and would like a call to see an account you are managing now.',
   },
   calc: {
     title: 'Are your ads really making money?',
@@ -81,7 +96,6 @@ const en = {
     title: 'What you may be wondering',
     items: [
       { q: 'Can you promise me a return?', a: 'No, and be careful with anyone who does. It depends on your product, price and margin. The stores on this page got between 1.73x and 7.40x. Before we spend, we work out the return you need to make a profit.' },
-      { q: 'Do I have to hand over my ad account?', a: 'No. The account, the page and the customer data stay yours. You give me access to work, and you can remove it whenever you want.' },
       { q: 'What if I already ran ads and lost money?', a: 'Then we start with what happened. I go through the old ads, the tracking and the page to see where the money went before you spend more.' },
       { q: 'What if the problem is my page, not the ads?', a: 'I will tell you. I build landing pages and set up tracking too, so I can fix it instead of asking you for a bigger budget.' },
     ],
@@ -95,7 +109,7 @@ const en = {
     ],
   },
   experience: {
-    title: 'You work with me directly',
+    title: 'Where I have worked',
     sub: 'I have been buying media since July 2024, and I also build web pages. So when the ad works and the page does not, I can fix that too.',
     tools: 'Tools I work with',
   },
@@ -151,6 +165,10 @@ const ar: typeof en = {
   work: {
     title: '14 نتيجة، شاهدها بنفسك',
     more: 'نتائج أخرى في مجالات مختلفة',
+    from: (spend) => `من إعلانات بـ ${spend}`,
+    target: 'العميل طلب 3.5x.',
+    next: 'النتيجة القادمة قد تكون لك',
+    nextHelp: 'أخبرني ماذا تبيع',
     sub: 'أسماء العملاء مخفية حفاظاً على خصوصيتهم. اضغط على أي نتيجة لترى الصورة كاملة وقصتها.',
     goals: { all: 'الكل', sales: 'مبيعات المتاجر', chats: 'محادثات واتساب', leads: 'عملاء محتملون' },
     enlarge: 'افتح الصورة بالحجم الكامل',
@@ -162,6 +180,17 @@ const ar: typeof en = {
     learned: 'ما الذي تعلمته',
     similar: 'ناقشني في حالة مشابهة',
     similarMsg: (s) => `مرحباً علي، شاهدت دراسة حالة "${s}" وأريد مناقشة عمل مشابه لنشاطي.`,
+  },
+  trust: {
+    title: 'شاهد الأرقام مباشرة، واحتفظ بكل ما هو لك',
+    items: [
+      { title: 'أريك النتائج مباشرة', body: 'اطلب مني مكالمة. أفتح لك حساباً أديره الآن، بموافقة صاحبه، وترى الأرقام بعينك.' },
+      { title: 'اسمك يبقى سراً', body: 'لن تجد اسم عميل على أي نتيجة هنا. وسأعامل اسمك بالطريقة نفسها، فلا أعرض نتائجك مقرونة باسمك أبداً.' },
+      { title: 'الحساب ملكك دائماً', body: 'أعمل داخل حسابك بصلاحية تعطيها لي. وعندما ننتهي تلغيها، ويبقى الحساب وبياناته معك. هكذا انتهت أعمالي السابقة.' },
+      { title: 'تتعامل معي أنا', body: 'معظم عملي مع عملاء يأتون إليّ مباشرة، بلا وكالة بيننا. من تراسله هو من يدير إعلاناتك.' },
+    ],
+    cta: 'اطلب مشاهدة مباشرة',
+    msg: 'مرحباً علي، شاهدت أعمالك وأريد مكالمة أرى فيها حساباً تديره الآن.',
   },
   calc: {
     title: 'هل تربح إعلاناتك فعلاً؟',
@@ -196,7 +225,6 @@ const ar: typeof en = {
     title: 'أسئلة قد تدور في بالك',
     items: [
       { q: 'هل تضمن لي عائداً محدداً؟', a: 'لا، واحذر ممن يضمنه لك. العائد يعتمد على منتجك وسعرك وهامش ربحك. المتاجر في هذه الصفحة حققت من 1.73x إلى 7.40x. وقبل أن ننفق، نحسب العائد الذي تحتاجه حتى تربح.' },
-      { q: 'هل أسلّمك حسابي الإعلاني؟', a: 'لا. الحساب والصفحة وبيانات عملائك تبقى ملكك. تعطيني صلاحية للعمل، وتستطيع إلغاءها في أي وقت.' },
       { q: 'جربت الإعلانات من قبل وخسرت، ماذا نفعل؟', a: 'نبدأ بما حدث. أراجع الإعلانات السابقة والتتبع والصفحة لنعرف أين ذهب المال، قبل أن تنفق المزيد.' },
       { q: 'ماذا لو كانت المشكلة في صفحتي وليست في الإعلان؟', a: 'سأقول لك ذلك. أبني صفحات الهبوط وأضبط التتبع أيضاً، فأصلحها بدلاً من أن أطلب منك ميزانية أكبر.' },
     ],
@@ -210,7 +238,7 @@ const ar: typeof en = {
     ],
   },
   experience: {
-    title: 'تتعامل معي أنا مباشرة',
+    title: 'أين عملت',
     sub: 'أعمل في الميديا باينج منذ يوليو 2024، وأبني صفحات الويب أيضاً. فإذا نجح الإعلان وتعثرت الصفحة، أستطيع إصلاحها.',
     tools: 'أدوات أعمل بها',
   },
